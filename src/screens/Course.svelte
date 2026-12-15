@@ -1,15 +1,15 @@
 <script>
   import { parts, exams } from '../lib/content.js';
-  import { currentUnit, unitProgress } from '../lib/planner.js';
+  import { currentPos, unitProgress } from '../lib/path.js';
   import { go } from '../lib/router.svelte.js';
 
-  let cur = $derived(currentUnit());
+  let curUnit = $derived.by(() => { const p = currentPos(); return p.unit ?? (p.lesson ? Number(p.lesson.split('.')[0]) : null); });
   const examAfter = new Map(exams.map((e) => [Number(e.after), e]));
 </script>
 
 <div class="screen with-nav">
   <div class="hello">The course</div>
-  <div class="small">21 units in five parts. Core bites are the baseline; "Go deeper" bites are extra.</div>
+  <div class="small">21 units in five parts. Lessons are the baseline; side trips are extra.</div>
 
   {#each parts as part}
     <div class="part">{part.title}</div>
@@ -21,7 +21,7 @@
           <div class="grow"><b>{u.title}</b><span>{u.summary}</span></div>
           {#if !u.ready}<span class="pill">Soon</span>
           {:else if up.complete}<span class="pill ok">Done</span>
-          {:else if cur?.id === u.id}<span class="pill go">{up.done}/{up.total}</span>{/if}
+          {:else if curUnit === u.id}<span class="pill go">{up.done}/{up.total}</span>{/if}
         </button>
         {#if examAfter.has(u.id)}
           {@const e = examAfter.get(u.id)}

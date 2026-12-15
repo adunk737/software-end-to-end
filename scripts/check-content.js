@@ -50,6 +50,7 @@ for (const dir of fs.readdirSync(path.join(root, 'units')).sort()) {
     if (seenBites.has(id)) err(f, `duplicate bite id ${id}`);
     seenBites.add(id);
     if (!d.title) err(f, 'no title');
+    if (!d.recap) err(f, 'needs a one- or two-sentence recap (used in "Previously" and "Where you were")');
     if (!d.minutes?.short || !d.minutes?.full) err(f, 'minutes.short and minutes.full are required');
     if (d.level !== 'deeper') {
       if (!(d.check?.length >= 2)) err(f, 'core bites need at least 2 check questions');
@@ -60,11 +61,18 @@ for (const dir of fs.readdirSync(path.join(root, 'units')).sort()) {
     checkQuestions(f, d.check);
     bites++; cards += d.cards?.length ?? 0; questions += d.check?.length ?? 0;
   }
-  for (const q of unit.quiz ?? []) if (q.bite && !seenBites.has(String(q.bite))) err(`${dir} quiz`, `points at bite ${q.bite}, which doesn't exist`);
+  for (const q of unit.quiz ?? []) if (q.bite && !seenBites.has(String(q.bite))) err(`${dir} quiz`, `points at lesson ${q.bite}, which doesn't exist`);
+  const seenTerms = new Set();
+  for (const t of unit.terms ?? []) {
+    if (!t.term || !t.def) err(`${dir} terms`, 'a term needs term and def');
+    if (!seenBites.has(String(t.lesson))) err(`${dir} terms`, `"${t.term}" points at lesson ${t.lesson}, which doesn't exist`);
+    if (seenTerms.has(t.term?.toLowerCase())) err(`${dir} terms`, `"${t.term}" listed twice`);
+    seenTerms.add(t.term?.toLowerCase());
+  }
 }
 
 if (errors.length) {
   console.error(errors.map((e) => '✗ ' + e).join('\n'));
   process.exit(1);
 }
-console.log(`✓ content ok — ${bites} bites, ${cards} flashcards, ${questions} questions, ${seenVideos.size} videos`);
+console.log(`✓ content ok — ${bites} lessons, ${cards} flashcards, ${questions} questions, ${seenVideos.size} videos`);

@@ -6,6 +6,98 @@ intro: >-
   machine in this unit. Eight short core bites, five optional deeper ones, and a
   12-question quiz.
 
+# Key terms. Each is linked (tappable) on pages in LATER lessons, pointing
+# back to the lesson that teaches it. `match` lists the exact words to link
+# when the plain term would catch the wrong meaning.
+terms:
+  - term: server
+    lesson: "1.1"
+    def: "An ordinary computer whose job is answering requests from other computers. Usually no screen, often in a data centre."
+  - term: embedded computer
+    lesson: "1.1"
+    match: ["embedded"]
+    def: "A computer built into a device to do one job forever — in a car, a card reader, a router."
+  - term: bit
+    lesson: "1.2"
+    def: "The smallest piece of information: a single 0 or 1."
+  - term: byte
+    lesson: "1.2"
+    def: "8 bits — enough for 256 patterns, e.g. one letter. File sizes are counted in bytes (KB, MB, GB, TB)."
+  - term: CPU
+    lesson: "1.3"
+    match: ["CPU", "CPUs", "processor"]
+    def: "The part that does the work: fetch an instruction, decode it, execute it — billions of times a second."
+  - term: core
+    lesson: "1.3"
+    match: ["cores"]
+    def: "One complete instruction-follower inside a CPU. More cores = more things at once, not each thing faster."
+  - term: memory
+    lesson: "1.4"
+    match: ["memory", "RAM"]
+    def: "Fast working space (RAM) holding what's in use right now. Empties when the power goes."
+  - term: storage
+    lesson: "1.4"
+    match: ["storage", "disk"]
+    def: "Where everything is kept, power or not — an SSD or hard disk. Big and permanent, but much slower than memory."
+  - term: SSD
+    lesson: "1.4"
+    def: "Solid-state drive: storage made of chips, no moving parts. Much faster than a spinning hard disk."
+  - term: program
+    lesson: "1.5"
+    match: ["program", "programs"]
+    def: "A file of instructions sitting on storage, doing nothing until it's run."
+  - term: process
+    lesson: "1.5"
+    match: ["process", "processes"]
+    def: "A running copy of a program, with its own memory. A crash ends a process; the program file is fine."
+  - term: binary
+    lesson: "1.5"
+    match: ["binaries", "executable", "executables"]
+    def: "A program file in the CPU's own instruction language, ready to run (an .exe on Windows). Built from human-written code."
+  - term: crash
+    lesson: "1.5"
+    match: ["crash", "crashes", "crashed"]
+    def: "A process stopping because it hit something it couldn't handle. Its memory is wiped; the program file isn't harmed."
+  - term: operating system
+    lesson: "1.6"
+    match: ["operating system", "operating systems", "OS"]
+    def: "The manager: shares the CPU, memory, files and devices between programs. Windows, macOS, Linux, iOS, Android."
+  - term: kernel
+    lesson: "1.6"
+    def: "The core of the operating system — the part that talks to the hardware and decides which process runs when."
+  - term: Linux
+    lesson: "1.6"
+    def: "A free operating system that runs most of the world's servers (and, underneath, Android)."
+  - term: hardware
+    lesson: "1.7"
+    def: "The physical parts you can touch: CPU, memory, disk, screen, cables."
+  - term: software
+    lesson: "1.7"
+    def: "Instructions — the OS, apps, websites. Stored as bytes; it's the part that changes."
+  - term: firmware
+    lesson: "1.7"
+    def: "Small software built permanently into a device to start it up and run its basic parts."
+  - term: the cloud
+    lesson: "1.7"
+    match: ["the cloud", "cloud"]
+    def: "Someone else's computers: servers in big data centres, rented over the internet."
+  - term: virtual machine
+    lesson: "1.7"
+    match: ["virtual machine", "virtual machines"]
+    def: "Software pretending to be a separate computer, so one physical server can be split into several."
+  - term: booting
+    lesson: "1.8"
+    match: ["boot", "boots", "booting"]
+    def: "Starting a computer: firmware runs, finds the OS on storage, loads it into memory, and the OS starts everything else."
+  - term: cache
+    lesson: "1.11"
+    match: ["cache", "caches"]
+    def: "A small, fast store of copies of things you'll probably need again, so you don't fetch them from somewhere slower."
+  - term: GPU
+    lesson: "1.13"
+    match: ["GPU", "GPUs"]
+    def: "A chip with thousands of simple cores doing the same sum on lots of data at once — built for graphics, now used for AI."
+
 # Every link checked to exist (YouTube oEmbed) on 2026-12-15, with its real length.
 # audio: good  = works with the screen off, for Driving
 # audio: watch = leans on what's on screen; listed on the unit page, kept out of Driving

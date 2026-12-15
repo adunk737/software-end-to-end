@@ -1,13 +1,14 @@
 <script>
   import { progress, exportProgress, importProgress, resetProgress } from '../lib/progress.svelte.js';
-  import { readyUnits, units, allBites, allVideos } from '../lib/content.js';
-  import { unitProgress } from '../lib/planner.js';
+  import { readyUnits, units, allLessons, allVideos } from '../lib/content.js';
+  import { unitProgress } from '../lib/path.js';
   import { deckStats } from '../lib/cards.js';
 
   let stats = $derived(deckStats());
-  let coreAll = $derived(allBites.filter((b) => b.level === 'core'));
-  let coreDone = $derived(coreAll.filter((b) => progress.bites[b.id]?.done).length);
-  let deeperDone = $derived(allBites.filter((b) => b.level === 'deeper' && progress.bites[b.id]?.done).length);
+  let coreAll = $derived(allLessons.filter((b) => b.level === 'core'));
+  let coreDone = $derived(coreAll.filter((b) => progress.lessons[b.id]?.done).length);
+  let deeperDone = $derived(allLessons.filter((b) => b.level === 'deeper' && progress.lessons[b.id]?.done).length);
+  let pagesRead = $derived(Object.keys(progress.pages).length);
   let listened = $derived(allVideos.filter((v) => progress.videos[v.id]).length);
   let msg = $state('');
 
@@ -40,16 +41,15 @@
     }
   }
 
-  const pace = $derived(progress.paceSamples ? Math.round(progress.pace * 100) : null);
 </script>
 
 <div class="screen with-nav">
   <div class="hello">Progress</div>
-  <div class="small">Since {progress.started}</div>
+  <div class="small">Since {progress.started} · {pagesRead} pages read</div>
 
   <div class="stat-grid" style="margin-top:16px">
-    <div class="stat"><b>{coreDone}/{coreAll.length}</b><span>Core bites (written so far)</span></div>
-    <div class="stat"><b>{deeperDone}</b><span>Go deeper bites</span></div>
+    <div class="stat"><b>{coreDone}/{coreAll.length}</b><span>Lessons (written so far)</span></div>
+    <div class="stat"><b>{deeperDone}</b><span>Side trips</span></div>
     <div class="stat"><b>{stats.learned}/{stats.total}</b><span>Cards well known</span></div>
     <div class="stat"><b>{listened}/{allVideos.length}</b><span>Videos heard</span></div>
   </div>
@@ -65,12 +65,6 @@
       </div>
     {/each}
     <div class="small">{units.length - readyUnits.length} more units on the way.</div>
-  </div>
-
-  <div class="part">Your pace</div>
-  <div class="note">
-    {#if pace === null}After a few sessions this shows how your speed compares with the estimates, and plans use it.
-    {:else}You take about {pace}% of the estimated time. Plans are sized to that.{/if}
   </div>
 
   <div class="part">Backup</div>

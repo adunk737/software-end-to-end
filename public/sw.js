@@ -2,7 +2,7 @@
 // version shows up straight away) and fall back to the last copy when there
 // isn't. Built assets have content hashes in their names, so they are cached
 // forever once seen.
-const CACHE = 'e2e-v1';
+const CACHE = 'e2e-v2';
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', './index.html'])));
@@ -18,7 +18,11 @@ self.addEventListener('activate', (e) => {
 
 self.addEventListener('fetch', (e) => {
   const req = e.request;
-  if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
+  const url = new URL(req.url);
+  if (req.method !== 'GET' || url.origin !== location.origin) return;
+  // Audio streams straight from the network: players ask for byte ranges,
+  // and a cached whole-file answer breaks playback on iPhone.
+  if (url.pathname.includes('/audio/')) return;
 
   if (req.mode === 'navigate') {
     e.respondWith(

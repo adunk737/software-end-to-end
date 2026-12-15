@@ -5,14 +5,17 @@ const KEY = 'e2e-progress-v1';
 
 function blank() {
   return {
-    bites: {}, // id -> { done, version: 'short'|'full', at }
+    lessons: {}, // lesson id -> { done, at }
+    pages: {}, // page id -> time read
+    pos: null, // where Continue goes: { kind: 'page'|'check'|'offer'|'quiz'|'done', lesson?, page?, unit? }
     checks: {}, // question id -> true/false (last answer)
-    quizzes: {}, // unit id -> { best, last, passed, at }
+    quizzes: {}, // unit id -> { best, last, passed, at, missed: [question ids] }
     cards: {}, // card id -> { due: 'YYYY-MM-DD', interval, reps, lapses }
     videos: {}, // youtube id -> { at }
-    pace: 1, // your minutes ÷ the estimate, smoothed
-    paceSamples: 0,
-    session: null, // the session in progress, so it can be resumed
+    pendingChecks: [], // lessons finished by listening, whose questions are waiting
+    results: {}, // 'check:1.4' / 'quiz:1' / 'pending' -> { right, total, missed, at } — shown until you move on
+    listen: null, // { lesson, time } — where the audio stopped
+    lastActive: 0, // when you last read or answered anything
     started: today(),
   };
 }
@@ -20,7 +23,17 @@ function blank() {
 function load() {
   try {
     const raw = localStorage.getItem(KEY);
-    return raw ? { ...blank(), ...JSON.parse(raw) } : blank();
+    if (!raw) return blank();
+    const data = { ...blank(), ...JSON.parse(raw) };
+    // Earlier versions called lessons "bites" and planned timed sessions.
+    if (data.bites) {
+      for (const [id, b] of Object.entries(data.bites)) if (b?.done) data.lessons[id] = { done: true, at: b.at };
+      delete data.bites;
+    }
+    delete data.session;
+    delete data.pace;
+    delete data.paceSamples;
+    return data;
   } catch {
     return blank();
   }
@@ -35,50 +48,59 @@ export function save() {
 export function today(offsetDays = 0) {
   const d = new Date();
   d.setDate(d.getDate() + offsetDays);
+  return dayString(d);
+}
+
+export function dayString(d) {
   const y = d.getFullYear();
   const m = String(d.getMonth() + 1).padStart(2, '0');
   const day = String(d.getDate()).padStart(2, '0');
   return `${y}-${m}-${day}`;
 }
 
-// ---- bites -------------------------------------------------------------
+// Whole calendar days since you were last here (0 = earlier today).
+export function daysAway() {
+  if (!progress.lastActive) return null;
+  const a = new Date(progress.lastActive);
+  a.setHours(0, 0, 0, 0);
+  const b = new Date();
+  b.setHours(0, 0, 0, 0);
+  return Math.round((b - a) / 86400000);
+}
 
-export function markBite(id, version) {
-  const prev = progress.bites[id];
-  // Reading the full version later upgrades a short one; never the reverse.
-  const v = prev?.version === 'full' ? 'full' : version;
-  progress.bites[id] = { done: true, version: v, at: Date.now() };
+export function touch() {
+  progress.lastActive = Date.now();
   save();
 }
 
-export function biteDone(id) {
-  return !!progress.bites[id]?.done;
+export function markPage(id) {
+  if (progress.pages[id]) return;
+  progress.pages[id] = Date.now();
+  progress.lastActive = Date.now();
+  save();
 }
 
-// ---- pace --------------------------------------------------------------
-
-// Called after each timed step with what it was planned at and what it took.
-// Ignores steps left open far longer than planned (you put the phone down).
-export function recordPace(plannedMin, actualMin) {
-  if (!plannedMin || actualMin <= 0) return;
-  const ratio = actualMin / plannedMin;
-  if (ratio > 3 || ratio < 0.2) return;
-  const weight = progress.paceSamples < 5 ? 1 / (progress.paceSamples + 1) : 0.2;
-  progress.pace = Math.min(2, Math.max(0.5, progress.pace * (1 - weight) + ratio * weight));
-  progress.paceSamples += 1;
+export function markLesson(id) {
+  progress.lessons[id] = { done: true, at: Date.now() };
+  progress.lastActive = Date.now();
   save();
+}
+
+export function lessonDone(id) {
+  return !!progress.lessons[id]?.done;
 }
 
 // ---- backup ------------------------------------------------------------
 
 export function exportProgress() {
-  return JSON.stringify({ app: 'software-end-to-end', version: 1, saved: new Date().toISOString(), progress }, null, 2);
+  return JSON.stringify({ app: 'software-end-to-end', version: 2, saved: new Date().toISOString(), progress }, null, 2);
 }
 
 export function importProgress(text) {
   const data = JSON.parse(text);
   if (data.app !== 'software-end-to-end' || !data.progress) throw new Error("That file isn't a backup from this app.");
-  const next = { ...blank(), ...data.progress };
+  localStorage.setItem(KEY, JSON.stringify(data.progress));
+  const next = load();
   for (const k of Object.keys(progress)) delete progress[k];
   Object.assign(progress, next);
   save();

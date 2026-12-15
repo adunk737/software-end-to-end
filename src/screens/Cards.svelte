@@ -1,28 +1,39 @@
 <script>
-  import { dueCards, practiceCards, deckStats } from '../lib/cards.js';
+  import { dueCards, practiceCards, warmupCards, deckStats } from '../lib/cards.js';
   import { go } from '../lib/router.svelte.js';
   import CardDeck from '../lib/CardDeck.svelte';
 
   let { mode = '' } = $props();
   let stats = $derived(deckStats());
-  // Fixed when the review opens, so rating a card doesn't reshuffle the list.
-  const ids = mode === 'review' ? dueCards().map((c) => c.id) : mode === 'practice' ? practiceCards(10).map((c) => c.id) : [];
+  // Fixed when the screen opens, so rating a card doesn't reshuffle the list.
+  // Coming back from "Take me back" re-opens it with what's left.
+  const ids = (mode === 'review' ? dueCards() : mode === 'practice' ? practiceCards(10) : mode === 'warmup' ? warmupCards(3) : []).map((c) => c.id);
   let finished = $state(false);
+  const titles = { review: 'Due cards', practice: 'Practice', warmup: 'Warm-up' };
+
+  function done() {
+    if (mode === 'warmup') location.replace('#/learn');
+    else finished = true;
+  }
 </script>
 
 <div class="screen" class:with-nav={!mode}>
   {#if mode}
-    <div class="top"><button class="icon-btn" onclick={() => go('cards')} aria-label="Back">✕</button><span class="tt">{mode === 'review' ? 'Due cards' : 'Practice'}</span></div>
+    <div class="top">
+      <button class="icon-btn" onclick={() => (mode === 'warmup' ? location.replace('#/learn') : go('cards'))} aria-label="Close">✕</button>
+      <span class="tt">{titles[mode] ?? ''}</span>
+      {#if mode === 'warmup'}<button class="small" style="margin-left:auto" onclick={() => location.replace('#/learn')}>Skip ›</button>{/if}
+    </div>
     {#if finished || !ids.length}
       <div class="score">✓</div>
-      <div class="hello center">{ids.length ? 'All done' : 'Nothing due'}</div>
-      <div class="bottom"><button class="btn" onclick={() => go('cards')}>Back</button></div>
+      <div class="hello center">{ids.length ? 'All done' : 'Nothing left here'}</div>
+      <div class="bottom"><button class="btn" onclick={() => (mode === 'warmup' ? location.replace('#/learn') : go(''))}>{mode === 'warmup' ? 'Continue' : 'Home'}</button></div>
     {:else}
-      <CardDeck {ids} ondone={() => (finished = true)} />
+      <CardDeck {ids} ondone={done} />
     {/if}
   {:else}
     <div class="hello">Flashcards</div>
-    <div class="small">Cards join your deck the day after you read their bite. Each one you know comes back less often.</div>
+    <div class="small">Cards join your deck the day after you finish their lesson. Each one you know comes back less often. Reviewing is never required to keep going.</div>
     <div class="stat-grid" style="margin-top:16px">
       <div class="stat"><b>{stats.due}</b><span>Due now</span></div>
       <div class="stat"><b>{stats.total}</b><span>In your deck</span></div>

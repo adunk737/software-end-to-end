@@ -10,16 +10,23 @@ then Share → **Add to Home Screen**. It works offline after the first visit.
 
 ## How it works
 
-- **Tell it how much time you have** — 2, 5, 10, 20 or 45+ minutes — and it
-  builds a session to fit: flashcards that are due, the next bite, a quick
-  check, the unit quiz when you're ready. It learns your pace and plans with it.
-- **Bites** are 3–6 minute lessons. Each has a short version and a full one;
-  short sessions get the short version and the rest waits in "Go deeper".
-- **"In your app"** ends most bites by showing the same idea in PayrollHub.
-- **Flashcards** come back on a schedule: missed → tomorrow, got it → 4 days,
-  easy → 10 days, and the gap grows each time.
-- **Driving** builds a YouTube playlist of audio-friendly videos to fit your
-  drive.
+- **One button: Continue.** It opens exactly where you stopped, down to the
+  page. Lessons are split into short pages, so you can stop anywhere and
+  pick up there next time. Nothing is sized to a time slot.
+- **Coming back after a break**, Continue first shows what you need to get
+  going again: nothing (same day), where you were (1–3 days), that plus a
+  three-card warm-up (4+ days), or the unit so far with re-read links (2+
+  weeks).
+- **Flashcards and quizzes are optional** and never block the course. Miss a
+  card and "Take me back" opens the page that explained it; quiz results list
+  the page to re-read for every miss.
+- **Key terms are tappable** on every page after the lesson that teaches them,
+  with a link back to where they were explained. Each lesson opens with a
+  one-line "Previously".
+- **Listen** (for the car) plays the lessons as audio from your Continue point,
+  page by page, moving your place along — screen locked, with lock-screen and
+  steering-wheel controls and 1–1.75× speed. Also hands-free flashcards
+  (question, pause, answer) and the unit videos.
 - **Progress** is kept on the phone (no account). Progress → Back up saves it
   as a file; Restore puts it back on a new phone.
 
@@ -27,8 +34,8 @@ then Share → **Add to Home Screen**. It works offline after the first visit.
 
 21 units in five parts — Foundations, Networks, Code, Building software, The
 wider picture — with a midterm after Unit 10 and a final after Unit 21. Each
-unit has core bites (the baseline, and all the quizzes test) and optional "Go
-deeper" bites. The outline is `content/course.yaml`; a unit shows as "Soon"
+unit has core lessons (the baseline, and what the quizzes test) and optional
+side trips. The outline is `content/course.yaml`; a unit shows as "Soon"
 until its folder exists.
 
 ## Adding or editing content
@@ -39,16 +46,17 @@ Everything is plain text under `content/`, editable straight on GitHub:
 content/course.yaml                         the outline
 content/units/01-how-a-computer-works/
   unit.yaml                                 videos + the unit quiz
-  bites/1.4-memory-vs-storage.md            one bite per file
+  bites/1.4-memory-vs-storage.md            one lesson per file
 ```
 
-A bite is Markdown with YAML at the top:
+A lesson is Markdown with YAML at the top:
 
 ```markdown
 ---
 id: "1.4"
 title: "Memory vs storage"
-minutes: { short: 3, full: 6 }
+recap: "One or two sentences — used for Previously and Where you were."
+minutes: { full: 6 }
 check:                       # 2–3 quick-check questions (core bites)
   - q: "…?"
     options: ["…", "…", "…", "…"]
@@ -58,23 +66,41 @@ cards:
   - front: "…"
     back: "…"
 ---
-The short version.
+The opening page.
 
 <!-- full -->
-The rest of the full version.
+### A section
+Each ### section becomes its own page (very short ones join the page before).
 
 <!-- app -->
 The same idea in PayrollHub.
 ```
 
-"Go deeper" bites add `level: deeper` and `after: "1.3"` (the core bite they
-build on), and need no check questions or "In your app" part.
+Side trips add `level: deeper` and `after: "1.3"` (the lesson they build on),
+and need no check questions or "In your app" part. Key terms live in
+`unit.yaml` under `terms:`.
 
 Videos in `unit.yaml` carry their real length and `audio: good` (works with the
 screen off — used for Driving) or `audio: watch` (needs the screen).
 
 `pnpm check` validates every file; the publish workflow runs it too, so a
 mistake blocks the deploy rather than breaking the app.
+
+## Audio
+
+Lessons and flashcards are recorded with macOS's built-in voices:
+
+```
+pnpm audio                          # record anything new or changed
+VOICE="Ava (Premium)" pnpm audio --all   # re-record everything in a new voice
+pnpm audio --dry=1.4                # print what lesson 1.4 would say
+```
+
+It needs a Mac (`say` and `afconvert`). Commit the files in `public/audio`
+and `src/generated/audio.json` — the publish workflow only builds the app.
+For a natural voice, download one marked "(Premium)" in System Settings →
+Accessibility → Spoken Content → System voice → Manage Voices; the script
+picks a Premium voice automatically when one is installed.
 
 ## Running it locally
 

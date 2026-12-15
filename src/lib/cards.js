@@ -3,48 +3,64 @@
 //   Missed → back tomorrow (and the gap starts over)
 //   Got it → 4 days the first time, then ×2.5
 //   Easy   → 10 days the first time, then ×4
-import { progress, save, today } from './progress.svelte.js';
-import { allCards, biteById } from './content.js';
+import { progress, save, today, dayString } from './progress.svelte.js';
+import { allCards, lessonById } from './content.js';
 
-const DAY = 86400000;
-
-function daysBetween(a, b) {
-  return Math.round((new Date(b) - new Date(a)) / DAY);
-}
-
-// A card joins your deck once you've finished the bite it belongs to.
+// A card joins your deck once you've finished the lesson it belongs to.
 export function unlockedCards() {
-  return allCards.filter((c) => progress.bites[c.bite]?.done);
+  return allCards.filter((c) => progress.lessons[c.lesson]?.done);
 }
 
-export function ensureScheduled() {
-  let changed = false;
-  for (const c of unlockedCards()) {
-    if (!progress.cards[c.id]) {
-      // New cards are first due the day after you learn them.
-      progress.cards[c.id] = { due: today(1), interval: 0, reps: 0, lapses: 0 };
-      changed = true;
-    }
-  }
-  if (changed) save();
+// A card's schedule. Cards you haven't rated yet have no saved state; they're
+// first due the day after you finished their lesson. Reading never writes,
+// so this is safe inside the screens' reactive code.
+export function stateOf(c) {
+  const saved = progress.cards[c.id];
+  if (saved) return saved;
+  const at = progress.lessons[c.lesson]?.at ?? Date.now();
+  const d = new Date(at);
+  d.setDate(d.getDate() + 1);
+  return { due: dayString(d), interval: 0, reps: 0, lapses: 0 };
 }
+
+// Kept for callers that used to need it; scheduling is now computed.
+export function ensureScheduled() {}
+
+const byDue = (a, b) => (stateOf(a).due < stateOf(b).due ? -1 : 1);
 
 export function dueCards() {
-  ensureScheduled();
   const t = today();
   return unlockedCards()
-    .filter((c) => progress.cards[c.id].due <= t)
-    .sort((a, b) => (progress.cards[a.id].due < progress.cards[b.id].due ? -1 : 1));
+    .filter((c) => stateOf(c).due <= t)
+    .sort(byDue);
 }
 
-// When nothing is due, a 2-minute session still has something to do: the
-// cards you've seen longest ago.
+// Cards you haven't been asked today, longest-ago first — for practice when
+// nothing is due.
 export function practiceCards(n) {
-  ensureScheduled();
+  const t = today();
   return unlockedCards()
-    .slice()
-    .sort((a, b) => (progress.cards[a.id].due < progress.cards[b.id].due ? -1 : 1))
+    .filter((c) => stateOf(c).due > t)
+    .sort(byDue)
     .slice(0, n);
+}
+
+// A few cards from the lessons you most recently finished — the warm-up after
+// a few days away.
+export function warmupCards(n = 3) {
+  const done = Object.entries(progress.lessons)
+    .filter(([, s]) => s.done)
+    .sort((a, b) => b[1].at - a[1].at)
+    .map(([id]) => id);
+  const out = [];
+  for (const id of done) {
+    for (const c of lessonById.get(id)?.cards ?? []) {
+      // Not ones you've already been asked today.
+      if (out.length < n && progress.cards[c.id]?.last !== today()) out.push(c);
+    }
+    if (out.length >= n) break;
+  }
+  return out;
 }
 
 export function nextIntervals(id) {
@@ -64,35 +80,36 @@ export function rateCard(id, rating) {
     interval: rating === 'missed' ? 0 : iv,
     reps: s.reps + 1,
     lapses: s.lapses + (rating === 'missed' ? 1 : 0),
+    last: today(),
   };
+  progress.lastActive = Date.now();
   save();
 }
 
-// A wrong answer on a bite's check question brings that bite's cards forward
+// A wrong answer on a lesson's question brings that lesson's cards forward
 // to tomorrow, so the idea comes round again soon.
-export function pullForwardBite(biteId) {
-  const bite = biteById.get(biteId);
-  if (!bite) return;
+export function pullForwardLesson(lessonId) {
+  const lesson = lessonById.get(lessonId);
+  if (!lesson) return;
   const tomorrow = today(1);
-  for (const c of bite.cards) {
-    const s = progress.cards[c.id];
-    if (s && s.due > tomorrow) s.due = tomorrow;
+  for (const c of lesson.cards) {
+    const s = stateOf(c);
+    if (s.due > tomorrow) progress.cards[c.id] = { ...s, due: tomorrow };
   }
   save();
 }
 
 export function deckStats() {
-  ensureScheduled();
   const cards = unlockedCards();
   const t = today();
   let due = 0,
     learned = 0;
   for (const c of cards) {
-    const s = progress.cards[c.id];
+    const s = stateOf(c);
     if (s.due <= t) due++;
     if (s.interval >= 10) learned++;
   }
-  return { total: cards.length, due, learned, upcoming: cards.length - due, daysTo: (d) => daysBetween(t, d) };
+  return { total: cards.length, due, learned, upcoming: cards.length - due };
 }
 
 export function inDays(n) {
