@@ -1,0 +1,268 @@
+id: 6
+title: What code is
+summary: Source code, compiling vs interpreting, runtimes
+intro: >-
+  Every program starts as text that people write and ends as instructions a CPU
+  can follow. This unit is about the journey between the two: languages,
+  compilers, interpreters and runtimes, and the mistakes that get caught along
+  the way, or don't. It's the vocabulary behind almost every conversation about
+  "the code".
+
+# Key terms. Each is linked (tappable) on pages in LATER lessons, pointing
+# back to the lesson that teaches it. `match` lists the exact words to link
+# when the plain term would catch the wrong meaning; `exact: true` matches case.
+terms:
+  - term: source code
+    lesson: "6.1"
+    match: ["source code"]
+    def: "The instructions people write, as plain text files (.go, .ts, .py). Programs are built from it."
+  - term: programming language
+    lesson: "6.2"
+    match: ["programming language", "programming languages"]
+    def: "A strict vocabulary and grammar for writing instructions, designed so every statement has exactly one meaning."
+  - term: machine code
+    lesson: "6.2"
+    def: "The CPU's own instructions, stored as numbers. Everything people write is eventually turned into it."
+  - term: high-level language
+    lesson: "6.2"
+    match: ["high-level language", "high-level languages"]
+    def: "A language written for people, like Go, Python or JavaScript, where one line can stand for many machine instructions."
+  - term: compiler
+    lesson: "6.3"
+    match: ["compiler", "compilers"]
+    def: "A program that translates a whole program's source code ahead of time, usually into a binary that runs later."
+  - term: interpreter
+    lesson: "6.3"
+    match: ["interpreter", "interpreters"]
+    def: "A program that reads source code and carries it out as it goes, with no separate build step."
+  - term: transpiling
+    lesson: "6.3"
+    match: ["transpiling", "transpiled", "transpiler"]
+    def: "Translating code from one high-level language into another, like TypeScript into JavaScript."
+  - term: runtime
+    lesson: "6.4"
+    match: ["runtime", "runtimes"]
+    def: "Support code that runs alongside a program, handling chores like memory and running tasks side by side."
+  - term: bytecode
+    lesson: "6.4"
+    def: "Instructions for a pretend CPU. A language virtual machine, like Java's JVM, runs them on any real machine."
+  - term: syntax
+    lesson: "6.5"
+    def: "A programming language's grammar: which words and symbols are allowed, and where."
+  - term: semantics
+    lesson: "6.5"
+    def: "What code means: what it actually does when it runs, as opposed to how it's written."
+  - term: syntax error
+    lesson: "6.5"
+    match: ["syntax error", "syntax errors"]
+    def: "Code that breaks the language's grammar, like a missing bracket. It won't compile or run at all."
+  - term: compile-time error
+    lesson: "6.6"
+    match: ["compile-time error", "compile-time errors", "compile error", "compile errors"]
+    def: "A mistake caught before the program runs, by the compiler or a checker. It affects nobody but the developer."
+  - term: runtime error
+    lesson: "6.6"
+    match: ["runtime error", "runtime errors"]
+    def: "A failure while a program is running, often caused by real data or the outside world, like a missing file."
+  - term: stack trace
+    lesson: "6.6"
+    match: ["stack trace", "stack traces"]
+    def: "The list a failing program prints of which function called which to reach the failure."
+  - term: bug
+    lesson: "6.7"
+    match: ["bug", "bugs"]
+    def: "A program doing something other than what was intended, from a crash to a quietly wrong answer."
+  - term: debugging
+    lesson: "6.7"
+    match: ["debugging", "debug", "debugged"]
+    def: "Finding out why a program misbehaves and fixing it: reproduce, narrow down, test a theory, fix, add a test."
+  - term: edge case
+    lesson: "6.7"
+    match: ["edge case", "edge cases"]
+    def: "An unusual input at the edge of what code expects, like an empty list or a name with a middle initial."
+  - term: debugger
+    lesson: "6.7"
+    match: ["debugger", "debuggers"]
+    def: "A tool that pauses a running program so you can step through it line by line and inspect its values."
+  - term: code comment
+    lesson: "6.8"
+    match: ["code comment", "code comments"]
+    def: "A note in the code for people, which the computer ignores. The best ones explain why."
+  - term: code formatter
+    lesson: "6.8"
+    match: ["code formatter", "code formatters", "formatter", "formatters"]
+    def: "A tool that lays code out in one standard style automatically, like gofmt or Prettier."
+  - term: assembly language
+    lesson: "6.9"
+    match: ["assembly language", "assembler"]
+    def: "Machine code with a short readable name for each CPU instruction, one line per instruction."
+  - term: JIT compilation
+    lesson: "6.10"
+    match: ["JIT", "just-in-time"]
+    def: "Compiling the busiest parts of a program into machine code while it runs. Why modern JavaScript is fast."
+  - term: rubber duck debugging
+    lesson: "6.12"
+    match: ["rubber duck"]
+    def: "Explaining a problem step by step, even to a rubber duck, so you notice what you'd been assuming."
+  - term: generated code
+    lesson: "6.13"
+    match: ["generated code", "code generation", "code generator"]
+    def: "Source code written by a program from another source of truth. Regenerated, never edited by hand."
+
+# Every link checked to exist (YouTube oEmbed) on 2026-12-15, with its real length.
+# audio: good  = works with the screen off, for Listen
+# audio: watch = leans on what's on screen; listed on the unit page only
+videos:
+  - id: RU1u-js7db8
+    title: "The First Programming Languages"
+    channel: "Crash Course Computer Science #11"
+    minutes: 12
+    audio: good
+    order: 1
+    covers: ["6.2", "6.3", "6.9"]
+  - id: qlJ4QRzwf-w
+    title: "What is a 'runtime'?"
+    channel: Annie Sexton
+    minutes: 7
+    audio: good
+    order: 2
+    covers: ["6.4"]
+  - id: -EhLq8-GlX8
+    title: "Compile Time vs Run Time | Simply Explained"
+    channel: TechPrep
+    minutes: 3
+    audio: good
+    order: 3
+    covers: ["6.6"]
+  - id: d7KHAVaX_Rs
+    title: "Just In Time (JIT) Compilers"
+    channel: Computerphile
+    minutes: 11
+    audio: good
+    order: 4
+    covers: ["6.3", "6.10"]
+  - id: f98ogUP80KI
+    title: "What is 'rubber duck debugging?'"
+    channel: MIT OpenCourseWare
+    minutes: 5
+    audio: good
+    order: 5
+    covers: ["6.12"]
+  - id: UPuTO9vg5gk
+    title: "9th September 1947: First computer 'bug' found in the Harvard Mark II"
+    channel: HistoryPod
+    minutes: 2
+    audio: good
+    order: 6
+    covers: ["6.11"]
+  - id: QXjU9qTsYCc
+    title: "How do computers read code?"
+    channel: Frame of Essence
+    minutes: 12
+    audio: watch
+    order: 7
+    covers: ["6.1", "6.3"]
+  - id: bF28LFPjFsI
+    title: "How the JVM Actually Works"
+    channel: ByteByteGo
+    minutes: 7
+    audio: watch
+    order: 8
+    covers: ["6.4"]
+  - id: J8uAiZJMfzQ
+    title: "Debugging Like A Pro"
+    channel: ByteByteGo
+    minutes: 6
+    audio: watch
+    order: 9
+    covers: ["6.7"]
+  - id: -J3wNP6u5YU
+    title: "Naming Things in Code"
+    channel: CodeAesthetic
+    minutes: 7
+    audio: watch
+    order: 10
+    covers: ["6.8"]
+  - id: Bf7vDBBOBUA
+    title: "Don't Write Comments"
+    channel: CodeAesthetic
+    minutes: 6
+    audio: watch
+    order: 11
+    covers: ["6.8"]
+  - id: 8VsiYWW9r48
+    title: "Machine Code Explained"
+    channel: Computerphile
+    minutes: 21
+    audio: watch
+    order: 12
+    covers: ["6.9"]
+
+# The unit quiz: core lessons only. `bite` says which lesson a question tests,
+# so a miss brings that lesson's flashcards forward.
+quiz:
+  - q: "A developer has changed the source code to fix a problem, but users still see it. What's the most likely reason?"
+    options: ["The running program was built from the old source; the new code hasn't been built and deployed yet", "The fix didn't save", "Users need new computers", "Source code can't fix problems"]
+    answer: 0
+    bite: "6.1"
+    why: "Changing the text changes nothing that's already running. The fix reaches people when a new program built from it replaces the old one."
+  - q: "Why does a programming language make you choose between `>` and `>=`?"
+    options: ["To save typing", "Because computers can't count", "It's a style preference", "Because every instruction must have exactly one meaning, and 'after 40 hours' could mean either"]
+    answer: 3
+    bite: "6.2"
+    why: "Precision is the point. English leaves room for interpretation; code can't, because nobody is there to ask."
+  - q: "What is true about one line of a high-level language like Go?"
+    options: ["The CPU runs it exactly as written", "It can only do one tiny thing", "It usually becomes many machine instructions once translated", "It's the same as machine code"]
+    answer: 2
+    bite: "6.2"
+    why: "High-level languages exist so people don't have to write the many tiny steps the CPU needs. The translator writes them."
+  - q: "PayrollHub's HR binary is compiled for the Linux machine it runs on. What happens when it starts there, with no Go installed?"
+    options: ["It runs: it's a compiled binary with the Go runtime built in", "It fails: Go must be installed", "It asks to download Go", "It runs only the screens"]
+    answer: 0
+    bite: "6.4"
+    why: "Compiling produced a standalone program for that kind of machine, runtime included. That's one of Go's attractions for servers."
+  - q: "Which statement about compiling and interpreting is most accurate?"
+    options: ["Every language is strictly one or the other", "Many languages mix the two, like Java's bytecode and browsers compiling JavaScript while it runs", "Interpreted programs never run fast", "Compiled programs can't have errors"]
+    answer: 1
+    bite: "6.3"
+    why: "'Compiled' and 'interpreted' describe how a language is usually run. Most modern runtimes blend both."
+  - q: "What does TypeScript in PayrollHub's screens become before a browser runs it?"
+    options: ["Machine code", "Go", "SQL", "JavaScript, translated by the build"]
+    answer: 3
+    bite: "6.3"
+    why: "Browsers run JavaScript. The build (Vite) translates the TypeScript and Svelte into plain JavaScript."
+  - q: "What does a Java virtual machine do?"
+    options: ["Runs bytecode, a program written for a pretend CPU, on whatever real machine it's installed on", "Pretends to be a whole separate computer for an operating system", "Stores Java files", "Translates Java into English"]
+    answer: 0
+    bite: "6.4"
+    why: "It's the language kind of virtual machine: a pretend processor, so the same compiled file runs everywhere."
+  - q: "`total = hours + rate` was meant to multiply. When will this mistake be caught?"
+    options: ["By the compiler, as a syntax error", "By the operating system", "Not by the compiler at all; only by a test, a review, or someone noticing wrong totals", "Automatically at runtime, with an error message"]
+    answer: 2
+    bite: "6.5"
+    why: "The syntax is fine, so nothing complains. Mistakes of meaning need people and tests to catch them."
+  - q: "A page works for every facility except one, where it goes blank. What kind of error is this most likely to be?"
+    options: ["A syntax error", "A compile-time error", "A runtime error triggered by something in that facility's data", "A comment error"]
+    answer: 2
+    bite: "6.6"
+    why: "The code compiled and works for everyone else. Something only present in that one set of data is tripping it up while it runs."
+  - q: "Why is a compile-time error better than a runtime error?"
+    options: ["It's found on the developer's machine before anyone uses the program", "It's easier to read", "It fixes itself", "It's not better"]
+    answer: 0
+    bite: "6.6"
+    why: "Earlier is cheaper. A compile-time error stops a bad program from ever reaching anyone."
+  - q: "A report has been quietly leaving out one building for weeks. Why did nobody notice sooner?"
+    options: ["Reports can't have bugs", "The server was off", "It was a syntax error", "Quiet bugs produce wrong answers with no error, so nothing draws attention to them"]
+    answer: 3
+    bite: "6.7"
+    why: "Loud bugs get fixed fast. Quiet ones look like normal output until someone compares it with reality."
+  - q: "You report a bug and a developer asks, 'Can you tell me exactly what you clicked?' Why?"
+    options: ["To blame you", "To reproduce it: a bug you can make happen on purpose is one you can study and prove fixed", "For the audit log", "They're curious"]
+    answer: 1
+    bite: "6.7"
+    why: "Reproducing is the first step of debugging. Precise steps from the person who saw it are gold."
+  - q: "Which is the best reason to write a comment?"
+    options: ["To repeat what each line does", "To make the file longer", "To explain why the code does something the code itself can't explain, like a business rule", "Because the compiler needs it"]
+    answer: 2
+    bite: "6.8"
+    why: "Code shows what. Only a comment, or a very good name, can say why."

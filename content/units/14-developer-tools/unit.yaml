@@ -1,0 +1,279 @@
+id: 14
+title: Developer tools
+summary: Git, branches, GitHub, pull requests, code review, dependencies
+intro: >-
+  The everyday tools developers use to change software together without losing
+  work or tripping over each other: git and its history, branches, GitHub, pull
+  requests and code review, and the editors (now with AI inside) where code gets
+  written. These are the words in nearly every developer update you'll read.
+
+# Key terms. Each is linked (tappable) on pages in LATER lessons, pointing
+# back to the lesson that teaches it. `match` lists the exact words to link
+# when the plain term would catch the wrong meaning; `exact: true` matches case.
+terms:
+  - term: version control
+    lesson: "14.1"
+    def: "A system that records every change to a set of files (what, who, when and why) and can bring back any earlier version."
+  - term: git
+    lesson: "14.1"
+    match: ["git"]
+    exact: true
+    def: "The version control program almost every software team uses. Every copy of a project holds its full history."
+  - term: repository
+    lesson: "14.1"
+    match: ["repository", "repositories", "repo", "repos"]
+    def: "A project folder tracked by git, plus the hidden .git folder holding its entire history."
+  - term: commit
+    lesson: "14.2"
+    match: ["commit", "commits"]
+    def: "One saved snapshot of a project, with an author, a time, an ID (a hash) and a message saying what changed and why."
+  - term: commit message
+    lesson: "14.2"
+    match: ["commit message", "commit messages"]
+    def: "The note on a commit: a short subject line, then a body explaining why the change was made."
+  - term: .gitignore
+    lesson: "14.2"
+    match: [".gitignore"]
+    def: "A file listing what git should never track (secrets, build output, local data), so it can't be committed by accident."
+  - term: branch
+    lesson: "14.3"
+    match: ["a branch", "the branch", "branches", "branching"]
+    def: "A separate line of commits split off from another, so work can happen without disturbing the trusted version."
+  - term: main branch
+    lesson: "14.3"
+    match: ["main branch"]
+    def: "The branch holding the trusted, current version of a project, usually called main. On many teams, what's on main is what's deployed."
+  - term: worktree
+    lesson: "14.3"
+    match: ["worktree", "worktrees"]
+    def: "An extra working folder attached to the same repository, so two branches can be checked out side by side."
+  - term: merge
+    lesson: "14.4"
+    match: ["merge", "merges", "merging"]
+    def: "Bringing one branch's commits into another, combining both sets of changes."
+  - term: merge conflict
+    lesson: "14.4"
+    match: ["merge conflict", "merge conflicts"]
+    def: "When two branches change the same lines differently, so git stops and asks a person which result is right."
+  - term: remote
+    lesson: "14.5"
+    match: ["remote repository", "the remote", "origin/main"]
+    def: "The shared copy of a repository on a server, usually named origin. Developers push their commits to it and pull others' from it."
+  - term: GitHub
+    lesson: "14.5"
+    exact: true
+    def: "The best-known website for hosting shared git repositories, adding issues, pull requests and automated checks around them."
+  - term: git push
+    lesson: "14.5"
+    def: "Sends your new commits up to the shared copy. Until then, they exist only on your computer."
+  - term: git pull
+    lesson: "14.5"
+    def: "Brings other people's new commits down from the shared copy and merges them into your branch."
+  - term: clone
+    lesson: "14.5"
+    match: ["clone", "git clone"]
+    def: "Copying a whole repository, history and all, onto your computer."
+  - term: GitHub issue
+    lesson: "14.5"
+    match: ["GitHub issue", "GitHub issues"]
+    def: "A numbered, tracked item on GitHub (a bug report, a request, a to-do) with its own discussion thread."
+  - term: pull request
+    lesson: "14.6"
+    match: ["pull request", "pull requests", "PR", "PRs"]
+    exact: true
+    def: "A proposal to merge a branch into main, showing the diff, a description, the automated checks and the discussion."
+  - term: diff
+    lesson: "14.6"
+    match: ["diff", "diffs"]
+    exact: true
+    def: "The exact line-by-line changes between two versions: removed lines in red, added lines in green."
+  - term: squash merge
+    lesson: "14.6"
+    match: ["squash merge", "squashed", "squashes"]
+    def: "Merging a pull request by turning all its branch's commits into one commit on main."
+  - term: code review
+    lesson: "14.7"
+    match: ["code review", "code reviews", "reviewer", "reviewers"]
+    def: "A second person reading a change before it merges, to check it's correct, does what was asked, and can be understood."
+  - term: code editor
+    lesson: "14.8"
+    match: ["code editor", "code editors"]
+    def: "A text editor built for code, with coloring, completion, search and live error marks. VS Code is the most used."
+  - term: IDE
+    lesson: "14.8"
+    exact: true
+    def: "Integrated development environment: a code editor bundled with tools to run, test and debug the program."
+  - term: code completion
+    lesson: "14.8"
+    match: ["code completion", "autocomplete"]
+    def: "An editor suggesting the rest of what you're typing. With AI, it can suggest whole lines or blocks."
+  - term: revert
+    lesson: "14.10"
+    match: ["revert", "reverts", "reverted", "git revert"]
+    def: "Undoing a commit by adding a new commit that exactly reverses it, so history stays honest."
+  - term: rebase
+    lesson: "14.11"
+    match: ["rebase", "rebased", "rebasing"]
+    def: "Replaying a branch's commits on top of the latest main, as if the work had started there."
+  - term: Dependabot
+    lesson: "14.12"
+    def: "GitHub's bot that watches a project's dependencies and opens pull requests to update them."
+  - term: git blame
+    lesson: "14.13"
+    def: "Shows, for each line of a file, the last commit that changed it and that commit's message."
+
+# Every link checked to exist (YouTube oEmbed) on 2026-12-15, with its real length.
+# audio: good  = works with the screen off, for Listen
+# audio: watch = leans on what's on screen; listed on the unit page only
+videos:
+  - id: zbKdDsNNOhg
+    title: "Version Control System Introduction - Georgia Tech - Software Development Process"
+    channel: Udacity
+    minutes: 3
+    audio: good
+    order: 1
+    covers: ["14.1"]
+  - id: 92sycL8ij-U
+    title: "Git Overview - Computerphile"
+    channel: Computerphile
+    minutes: 16
+    audio: good
+    order: 2
+    covers: ["14.1", "14.2", "14.9"]
+  - id: d9_fweNDjKw
+    title: "Better Code Reviews in 6 SIMPLE STEPS"
+    channel: Modern Software Engineering
+    minutes: 21
+    audio: good
+    order: 3
+    covers: ["14.7"]
+  - id: fWZylhIHF9w
+    title: "What Is an AI IDE? How AI Is Changing Developer & Coding Tools"
+    channel: IBM Technology
+    minutes: 9
+    audio: good
+    order: 4
+    covers: ["14.8"]
+  - id: hwP7WQkmECE
+    title: "Git Explained in 100 Seconds"
+    channel: Fireship
+    minutes: 2
+    audio: watch
+    order: 5
+    covers: ["14.1", "14.2", "14.3"]
+  - id: e9lnsKot_SQ
+    title: "How Git Works: Explained in 4 Minutes"
+    channel: ByteByteGo
+    minutes: 4
+    audio: watch
+    order: 6
+    covers: ["14.2", "14.3", "14.5"]
+  - id: DloR0BOGNU0
+    title: "Never fear merge conflicts again - git merge/pull tutorial"
+    channel: Philomatics
+    minutes: 5
+    audio: watch
+    order: 7
+    covers: ["14.4"]
+  - id: 0chZFIZLR_0
+    title: "Git MERGE vs REBASE: Everything You Need to Know"
+    channel: ByteByteGo
+    minutes: 5
+    audio: watch
+    order: 8
+    covers: ["14.4", "14.11"]
+  - id: 6HWw7rhwvtY
+    title: "What is GitHub Issues?"
+    channel: GitHub
+    minutes: 1
+    audio: watch
+    order: 9
+    covers: ["14.5"]
+  - id: 24bJBqjjvBs
+    title: "How pull requests actually work (visualized)"
+    channel: The Modern Coder
+    minutes: 3
+    audio: watch
+    order: 10
+    covers: ["14.6"]
+  - id: Mh8yZu01DI8
+    title: "What is Dependabot?"
+    channel: GitHub
+    minutes: 1
+    audio: watch
+    order: 11
+    covers: ["14.12"]
+  - id: KMxo3T_MTvY
+    title: "VS Code in 100 Seconds"
+    channel: Fireship
+    minutes: 3
+    audio: watch
+    order: 12
+    covers: ["14.8"]
+
+quiz:
+  - q: "A spreadsheet's history is a folder of files named final, final_v2 and final_v2_USE_THIS. What does version control add that this can't?"
+    options: ["Bigger files", "Faster opening", "One project with a labeled history of every change (who, when and why) and a reliable way back to any version", "Automatic spell-checking"]
+    answer: 2
+    bite: "14.1"
+    why: "Copies show that something changed, not what, who or why, and nobody is sure which one is current."
+  - q: "Every developer's laptop has a full copy of a repository. What does that mean if the shared copy is lost?"
+    options: ["Any laptop's copy can restore it, history and all", "The history is gone but the files survive", "Everything is lost", "Only the last week can be recovered"]
+    answer: 0
+    bite: "14.1"
+    why: "Git is distributed: every copy holds the complete history, not just the latest files."
+  - q: "One commit contains a bug fix, a new feature and some tidying. Why is that a problem later?"
+    options: ["Git can't store it", "It's slower", "It can't be pushed", "It's hard to review, hard to understand from its message, and can't undo the bug fix without also undoing the feature"]
+    answer: 3
+    bite: "14.2"
+    why: "Single-purpose commits can be read, reviewed and reverted on their own. Mixed ones drag everything along together."
+  - q: "A key is committed, pushed, and deleted in the very next commit. What must happen now?"
+    options: ["Nothing; it's deleted", "The key must be replaced, because the earlier snapshot still contains it", "Delete the repository", "Make the next commit message explain it"]
+    answer: 1
+    bite: "14.2"
+    why: "History is permanent and shared. Anyone with a copy can still read the old snapshot, so the key must be treated as leaked."
+  - q: "Why does a developer make a branch for even a small change?"
+    options: ["Main is read-only", "Branches compile faster", "So the change can be built and checked without touching the trusted version until it's ready", "It's required by GitHub"]
+    answer: 2
+    bite: "14.3"
+    why: "Branches are nearly free, and they keep work in progress off main until it has passed its checks."
+  - q: "Two pull requests both change the same line of the same file in different ways. What happens when the second one merges?"
+    options: ["Git keeps both lines", "The second silently wins", "The first is deleted", "Git reports a merge conflict for a person to resolve"]
+    answer: 3
+    bite: "14.4"
+    why: "Git can't tell which edit is right when both change the same lines, so it asks."
+  - q: "Two branches each add a database change numbered 00026, in differently named files. Why didn't git flag this?"
+    options: ["Git checks overlapping lines, not meaning; two new files don't overlap at all", "Git was switched off", "The files were too small", "Git only checks Go files"]
+    answer: 0
+    bite: "14.4"
+    why: "Only a check that understands the rule ('numbers must be unique') can catch it, which is what a dedicated CI check now does."
+  - q: "A developer committed all morning but never pushed. Their laptop dies. What's lost?"
+    options: ["Nothing, GitHub has it", "The morning's commits, which existed only on that laptop", "The whole repository", "Only the commit messages"]
+    answer: 1
+    bite: "14.5"
+    why: "Commits reach the shared copy only when pushed. Until then, the laptop is the only place they exist."
+  - q: "What's the difference between git and GitHub?"
+    options: ["GitHub is git's newer name", "Git is a website, GitHub a program", "Git keeps history on any computer; GitHub hosts shared copies and adds issues, pull requests and checks", "There is none"]
+    answer: 2
+    bite: "14.5"
+    why: "You can use git with no website at all. GitHub is one popular place to keep the shared copy."
+  - q: "Why does a good pull request do one thing only?"
+    options: ["GitHub limits their size", "It can be reviewed properly, checked, and reverted cleanly if it turns out wrong", "Smaller pull requests deploy faster", "It's a legal requirement"]
+    answer: 1
+    bite: "14.6"
+    why: "One purpose means one clear diff to read, one set of checks that mean something, and one clean undo if needed."
+  - q: "You didn't write a change and can't read its code. How can you still review it usefully?"
+    options: ["Count the lines", "Approve anything that's green", "Check the description matches what was asked, look at screenshots, and ask what was left out", "You can't"]
+    answer: 2
+    bite: "14.7"
+    why: "The most valuable review question is 'is this what was asked for?', and that needs knowledge of the request, not of code."
+  - q: "Why do teams leave spacing and style to automatic tools rather than reviewers?"
+    options: ["So human attention goes on meaning: correctness, safety and whether it does what was asked", "Reviewers can't see spaces", "Style doesn't matter at all", "It's faster to type"]
+    answer: 0
+    bite: "14.7"
+    why: "Machines check style perfectly and instantly. People are better spent on what machines can't judge."
+  - q: "A project keeps a file describing its commands and rules for its AI assistant. What problem does that solve?"
+    options: ["It makes the code compile", "It replaces code review", "It hides the code from the AI", "Each session would otherwise start knowing nothing about how the project works"]
+    answer: 3
+    bite: "14.8"
+    why: "Like a new hire's binder, it gives the assistant the project's commands and rules from the first minute."

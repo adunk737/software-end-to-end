@@ -1,0 +1,281 @@
+id: 13
+title: How systems are designed
+summary: One app vs many services, caching, background jobs, connecting to other systems
+intro: >-
+  How the pieces of a real system are arranged, and why: one program or many, where
+  copies are kept, what happens later instead of now, and how to work with other
+  companies' systems that can be slow, limited or down. Every choice here is a
+  tradeoff, and this unit is about seeing both sides. Eight short core lessons, five
+  optional deeper ones, and a 13-question quiz.
+
+# Key terms. Each is linked (tappable) on pages in LATER lessons, pointing
+# back to the lesson that teaches it. `match` lists the exact words to link
+# when the plain term would catch the wrong meaning; `exact: true` matches case.
+terms:
+  - term: monolith
+    lesson: "13.1"
+    match: ["monolith", "monoliths", "monolithic"]
+    def: "One program, built and deployed as a unit, that does all of an app's jobs."
+  - term: microservices
+    lesson: "13.1"
+    match: ["microservice", "microservices"]
+    def: "A design where an app is split into many small programs, each doing one job, talking to each other over the network."
+  - term: modular monolith
+    lesson: "13.1"
+    match: ["modular monolith"]
+    def: "One program whose insides are split into clear, separate modules, so pieces could be split off later if needed."
+  - term: TTL
+    lesson: "13.2"
+    match: ["TTL", "time to live"]
+    def: "Time to live: how long a cached copy may be used before it must be fetched fresh."
+  - term: cache invalidation
+    lesson: "13.2"
+    def: "Throwing away a cached copy because the original changed. Famously hard to time exactly right."
+  - term: job queue
+    lesson: "13.3"
+    match: ["job queue", "job queues"]
+    def: "A waiting list of work to do later. Requests add jobs; background workers take them off and do them."
+  - term: background worker
+    lesson: "13.3"
+    match: ["background worker", "background workers"]
+    def: "A loop running behind the scenes that takes jobs off a queue, does them, and records the result."
+  - term: background job
+    lesson: "13.3"
+    match: ["background job", "background jobs"]
+    def: "Work done out of the user's way, not while they wait: sending email, building a report, syncing data."
+  - term: scheduled sync
+    lesson: "13.4"
+    match: ["scheduled sync", "scheduled syncs"]
+    def: "A background job that runs on a timetable and copies data from another system into your own database."
+  - term: incremental sync
+    lesson: "13.4"
+    match: ["incremental sync", "incremental syncs", "incremental"]
+    def: "A sync that fetches only what's new or changed since the last run, instead of copying everything again."
+  - term: integration
+    lesson: "13.5"
+    match: ["integration", "integrations"]
+    def: "Your code connected to another company's system through its API, pulling data from it or sending data to it."
+  - term: rate limit
+    lesson: "13.5"
+    match: ["rate limit", "rate limits", "rate-limited", "rate limiting"]
+    def: "A cap on how many requests a caller may send in a period. Go over it and the API answers 429 Too Many Requests."
+  - term: timeout
+    lesson: "13.6"
+    match: ["timeout", "timeouts", "times out", "timed out"]
+    def: "A limit on how long to wait for an answer. When it passes, the call is treated as failed instead of waiting forever."
+  - term: retry
+    lesson: "13.6"
+    match: ["retry", "retries", "retried", "retrying"]
+    def: "Trying a failed request again, because the failure might be temporary."
+  - term: exponential backoff
+    lesson: "13.6"
+    match: ["exponential backoff", "backoff", "back off"]
+    def: "Waiting longer after each failed attempt, usually doubling (1s, 2s, 4s…), so retries don't swamp a struggling system."
+  - term: jitter
+    lesson: "13.6"
+    def: "A little randomness added to retry waits, so many clients don't all retry at the same instant."
+  - term: idempotent
+    lesson: "13.7"
+    match: ["idempotent", "idempotency"]
+    def: "Safe to do twice: doing it again has the same effect as doing it once. 'Set to 500' is idempotent; 'add 50' isn't."
+  - term: upsert
+    lesson: "13.7"
+    match: ["upsert", "upserts"]
+    def: "Update-or-insert: update the row with this key if it exists, add it if not. Re-running it creates no duplicates."
+  - term: scaling up
+    lesson: "13.8"
+    match: ["scaling up", "scale up", "vertical scaling"]
+    def: "Handling more load by moving to a bigger machine with more CPU and memory."
+  - term: scaling out
+    lesson: "13.8"
+    match: ["scaling out", "scale out", "horizontal scaling"]
+    def: "Handling more load by running more copies of an app on more machines, with a load balancer sharing the work."
+  - term: load balancer
+    lesson: "13.8"
+    match: ["load balancer", "load balancers"]
+    def: "A traffic director in front of several copies of an app, sending each incoming request to one of them."
+  - term: stateless
+    lesson: "13.8"
+    def: "Keeping nothing important in a server's own memory between requests, so any copy of the app can answer any request."
+  - term: outbox
+    lesson: "13.9"
+    match: ["outbox"]
+    def: "A database table of messages waiting to be sent, worked through by a background worker so requests never wait on delivery."
+  - term: sidecar
+    lesson: "13.10"
+    match: ["sidecar", "sidecars"]
+    def: "A small helper program that runs alongside a main app and does one job for it."
+  - term: NDJSON
+    lesson: "13.10"
+    exact: true
+    def: "Newline-delimited JSON: one complete JSON record per line, so it can be written and read a line at a time."
+  - term: polling
+    lesson: "13.12"
+    match: ["polling", "polls"]
+    def: "Asking another system over and over whether something is ready yet."
+  - term: webhook
+    lesson: "13.12"
+    match: ["webhook", "webhooks"]
+    def: "An address of yours that another system calls the moment something happens, instead of you asking repeatedly."
+  - term: UTC
+    lesson: "13.13"
+    exact: true
+    def: "Coordinated Universal Time: the world's reference clock, with no daylight saving. Servers usually run on it."
+
+# Every link checked to exist (YouTube oEmbed) on 2026-12-15, with its real length.
+# audio: good  = works with the screen off, for Listen
+# audio: watch = leans on what's on screen; listed on the unit page only
+videos:
+  - id: 3fwRmW8pgWU
+    title: "Monoliths vs Microservices | Explained in 5 Minutes"
+    channel: TechPrep
+    minutes: 5
+    audio: good
+    order: 1
+    covers: ["13.1"]
+  - id: rkXGSLf-rVQ
+    title: "David Heinemeier Hansson: Microservices vs. Monolith"
+    channel: CultRepo
+    minutes: 3
+    audio: good
+    order: 2
+    covers: ["13.1", "13.8"]
+  - id: xErwDaOc-Gs
+    title: "What is a Message Queue?"
+    channel: IBM Technology
+    minutes: 16
+    audio: good
+    order: 3
+    covers: ["13.3"]
+  - id: XAccGbtl3Z8
+    title: "Idempotency - What it is and How to Implement it"
+    channel: Alex Hyett
+    minutes: 8
+    audio: good
+    order: 4
+    covers: ["13.7"]
+  - id: xpDnVSmNFX0
+    title: "System Design BASICS: Horizontal vs. Vertical Scaling"
+    channel: Gaurav Sen
+    minutes: 8
+    audio: good
+    order: 5
+    covers: ["13.8"]
+  - id: sCR3SAVdyCc
+    title: "What is a Load Balancer?"
+    channel: IBM Technology
+    minutes: 8
+    audio: good
+    order: 6
+    covers: ["13.8"]
+  - id: dGAgxozNWFE
+    title: "Cache Systems Every Developer Should Know"
+    channel: ByteByteGo
+    minutes: 6
+    audio: watch
+    order: 7
+    covers: ["13.2"]
+  - id: Hvm2hOFb6gM
+    title: "System Design: Background Job-Processing Workers!"
+    channel: KodeKloud
+    minutes: 3
+    audio: watch
+    order: 8
+    covers: ["13.3", "13.9"]
+  - id: NByH-cau97A
+    title: "Retry Strategies: Exponential Backoff & Jitter Explained"
+    channel: CodeLucky
+    minutes: 4
+    audio: watch
+    order: 9
+    covers: ["13.6"]
+  - id: YXkOdWBwqaA
+    title: "Rate Limiter System Design: Token Bucket, Leaky Bucket, Scaling"
+    channel: ByteByteGo
+    minutes: 8
+    audio: watch
+    order: 10
+    covers: ["13.5", "13.11"]
+  - id: dvRFHG2-uYs
+    title: "Vertical Vs Horizontal Scaling: Key Differences You Should Know"
+    channel: ByteByteGo
+    minutes: 5
+    audio: watch
+    order: 11
+    covers: ["13.8"]
+  - id: x_jjhcDrISk
+    title: "Top 3 Things You Should Know About Webhooks!"
+    channel: ByteByteGo
+    minutes: 4
+    audio: watch
+    order: 12
+    covers: ["13.12"]
+
+# The unit quiz: core lessons only. `bite` says which lesson a question tests, so a
+# miss brings that lesson's flashcards forward.
+quiz:
+  - q: "A small team is starting a new internal app. Why might they choose one program over a set of microservices?"
+    options: ["One program is simpler to build, deploy and debug, and they can split pieces off later if there's a real need", "Microservices can't use databases", "Monoliths never crash", "Microservices are only for mobile apps"]
+    answer: 0
+    bite: "13.1"
+    why: "Splitting buys independence at the cost of network calls and moving parts. Small teams rarely need that independence on day one."
+  - q: "In a microservices design, what new kind of failure appears that a single program doesn't have?"
+    options: ["Typos", "The database runs out of rows", "Users forget passwords", "A call between services can be slow, time out or fail on the network"]
+    answer: 3
+    bite: "13.1"
+    why: "Inside one program, a function call can't get lost. Between services it's a network request, with all the ways those fail."
+  - q: "A server caches each facility's settings with a 10-minute TTL. An admin changes a setting. What will users see?"
+    options: ["The change instantly", "Possibly the old setting for up to 10 minutes", "An error until the cache clears", "The change only after a deploy"]
+    answer: 1
+    bite: "13.2"
+    why: "The cached copy is trusted until its TTL runs out. That staleness window is the price of the speed."
+  - q: "Which is the best candidate for caching?"
+    options: ["A total someone is about to approve", "A person's current permissions", "A list that takes several slow queries to build and changes twice a month", "A live count of unread messages"]
+    answer: 2
+    bite: "13.2"
+    why: "Slow to get and slow to change is the sweet spot. Data that must be current is a bad fit."
+  - q: "Why does sending email from a queue make the app feel faster?"
+    options: ["The click only waits for a row to be written; the slow sending happens afterwards in the background", "Queued emails are smaller", "Queues skip the mail server", "It sends fewer emails"]
+    answer: 0
+    bite: "13.3"
+    why: "Writing a note is quick and reliable. The worker handles the slow, unreliable part without anyone waiting."
+  - q: "Your app's dashboard reads synced UKG data. UKG goes down for maintenance at 9 a.m. What happens to the dashboard?"
+    options: ["It shows an error until UKG is back", "It deletes the synced data", "It keeps working from the last synced copy", "It switches to live mode"]
+    answer: 2
+    bite: "13.4"
+    why: "That independence is a main reason to sync: pages read your own copy, which doesn't depend on UKG being up."
+  - q: "An integration starts getting 429 responses. What's the right reaction?"
+    options: ["Send requests faster to catch up", "Switch off error logging", "Delete the API key", "Slow down: wait as asked, batch requests and keep fewer in flight"]
+    answer: 3
+    bite: "13.5"
+    why: "429 means you've hit their rate limit. Backing off and asking less often is the only fix."
+  - q: "Why do integration notes often record odd rules like 'this header must be present'?"
+    options: ["For decoration", "Because the other company's system can't be changed, so its quirks must be remembered where the code handles them", "To make code longer", "Because the law requires it"]
+    answer: 1
+    bite: "13.5"
+    why: "You can only adapt to someone else's system. Writing each quirk down saves the next person from rediscovering it."
+  - q: "A request to another system gets 400 Bad Request. Should the code retry it automatically?"
+    options: ["No: the request itself is wrong and will fail the same way again", "Yes, immediately", "Yes, with backoff", "Only on weekends"]
+    answer: 0
+    bite: "13.6"
+    why: "Retries are for temporary failures: timeouts, 429, 5xx. A 400 needs the request fixed, not repeated."
+  - q: "What does exponential backoff protect against?"
+    options: ["Typos in requests", "Expired passwords", "Slow screens", "Clients retrying so fast and so often that they keep a struggling system down"]
+    answer: 3
+    bite: "13.6"
+    why: "Growing waits spread retries out, giving the other system room to recover."
+  - q: "A call to 'charge $100' times out, and the code retries. Why is that dangerous?"
+    options: ["The retry will be slower", "The first call may have succeeded and only the answer was lost, so the customer could be charged twice", "Timeouts delete data", "It isn't dangerous"]
+    answer: 1
+    bite: "13.7"
+    why: "A timeout doesn't say whether the work happened. Retrying non-idempotent work can duplicate it."
+  - q: "A sync writes 'set June's balance for account 4000 to $12,500', keyed by account and month. It runs twice by accident. What's the result?"
+    options: ["Two rows for June", "The balance is $25,000", "One row, $12,500: the second run just sets the same value", "An error"]
+    answer: 2
+    bite: "13.7"
+    why: "An upsert keyed by account and month is idempotent. Running it again changes nothing."
+  - q: "An app is scaled out to three copies, and each schedules the nightly sync. What's needed to keep it running once?"
+    options: ["Nothing, schedulers coordinate automatically", "A bigger server", "One copy put in charge of the job, or a lock only one run can hold", "A longer TTL"]
+    answer: 2
+    bite: "13.8"
+    why: "Each copy has its own scheduler. Without coordination, the job runs once per copy."

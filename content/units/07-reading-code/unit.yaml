@@ -1,0 +1,248 @@
+id: 7
+title: Reading code
+summary: Variables, conditions, loops, functions, errors
+intro: >-
+  You don't need to write code to read it. A handful of ideas — variables, types,
+  conditions, loops, functions, collections and errors — make up most of every
+  program in every language. This unit teaches you to recognize them, say each
+  line in plain English, and follow a real piece of PayrollHub from top to bottom.
+
+# Key terms. Each is linked (tappable) on pages in LATER lessons, pointing
+# back to the lesson that teaches it. `match` lists the exact words to link
+# when the plain term would catch the wrong meaning; `exact: true` matches case.
+terms:
+  - term: variable
+    lesson: "7.1"
+    match: ["variable", "variables"]
+    def: "A name that holds a value, like a labeled spreadsheet cell. The value can change as the program runs."
+  - term: constant
+    lesson: "7.1"
+    match: ["constant", "constants"]
+    def: "A name for a value that never changes while the program runs, like hoursPerYear = 2080."
+  - term: data type
+    lesson: "7.2"
+    match: ["data type", "data types"]
+    def: "The kind of value something is (whole number, decimal, text, true/false, date), which decides what you can do with it."
+  - term: string
+    lesson: "7.2"
+    match: ["string", "strings"]
+    def: "A piece of text in code, written in quotes. Short for 'a string of characters'."
+  - term: integer
+    lesson: "7.2"
+    match: ["integer", "integers"]
+    def: "A whole number, with no fraction: 40, not 40.5."
+  - term: boolean
+    lesson: "7.2"
+    match: ["boolean", "booleans"]
+    def: "A value that can only be true or false. Every condition's answer is one."
+  - term: if statement
+    lesson: "7.3"
+    match: ["if statement", "if statements", "if/else"]
+    def: "Code that runs a block only when a condition is true, with else saying what to do otherwise."
+  - term: loop
+    lesson: "7.4"
+    match: ["loop", "loops"]
+    def: "Code that repeats a block: for each item in a collection, a set number of times, or while a condition is true."
+  - term: infinite loop
+    lesson: "7.4"
+    match: ["infinite loop", "infinite loops"]
+    def: "A loop whose stopping condition never becomes true, so the program hangs or uses all the CPU."
+  - term: function
+    lesson: "7.5"
+    match: ["function", "functions"]
+    def: "A named, reusable piece of code that takes inputs (parameters) and gives back an output (a return value)."
+  - term: parameter
+    lesson: "7.5"
+    match: ["parameter", "parameters"]
+    def: "One of a function's named inputs, listed in parentheses after its name."
+  - term: return value
+    lesson: "7.5"
+    match: ["return value", "return values"]
+    def: "What a function hands back when it finishes, to the code that called it."
+  - term: function signature
+    lesson: "7.5"
+    match: ["function signature", "function signatures"]
+    def: "A function's first line: its name, its parameters and their types, and what it returns."
+  - term: key-value pair
+    lesson: "7.6"
+    match: ["key-value pair", "key-value pairs"]
+    def: "One entry in a map: a key you look up by (an employee ID) and the value stored under it (a salary)."
+  - term: error handling
+    lesson: "7.7"
+    match: ["error handling", "handle errors", "handles errors"]
+    def: "Code that expects failures and decides what to do: stop and report, skip and carry on, retry, or fall back."
+  - term: exception
+    lesson: "7.7"
+    match: ["exception", "exceptions"]
+    def: "An error that's thrown, jumps out of the normal flow, and travels up until a try/catch handles it."
+  - term: try/catch
+    lesson: "7.7"
+    match: ["try/catch", "try-catch"]
+    def: "The block that runs risky code (try) and says what to do if it throws an exception (catch)."
+  - term: code tracing
+    lesson: "7.8"
+    match: ["code tracing", "tracing code", "trace the code"]
+    def: "Following code line by line with example values, writing down what each variable holds as you go."
+  - term: operator
+    lesson: "7.9"
+    match: ["operator", "operators"]
+    def: "A symbol that does something to values: + adds, == compares, && combines, = stores."
+  - term: off-by-one error
+    lesson: "7.10"
+    match: ["off-by-one", "off by one"]
+    def: "A bug where something happens one time too many or too few, often at the first or last item."
+  - term: zero-based counting
+    lesson: "7.11"
+    match: ["zero-based", "count from 0", "counting from 0"]
+    def: "Numbering list positions from 0, so the first item is [0]. Most languages do it; spreadsheets don't."
+
+# Every link checked to exist (YouTube oEmbed) on 2026-12-15, with its real length.
+# audio: good  = works with the screen off, for Listen
+# audio: watch = leans on what's on screen; listed on the unit page only
+videos:
+  - id: l26oaHV7D40
+    title: "Programming Basics: Statements & Functions"
+    channel: "Crash Course Computer Science #12"
+    minutes: 12
+    audio: good
+    order: 1
+    covers: ["7.1", "7.3", "7.4", "7.5"]
+  - id: A37-3lflh8I
+    title: "What Are Data Types?"
+    channel: Jabrils
+    minutes: 4
+    audio: good
+    order: 2
+    covers: ["7.2"]
+  - id: TuLIK7DcPWs
+    title: "CS Discoveries: Conditionals"
+    channel: CodeAI (Code.org)
+    minutes: 2
+    audio: good
+    order: 3
+    covers: ["7.3"]
+  - id: y3rCKJNOwpA
+    title: "CS Principles: Conditionals - Part 1 Boolean Expressions"
+    channel: CodeAI (Code.org)
+    minutes: 3
+    audio: good
+    order: 4
+    covers: ["7.2", "7.3"]
+  - id: XTZVbmz7LpY
+    title: "BEST WAY to read and understand code"
+    channel: The Cherno
+    minutes: 17
+    audio: good
+    order: 5
+    covers: ["7.8", "7.13"]
+  - id: 52RHZdBSjTw
+    title: "Variables and assignment | Intro to CS - Python"
+    channel: Khan Academy
+    minutes: 5
+    audio: watch
+    order: 6
+    covers: ["7.1"]
+  - id: G8hfAk4PfOM
+    title: "CS Principles: Using Loops"
+    channel: CodeAI (Code.org)
+    minutes: 6
+    audio: watch
+    order: 7
+    covers: ["7.4"]
+  - id: NBwlNBE9Fl0
+    title: "Calling & Defining Functions"
+    channel: CodeAI (Code.org)
+    minutes: 3
+    audio: watch
+    order: 8
+    covers: ["7.5"]
+  - id: k7Ji1E97-V0
+    title: "CS Principles: Functions with Parameters"
+    channel: CodeAI (Code.org)
+    minutes: 5
+    audio: watch
+    order: 9
+    covers: ["7.5"]
+  - id: cFTFtuEQ-10
+    title: "try, catch, finally, throw - error handling in JavaScript"
+    channel: freeCodeCamp
+    minutes: 6
+    audio: watch
+    order: 10
+    covers: ["7.7"]
+  - id: HW__or3B9pw
+    title: "Tracing variables | Intro to CS - Python"
+    channel: Khan Academy
+    minutes: 6
+    audio: watch
+    order: 11
+    covers: ["7.8"]
+
+# The unit quiz: core lessons only. `bite` says which lesson a question tests,
+# so a miss brings that lesson's flashcards forward.
+quiz:
+  - q: "After these lines run, what is `total`? `total = 10` then `total = total + 5`"
+    options: ["10", "15", "5", "An error, because total can't equal total + 5"]
+    answer: 1
+    bite: "7.1"
+    why: "= means store, not equals. Work out the right side (10 + 5) and store 15 back in total."
+  - q: "Why name a value `hoursPerYear` instead of just writing 2080 everywhere?"
+    options: ["The name explains what the number means, and changing it means changing one line", "It runs faster", "2080 isn't allowed in code", "Constants are required by law"]
+    answer: 0
+    bite: "7.1"
+    why: "A constant gives a fixed number a meaning and one home."
+  - q: "A column of IDs imported as text sorts as \"10\", \"2\", \"9\". What's going on?"
+    options: ["The data is corrupt", "The sort is random", "Numbers can't be sorted", "They're strings, which sort character by character, so '1' comes before '2'"]
+    answer: 3
+    bite: "7.2"
+    why: "The type decides how values behave. As numbers they'd sort 2, 9, 10."
+  - q: "What will this show when n is 1? `n === 1 ? \"procedure\" : \"procedures\"`"
+    options: ["procedures", "1", "procedure", "true"]
+    answer: 2
+    bite: "7.3"
+    why: "Read ? as 'then' and : as 'otherwise'. n is 1, so the first choice is used."
+  - q: "In an if / else if chain, two conditions are both true. What happens?"
+    options: ["Only the first true one runs; the rest are skipped", "Both branches run", "Neither runs", "The program asks the user"]
+    answer: 0
+    bite: "7.3"
+    why: "The chain stops at the first match, which is why the order of the checks matters."
+  - q: "A loop over 300 employees has `if emp.Terminated { continue }` at the top. What does it do?"
+    options: ["Stops the loop at the first terminated employee", "Skips terminated employees and carries on with the rest", "Runs only for terminated employees", "Deletes terminated employees"]
+    answer: 1
+    bite: "7.4"
+    why: "continue skips the rest of this time round. break would have stopped the loop."
+  - q: "A screen freezes and the browser says the page isn't responding. Which loop problem is a likely cause?"
+    options: ["A loop that ran once", "A loop over an empty list", "A loop with a comment in it", "An infinite loop whose stopping condition never becomes true"]
+    answer: 3
+    bite: "7.4"
+    why: "A loop that never ends keeps the page busy forever."
+  - q: "From the signature `func hourlyEquivalent(rate float64, payType string) float64`, what can you tell without reading the inside?"
+    options: ["It takes a decimal number and a piece of text, and gives back a decimal number", "Nothing", "It saves to the database", "It only works for salaried staff"]
+    answer: 0
+    bite: "7.5"
+    why: "The signature lists the inputs and their types, then the output type."
+  - q: "Why does it help that PayrollHub's pay-change logic calls one function to convert both rates?"
+    options: ["It's shorter to type", "Functions can't have bugs", "Both sides are converted the same way, and a fix to the function fixes every caller", "It makes the page load faster"]
+    answer: 2
+    bite: "7.5"
+    why: "One function, one rule, used everywhere it's needed."
+  - q: "A list has 5 items. What is the position of the last one in most languages?"
+    options: ["5", "0", "4", "6"]
+    answer: 2
+    bite: "7.6"
+    why: "Positions count from 0, so five items sit at 0, 1, 2, 3 and 4."
+  - q: "You need to find a person's annual earnings by employee ID, thousands of times. Which collection fits?"
+    options: ["A map from employee ID to earnings", "A list, searched from the top each time", "A single string", "A boolean"]
+    answer: 0
+    bite: "7.6"
+    why: "Looking up a value by a key is what maps are for."
+  - q: "What's the problem with code that catches an error and does nothing with it?"
+    options: ["Nothing; the error is handled", "It runs slower", "It causes a syntax error", "The failure is hidden, so nobody knows something went wrong"]
+    answer: 3
+    bite: "7.7"
+    why: "Swallowing an error turns a loud failure into a quiet bug. Handling means deciding, and usually recording, what happened."
+  - q: "Tracing the lesson's snippet, an employee has salary 0 and rate 0. What's stored?"
+    options: ["0", "Nothing: neither condition is true, so the loop moves on", "2080", "An error"]
+    answer: 1
+    bite: "7.8"
+    why: "Both checks need a value above zero. With neither true, no branch runs."

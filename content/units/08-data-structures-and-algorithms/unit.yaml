@@ -1,0 +1,267 @@
+id: 8
+title: Data structures and algorithms
+summary: Lists, maps, trees, searching and sorting, why some code is slow
+intro: >-
+  How data is arranged, and the methods used to work on it, decide whether a
+  screen answers instantly or makes you wait. This unit covers the everyday
+  structures (lists, maps, sets, stacks, queues, trees and graphs), searching
+  and sorting, and the intuition behind Big-O, so that "that's an N+1" makes
+  sense when a developer says it.
+
+# Key terms. Each is linked (tappable) on pages in LATER lessons, pointing
+# back to the lesson that teaches it. `match` lists the exact words to link
+# when the plain term would catch the wrong meaning; `exact: true` matches case.
+terms:
+  - term: data structure
+    lesson: "8.1"
+    match: ["data structure", "data structures"]
+    def: "A way of arranging data in memory so that particular jobs, like finding or adding things, are quick."
+  - term: algorithm
+    lesson: "8.1"
+    match: ["algorithm", "algorithms"]
+    def: "A precise, step-by-step method for a job that always finishes, for every possible input."
+  - term: array
+    lesson: "8.2"
+    match: ["array", "arrays"]
+    def: "A list of items stored side by side in numbered slots, usually counted from 0. Reading a slot by its number is instant."
+  - term: linked list
+    lesson: "8.2"
+    match: ["linked list", "linked lists"]
+    def: "A list where each item holds a pointer to the next. Quick to insert into anywhere; slow to reach item 500, which means following 500 links."
+  - term: map
+    lesson: "8.3"
+    match: ["hash map", "hash maps", "dictionary", "dictionaries"]
+    def: "A collection of key-value pairs (also called a dictionary). Give it a key and it returns the value almost instantly, however big it is."
+  - term: set
+    lesson: "8.4"
+    match: ["sets of"]
+    def: "A collection in which each item appears only once. Good for removing duplicates and asking 'have I seen this?' quickly."
+  - term: stack
+    lesson: "8.4"
+    match: ["LIFO", "last in, first out"]
+    def: "A collection used last in, first out, like a pile of plates. Undo and the Back button work this way."
+  - term: queue
+    lesson: "8.4"
+    match: ["queue", "queues", "FIFO", "first in, first out"]
+    def: "A collection used first in, first out, like a line at a counter. Used for work waiting its turn."
+  - term: tree
+    lesson: "8.5"
+    match: ["tree", "trees"]
+    def: "Items arranged with one at the top (the root) and every other item having exactly one parent. Org charts, folders, drill-down reports."
+  - term: graph
+    lesson: "8.5"
+    match: ["graph structure", "directed graph"]
+    def: "Items (nodes) joined by connections (edges) in any pattern, with no single top. Road maps, social networks, software dependencies."
+  - term: linear search
+    lesson: "8.6"
+    def: "Searching by checking each item in turn. Works on anything, but the work grows in step with the data."
+  - term: binary search
+    lesson: "8.6"
+    def: "Searching sorted data by checking the middle and discarding half each time. About 20 looks for a million items."
+  - term: sort key
+    lesson: "8.7"
+    match: ["sort key", "sort keys"]
+    def: "The value items are put in order by, such as name, date or hours. Ties need a second key."
+  - term: Big-O
+    lesson: "8.8"
+    match: ["Big-O", "Big O"]
+    def: "A way of describing how work grows as data grows: O(1) stays flat, O(n) grows in step, O(n²) grows with the square."
+  - term: N+1 problem
+    lesson: "8.8"
+    match: ["N+1"]
+    exact: true
+    def: "Fetching a list with one database query and then one more query per row. Fine with a few rows, slow with thousands; fixed by fetching everything at once."
+  - term: hash table
+    lesson: "8.9"
+    match: ["hash table", "hash tables"]
+    def: "The structure behind most maps and sets: a hash of each key picks the slot its value lives in, so lookups go straight there."
+  - term: collision
+    lesson: "8.9"
+    match: ["hash collision", "hash collisions"]
+    def: "Two different keys whose hashes point at the same slot in a hash table. Expected, and handled by checking the few items in that slot."
+  - term: call stack
+    lesson: "8.10"
+    match: ["call stack"]
+    def: "The stack a running program uses to remember which tasks it's in the middle of and where to return to."
+  - term: recursion
+    lesson: "8.10"
+    match: ["recursion", "recursive"]
+    def: "Solving a problem by handing smaller copies of it back to the same procedure, until a case is simple enough to answer directly."
+  - term: stack overflow
+    lesson: "8.10"
+    match: ["stack overflow"]
+    def: "A crash from the call stack running out of room, usually because recursion never reached its stopping point."
+  - term: Dijkstra's algorithm
+    lesson: "8.11"
+    match: ["Dijkstra"]
+    def: "A 1956 method for finding the shortest route through a graph by always settling the nearest unsettled place next."
+  - term: merge sort
+    lesson: "8.12"
+    def: "A fast sort: split the pile in half repeatedly down to single items, then merge sorted piles back together."
+  - term: quicksort
+    lesson: "8.12"
+    def: "A fast sort invented by Tony Hoare: pick a pivot, put smaller items on one side and larger on the other, repeat on each side."
+  - term: stable sort
+    lesson: "8.12"
+    match: ["stable sort", "stable sorting", "sorts stably"]
+    def: "A sort that keeps items with equal keys in the order they already had."
+  - term: memoization
+    lesson: "8.13"
+    match: ["memoization", "memoize", "memoized"]
+    def: "Remembering the answer to a piece of work, keyed by its inputs, so the same question asked again is answered from memory."
+
+# Every link checked to exist (YouTube oEmbed) on 2026-12-15, with its real length.
+# audio: good  = works with the screen off, for Listen
+# audio: watch = leans on what's on screen; listed on the unit page only
+videos:
+  - id: 6hfOvs8pY1k
+    title: "What's an algorithm?"
+    channel: TED-Ed (David J. Malan)
+    minutes: 5
+    audio: good
+    order: 1
+    covers: ["8.1", "8.6"]
+  - id: DuDz6B4cqVc
+    title: "Data Structures"
+    channel: "Crash Course Computer Science, episode 14"
+    minutes: 10
+    audio: good
+    order: 2
+    covers: ["8.2", "8.4", "8.5"]
+  - id: rL8X2mlNHPM
+    title: "Intro to Algorithms"
+    channel: "Crash Course Computer Science, episode 13"
+    minutes: 12
+    audio: good
+    order: 3
+    covers: ["8.7", "8.8", "8.11"]
+  - id: WaNLJf8xzC4
+    title: "What's the fastest way to alphabetize your bookshelf?"
+    channel: TED-Ed (Chand John)
+    minutes: 5
+    audio: good
+    order: 4
+    covers: ["8.7", "8.12"]
+  - id: FqR5vESuKe0
+    title: "Latency Numbers Programmer Should Know"
+    channel: ByteByteGo
+    minutes: 6
+    audio: watch
+    order: 5
+    covers: ["8.8"]
+  - id: g2o22C3CRfU
+    title: "Big-O Notation in 100 Seconds"
+    channel: Fireship
+    minutes: 2
+    audio: watch
+    order: 6
+    covers: ["8.8"]
+  - id: x2CRZaN2xgM
+    title: "Big-O Notation in 3 Minutes"
+    channel: ByteByteGo
+    minutes: 3
+    audio: watch
+    order: 7
+    covers: ["8.8"]
+  - id: MFhxShGxHWc
+    title: "Binary Search Algorithm in 100 Seconds"
+    channel: Fireship
+    minutes: 2
+    audio: watch
+    order: 8
+    covers: ["8.6"]
+  - id: T98PIp4omUA
+    title: "Binary Search"
+    channel: CS50 Shorts (Harvard)
+    minutes: 10
+    audio: watch
+    order: 9
+    covers: ["8.6"]
+  - id: 9oKpRTBfNXo
+    title: "Python Hash Sets Explained & Demonstrated"
+    channel: Computerphile
+    minutes: 19
+    audio: watch
+    order: 10
+    covers: ["8.3", "8.9"]
+  - id: hVsNqhEthOk
+    title: "Stacks"
+    channel: CS50 Shorts (Harvard)
+    minutes: 14
+    audio: watch
+    order: 11
+    covers: ["8.4", "8.10"]
+  - id: GazC3A4OQTE
+    title: "Dijkstra's Algorithm"
+    channel: Computerphile
+    minutes: 11
+    audio: watch
+    order: 12
+    covers: ["8.11"]
+
+quiz:
+  - q: "Two offices keep the same 5,000 employee records: one in a pile in arrival order, one sorted by last name. Which questions does the sorted one answer faster?"
+    options: ["None; they hold the same data", "'Who arrived most recently?'", "'Is Rivera here?', because you can search by halves", "Every possible question"]
+    answer: 2
+    bite: "8.1"
+    why: "The arrangement decides which questions are quick. Sorting by name helps name lookups; it does nothing for arrival order."
+  - q: "Code mostly jumps to items by position and rarely inserts in the middle. Which structure suits it?"
+    options: ["An array", "A linked list", "A queue", "A stack"]
+    answer: 0
+    bite: "8.2"
+    why: "An array reaches any position in one step. A linked list would have to follow the chain from the start every time."
+  - q: "Why is adding to the front of a very long array slower than adding to the end?"
+    options: ["The front is further away in memory", "It isn't slower", "Arrays only allow adding at the end", "Every existing item has to shift along one slot to make room"]
+    answer: 3
+    bite: "8.2"
+    why: "The slots are side by side, so making room at the front means moving everything after it."
+  - q: "Code needs to find each employee's facility, by ID, thousands of times. Which structure fits best?"
+    options: ["A plain list of employees, searched each time", "A map from employee ID to facility", "A stack", "A queue"]
+    answer: 1
+    bite: "8.3"
+    why: "A map goes straight from the key to the value, so each of the thousands of lookups is instant."
+  - q: "A map lookup for 'Mountain View Rehab' finds nothing, though 'Mountain View' is in the map. Why?"
+    options: ["The map is broken", "Maps only hold numbers", "Map keys must match exactly; similar isn't the same", "The map is too full"]
+    answer: 2
+    bite: "8.3"
+    why: "Maps compare keys exactly. Matching names loosely is a separate job the code has to do on purpose."
+  - q: "An app's Undo button reverses your most recent change first. Which structure is it using?"
+    options: ["A queue", "A stack", "A set", "A tree"]
+    answer: 1
+    bite: "8.4"
+    why: "Last in, first out: the newest change sits on top of the pile and comes off first."
+  - q: "Emails waiting to be sent should go out in the order they were requested. Which structure fits?"
+    options: ["A queue", "A stack", "A set", "A tree"]
+    answer: 0
+    bite: "8.4"
+    why: "First in, first out: the earliest request is sent first."
+  - q: "A report drills from region to building to department to person. What shape is that?"
+    options: ["A flat list", "A queue", "A graph with no top", "A tree: each level sits under exactly one level above"]
+    answer: 3
+    bite: "8.5"
+    why: "Each person is in one department, each department in one building, each building in one region. One parent each: a tree."
+  - q: "A sorted list doubles from 1 million to 2 million names. How many more looks does a binary search need, at most?"
+    options: ["About 20 more", "About 1 more", "About a million more", "Twice as many"]
+    answer: 1
+    bite: "8.6"
+    why: "Each look halves what's left, so doubling the data adds a single look."
+  - q: "Why can't binary search be used on an unsorted list?"
+    options: ["It's too slow", "Unsorted lists are too short", "Looking at the middle item tells you nothing about which half the target is in", "It can, just more slowly"]
+    answer: 2
+    bite: "8.6"
+    why: "Binary search discards half based on a comparison with the middle. That only works when items are in order."
+  - q: "Dates stored as text like '03/15/2026' sort into the wrong order. What's the usual fix?"
+    options: ["Write them year first, like 2026-03-15", "Sort them twice", "Store them as images", "Remove the slashes"]
+    answer: 0
+    bite: "8.7"
+    why: "Text is compared from the first character. Putting the year first makes text order match date order."
+  - q: "A page loads 200 rows, then makes one more database query per row for its details. What's the problem called, and the usual fix?"
+    options: ["A stack overflow; add memory", "A memory leak; restart the server", "A race condition; add a lock", "The N+1 problem; fetch all the details in one query and match them up in a map"]
+    answer: 3
+    bite: "8.8"
+    why: "201 trips to the database instead of 2. One query for all the details, matched by ID in a map, fixes it."
+  - q: "A check compares every employee with every other employee. It takes 1 second for 1,000 people. About how long for 10,000?"
+    options: ["About 10 seconds", "About 2 seconds", "About 100 seconds", "About 1 second"]
+    answer: 2
+    bite: "8.8"
+    why: "Everyone-with-everyone grows with the square: 10 times the people is about 100 times the work."

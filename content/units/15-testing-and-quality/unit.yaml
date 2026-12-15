@@ -1,0 +1,246 @@
+id: 15
+title: Testing and quality
+summary: Kinds of tests, automated checks, why a green pull request matters
+intro: >-
+  How developers know a change works before anyone uses it: the different kinds
+  of tests, the data they run on, the checks that run on every pull request, and
+  what a green result does and doesn't promise. After this unit, "it's green" and
+  "that test is flaky" will mean something precise.
+
+# Key terms. Each is linked (tappable) on pages in LATER lessons, pointing
+# back to the lesson that teaches it. `match` lists the exact words to link
+# when the plain term would catch the wrong meaning; `exact: true` matches case.
+terms:
+  - term: automated test
+    lesson: "15.1"
+    match: ["automated test", "automated tests"]
+    def: "A small program that runs part of your program with known inputs and checks the result is what it should be."
+  - term: test suite
+    lesson: "15.1"
+    match: ["test suite", "test suites"]
+    def: "All of a project's tests together, run as one."
+  - term: regression
+    lesson: "15.1"
+    match: ["regression", "regressions"]
+    def: "Something that used to work, broken by a later change. Catching them is a test suite's main job."
+  - term: unit test
+    lesson: "15.2"
+    match: ["unit test", "unit tests"]
+    def: "A test of one small piece of code, such as one function, on its own. Runs in milliseconds."
+  - term: assertion
+    lesson: "15.2"
+    match: ["assertion", "assertions"]
+    def: "The line in a test that states what must be true. If it isn't, the test fails and shows expected versus actual."
+  - term: integration test
+    lesson: "15.3"
+    match: ["integration test", "integration tests"]
+    def: "A test that checks pieces working together, often the code plus a real database."
+  - term: end-to-end test
+    lesson: "15.4"
+    match: ["end-to-end test", "end-to-end tests", "e2e"]
+    def: "A test that drives the whole app like a user: a real browser on real screens, with the real server and database behind them."
+  - term: Playwright
+    lesson: "15.4"
+    exact: true
+    def: "A tool that drives a real browser from a script for end-to-end tests: go here, click this, expect that."
+  - term: test pyramid
+    lesson: "15.4"
+    def: "The usual balance of tests: many fast unit tests, fewer integration tests, a few slow end-to-end tests."
+  - term: deterministic
+    lesson: "15.5"
+    def: "Giving the same result every time for the same code: no dependence on leftovers, timing or today's date."
+  - term: fresh database
+    lesson: "15.5"
+    match: ["fresh database", "scratch database"]
+    def: "A test database built from nothing for each run, so no leftovers can change a result."
+  - term: continuous integration
+    lesson: "15.6"
+    match: ["continuous integration", "CI check", "CI checks"]
+    def: "Building and running every automated check on a server for every change, and reporting the result on the pull request."
+  - term: green
+    lesson: "15.6"
+    match: ["green checks", "all green", "goes green", "went green", "turns green"]
+    def: "Every automated check passed on this exact code. Not proof the feature is right, or that untested parts work."
+  - term: static analysis
+    lesson: "15.7"
+    def: "Checking code by reading it rather than running it. Linters, formatters and type checkers all do it."
+  - term: linter
+    lesson: "15.7"
+    match: ["linter", "linters", "linting"]
+    def: "A tool that reads code without running it and flags suspicious patterns, like an unused value or a likely typo."
+  - term: type checker
+    lesson: "15.7"
+    match: ["type checker", "type checkers", "type checking", "type-checks"]
+    def: "A tool that checks, without running code, that every value is used as the kind of thing it is."
+  - term: svelte-check
+    lesson: "15.7"
+    def: "The type checker for Svelte screens. In PayrollHub it runs as pnpm check, and any error fails the pull request."
+  - term: flaky test
+    lesson: "15.8"
+    match: ["flaky test", "flaky tests", "flaky", "flakes"]
+    def: "A test that passes sometimes and fails sometimes on the same code, because it depends on timing, data or the machine."
+  - term: quarantine
+    lesson: "15.8"
+    match: ["quarantine", "quarantined"]
+    def: "Taking a known-flaky test out of the gate for now, with a tracked note to fix it. Meant to be temporary."
+  - term: code coverage
+    lesson: "15.9"
+    match: ["code coverage", "test coverage"]
+    def: "The share of a program's lines that run at least once during the tests. Shows gaps, not correctness."
+  - term: test-driven development
+    lesson: "15.11"
+    match: ["test-driven development", "TDD"]
+    def: "Writing the test first: a failing test (red), the least code to pass it (green), then tidying (refactor)."
+  - term: test double
+    lesson: "15.12"
+    match: ["test double", "test doubles", "mocks", "stub", "stubs"]
+    def: "A stand-in for a real system (an outside API, an email service) that a test uses so it runs fast and safely."
+
+# Every link checked to exist (YouTube oEmbed) on 2026-12-15, with its real length.
+# audio: good  = works with the screen off, for Listen
+# audio: watch = leans on what's on screen; listed on the unit page only
+videos:
+  - id: YaXJeUkBe4Y
+    title: "5 Types of Testing Software Every Developer Needs to Know!"
+    channel: Alex Hyett
+    minutes: 6
+    audio: good
+    order: 1
+    covers: ["15.2", "15.3", "15.4"]
+  - id: 1Xbt3n4phFg
+    title: "What is the testing pyramid?"
+    channel: The Test Lead
+    minutes: 6
+    audio: good
+    order: 2
+    covers: ["15.4"]
+  - id: 1er2cjUq1UI
+    title: "What is Continuous Integration?"
+    channel: IBM Technology
+    minutes: 6
+    audio: good
+    order: 3
+    covers: ["15.6"]
+  - id: Mhe-quHWe60
+    title: "3 Steps to Fix Flaky Tests"
+    channel: Semaphore
+    minutes: 8
+    audio: good
+    order: 4
+    covers: ["15.8"]
+  - id: H4Hf3pji7Fw
+    title: "What is TDD? What is Test Driven Development?"
+    channel: Development That Pays
+    minutes: 5
+    audio: good
+    order: 5
+    covers: ["15.11"]
+  - id: u6QfIXgjwGQ
+    title: "Software Testing Explained in 100 Seconds"
+    channel: Fireship
+    minutes: 2
+    audio: watch
+    order: 6
+    covers: ["15.1", "15.2"]
+  - id: 4-LwodVujTg
+    title: "Get started with end-to-end testing: Playwright | Episode 1 - Introduction"
+    channel: Visual Studio Code
+    minutes: 1
+    audio: watch
+    order: 7
+    covers: ["15.4"]
+  - id: gj11Z9QIfJU
+    title: "What is a Linter? | Clean Code Tutorial"
+    channel: Scrimba
+    minutes: 2
+    audio: watch
+    order: 8
+    covers: ["15.7"]
+  - id: HDQXWr5TOnI
+    title: "What is a Linter and Why You Should Use One | Linters EXPLAINED"
+    channel: CoderDave
+    minutes: 7
+    audio: watch
+    order: 9
+    covers: ["15.7"]
+  - id: sGVbncoW8VI
+    title: "What is a Flaky Test? — Quick QA & Dev Explanation"
+    channel: QA and Dev Tips
+    minutes: 1
+    audio: watch
+    order: 10
+    covers: ["15.8"]
+  - id: ZNXRonXkMgg
+    title: "What is code coverage? | Snack of the Week"
+    channel: Sentry
+    minutes: 3
+    audio: watch
+    order: 11
+    covers: ["15.9"]
+
+quiz:
+  - q: "A change to the overtime screen breaks the PTO report, which nobody touched. What is this called, and what catches it?"
+    options: ["A conflict; git catches it", "A regression; tests of the PTO report that run on every change", "A flake; re-running catches it", "A typo; the linter catches it"]
+    answer: 1
+    bite: "15.1"
+    why: "Regressions break old things through new changes. Only a suite that re-checks everything on every change notices them."
+  - q: "Why does a good test suite make developers, and AI assistants, more willing to change code?"
+    options: ["It makes code shorter", "It removes the need for review", "Breaking an existing rule turns a test red within minutes, so changes stop being gambles", "It slows changes down"]
+    answer: 2
+    bite: "15.1"
+    why: "Without tests, nobody knows what a change broke. With them, every rule is re-checked automatically."
+  - q: "A unit test for a pay function fails, showing 'expected 60, got 0'. What does that tell you?"
+    options: ["Exactly which function and which case broke, because the test checks one small piece", "The database is down", "The browser crashed", "Nothing useful"]
+    answer: 0
+    bite: "15.2"
+    why: "That's the strength of unit tests: one small piece, one reason to fail, a clear expected-versus-actual."
+  - q: "A query passes every unit test but fails the first time it runs against Postgres. Which kind of test was missing?"
+    options: ["An end-to-end test", "A linter", "A unit test", "An integration test against a real database"]
+    answer: 3
+    bite: "15.3"
+    why: "Some mistakes only exist when the real pieces meet. A real database is the only thing that can say a query is wrong."
+  - q: "Why does a team keep many unit tests but only a few end-to-end tests?"
+    options: ["End-to-end tests are less accurate", "End-to-end tests are slow and fragile, so they're kept for the journeys that matter most", "Unit tests catch everything", "End-to-end tests can't use a browser"]
+    answer: 1
+    bite: "15.4"
+    why: "That's the test pyramid: cheap, fast checks for most things, a few expensive realistic ones on top."
+  - q: "An end-to-end test signs in through the server directly because the sign-in screen emails a code. What does that leave untested?"
+    options: ["The emailed-code step of signing in", "Nothing", "The database", "Every screen"]
+    answer: 0
+    bite: "15.4"
+    why: "Each shortcut around the outside world leaves that part of the real journey unchecked."
+  - q: "Tests pass on a laptop and fail on CI. The laptop's database is months old. What's the likely story?"
+    options: ["CI is broken", "The tests are random", "The old database has, or lacks, rows the tests depend on; a fresh database removes the difference", "Laptops are faster"]
+    answer: 2
+    bite: "15.5"
+    why: "Local databases accumulate history. Building one from nothing, as CI does, makes both runs start the same."
+  - q: "A pull request is green. Which statement is true?"
+    options: ["The feature is exactly what was asked for", "There are no bugs", "Every line was tested", "All the checks that exist passed on this exact code"]
+    answer: 3
+    bite: "15.6"
+    why: "Green is precise and limited: it vouches for what the checks cover and nothing else."
+  - q: "A check fails. What's the right first move?"
+    options: ["Re-run it until it passes", "Open the failed check and read what it says", "Merge anyway", "Delete the test"]
+    answer: 1
+    bite: "15.6"
+    why: "Red is information. Re-running only makes sense for a test already known to be flaky."
+  - q: "The server renames a field. Which check finds every screen still using the old name, before anything runs?"
+    options: ["A type checker working from generated types that match the server", "A formatter", "Code coverage", "A flaky test"]
+    answer: 0
+    bite: "15.7"
+    why: "When the screens' code knows the exact shape of the server's data, every use of a vanished name is a type error."
+  - q: "Why do linting and type checks usually run before the tests?"
+    options: ["They're more important", "They're required by law", "They take seconds and need no setup, so cheap mistakes are caught first", "Tests can't run without them"]
+    answer: 2
+    bite: "15.7"
+    why: "Cheapest checks first: every mistake caught in seconds is one that never costs a slow test run or a reviewer's time."
+  - q: "A team's habit is to re-run red checks until they're green. Why is that dangerous?"
+    options: ["It's slow", "It costs money", "Sooner or later a real failure gets re-run into green and shipped", "It isn't dangerous"]
+    answer: 2
+    bite: "15.8"
+    why: "Flaky tests teach people to distrust red. The real cost is the genuine failure that gets the same treatment."
+  - q: "An end-to-end suite passes on an idle machine but times out when other jobs share the machine. What's the best fix?"
+    options: ["Add automatic retries", "Raise every timeout to ten minutes", "Delete the slow tests", "Stop heavy jobs overlapping, so the tests always run on a machine with room"]
+    answer: 3
+    bite: "15.8"
+    why: "Retries and huge timeouts hide the cause. Removing the competition fixes it, which is what PayrollHub did."

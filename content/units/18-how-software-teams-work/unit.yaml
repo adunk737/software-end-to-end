@@ -1,0 +1,275 @@
+id: 18
+title: How software teams work
+summary: Idea to mockup to tickets to release, estimating, technical debt
+intro: >-
+  Code is only part of making software. This unit follows a change from a
+  request to a live feature: requirements, mockups, tickets, the ways teams
+  organize their work, why estimates slip, the debt that builds up, and how
+  changes are written down and released. Eight core lessons, five optional
+  side trips, and a 13-question quiz.
+
+# Key terms. Each is linked (tappable) on pages in LATER lessons, pointing
+# back to the lesson that teaches it. `match` lists the exact words to link
+# when the plain term would catch the wrong meaning; `exact: true` matches case.
+terms:
+  - term: software development life cycle
+    lesson: "18.1"
+    match: ["software development life cycle", "SDLC"]
+    def: "The stages any piece of software passes through: plan, design, build, test, release, maintain, and round again."
+  - term: requirement
+    lesson: "18.2"
+    match: ["requirement", "requirements"]
+    def: "A clear statement of what the software must do, or how well, written so everyone pictures the same thing."
+  - term: user story
+    lesson: "18.2"
+    match: ["user story", "user stories"]
+    def: "A requirement in one sentence from the user's side: 'As a (who), I want (what), so that (why).'"
+  - term: acceptance criteria
+    lesson: "18.2"
+    def: "The specific, checkable conditions that must be true for a piece of work to count as done."
+  - term: scope creep
+    lesson: "18.2"
+    def: "A piece of work growing one 'small' extra at a time, until it's much bigger than what was agreed."
+  - term: wireframe
+    lesson: "18.3"
+    match: ["wireframe", "wireframes"]
+    def: "A rough layout of a screen: boxes and labels, no colors or real data. For agreeing what goes where."
+  - term: mockup
+    lesson: "18.3"
+    match: ["mockup", "mockups"]
+    def: "A realistic still picture of a finished screen, made before it's built so people can react to it."
+  - term: prototype
+    lesson: "18.3"
+    match: ["prototype", "prototypes"]
+    def: "A rough working version you can click through, to try how something will work before building it properly."
+  - term: ticket
+    lesson: "18.4"
+    match: ["ticket", "tickets"]
+    def: "One piece of work written down: title, what and why, type, priority, status and owner. Also called an issue or work item."
+  - term: backlog
+    lesson: "18.4"
+    match: ["backlog", "backlogs"]
+    def: "The ordered list of work that has been asked for but not yet started. The top is what gets done next."
+  - term: triage
+    lesson: "18.4"
+    def: "Quickly sorting incoming requests: is it real, how urgent is it, and where does it go in the queue?"
+  - term: waterfall
+    lesson: "18.5"
+    def: "Doing each stage of a project once, in order, for the whole thing: all requirements, then all design, then all building."
+  - term: agile
+    lesson: "18.5"
+    def: "Delivering software in small pieces, getting feedback from the people who'll use it, and adjusting the plan as you go."
+  - term: Scrum
+    lesson: "18.5"
+    def: "The most common agile method: work in fixed sprints, with planning, a daily standup, a review and a retrospective."
+  - term: sprint
+    lesson: "18.5"
+    match: ["sprint", "sprints"]
+    def: "In Scrum, a fixed block of time, often two weeks, in which a team works through a chosen set of tickets."
+  - term: retrospective
+    lesson: "18.5"
+    match: ["retrospective", "retrospectives", "retro"]
+    def: "A regular team meeting about how the work went: what to keep doing and what to change."
+  - term: kanban
+    lesson: "18.5"
+    def: "A way of working where tickets flow across a board of columns (To do, Doing, Done), with a limit on work in progress."
+  - term: WIP limit
+    lesson: "18.5"
+    match: ["WIP limit", "WIP limits"]
+    def: "A cap on how many pieces of work may be in progress at once, so things get finished before new ones start."
+  - term: estimate
+    lesson: "18.6"
+    match: ["estimate", "estimates", "estimating"]
+    def: "A guess about how long work will take, made before it's done, with real uncertainty in it. Better as a range."
+  - term: story points
+    lesson: "18.6"
+    def: "A relative size for a ticket ('about twice that one'), used because teams compare sizes better than they predict hours."
+  - term: technical debt
+    lesson: "18.7"
+    match: ["technical debt", "tech debt"]
+    def: "The future cost of shortcuts, leftovers and outdated parts in code: every later change in that area takes longer."
+  - term: refactoring
+    lesson: "18.12"
+    match: ["refactoring", "refactor", "refactors"]
+    def: "Changing how code is organized to make it clearer or easier to change, without changing what it does."
+  - term: README
+    lesson: "18.8"
+    exact: true
+    def: "The front-page document of a project: what it is and how to run it."
+  - term: release
+    lesson: "18.8"
+    match: ["release", "releases", "released"]
+    def: "The moment a change becomes available to the people who use the software. Often the same moment as the deploy, but not always."
+  - term: changelog
+    lesson: "18.8"
+    match: ["changelog", "changelogs"]
+    def: "A list of the changes in each version of the software, mainly for the team."
+  - term: release notes
+    lesson: "18.8"
+    def: "A plain-words note for users about what's new or different in a release."
+  - term: semantic versioning
+    lesson: "18.8"
+    match: ["semantic versioning", "semver"]
+    def: "Numbering versions major.minor.patch (2.4.1): patch for fixes, minor for new features, major when something may break."
+  - term: feature flag
+    lesson: "18.8"
+    match: ["feature flag", "feature flags"]
+    def: "A switch that keeps deployed code turned off, or on for only some people, so a feature can be released later."
+
+# Every link checked to exist (YouTube oEmbed) on 2026-12-15, with its real length.
+# audio: good  = works with the screen off, for Driving
+# audio: watch = leans on what's on screen; listed on the unit page, kept out of Driving
+videos:
+  - id: SaCYkPD4_K0
+    title: "Software Development Life Cycle: Explained"
+    channel: AltexSoft
+    minutes: 13
+    audio: good
+    order: 1
+    covers: ["18.1"]
+  - id: 4Ugsu2n2cLE
+    title: "What is Agile?"
+    channel: Atlassian
+    minutes: 5
+    audio: good
+    order: 2
+    covers: ["18.5"]
+  - id: 7hoGqhb6qAs
+    title: "How to write good User Stories in Agile"
+    channel: The Agile Shop
+    minutes: 4
+    audio: good
+    order: 3
+    covers: ["18.2"]
+  - id: VsSaolMtkKU
+    title: "What Are Story Points in Agile? (Agile Estimation Explained)"
+    channel: Mountain Goat Software
+    minutes: 6
+    audio: good
+    order: 4
+    covers: ["18.6"]
+  - id: OS6gzabM0pI
+    title: "Why Software Estimations Are Always Wrong"
+    channel: Modern Software Engineering
+    minutes: 14
+    audio: good
+    order: 5
+    covers: ["18.6", "18.10"]
+  - id: qGcm6GVyDNw
+    title: "What is technical debt? Definition, Overview, and Best Practices"
+    channel: ProductPlan
+    minutes: 3
+    audio: good
+    order: 6
+    covers: ["18.7"]
+  - id: R6zeikbTgVc
+    title: "Writing effective documentation"
+    channel: LeadDev
+    minutes: 10
+    audio: good
+    order: 7
+    covers: ["18.8"]
+  - id: 4wMRXmLpdA8
+    title: "AI in the SDLC: Rethinking AI Coding Tools & AI Agents"
+    channel: IBM Technology
+    minutes: 9
+    audio: good
+    order: 8
+    covers: ["18.1", "18.13"]
+  - id: rIaz-l1Kf8w
+    title: "Scrum vs Kanban - What's the Difference?"
+    channel: Development That Pays
+    minutes: 5
+    audio: watch
+    order: 9
+    covers: ["18.5"]
+  - id: lJipkxgMSF0
+    title: "Wireframe vs Mockup vs Prototype: What's the Difference?"
+    channel: Eleken
+    minutes: 3
+    audio: watch
+    order: 10
+    covers: ["18.3"]
+  - id: -CI8hb-077E
+    title: "Technical Debt and Modernizing COBOL"
+    channel: IBM Technology
+    minutes: 6
+    audio: watch
+    order: 11
+    covers: ["18.7", "18.12"]
+  - id: 97i9pOa2EyE
+    title: "What is Semantic Versioning? (semver)"
+    channel: Syntax
+    minutes: 5
+    audio: watch
+    order: 12
+    covers: ["18.8"]
+
+# The unit quiz: core lessons only. `bite` says which lesson a question tests, so a
+# miss brings that lesson's flashcards forward.
+quiz:
+  - q: "Why do good teams spend so much time on questions before any code is written?"
+    options: ["Because a misunderstanding found before building costs a conversation, and after release costs a rebuild", "To delay the work", "Because coding is the easy part", "Because managers require meetings"]
+    answer: 0
+    bite: "18.1"
+    why: "Each stage builds on the one before, so a mistake caught early saves every stage after it."
+  - q: "A request says 'make the timecard page better'. What's missing?"
+    options: ["Nothing", "Who it's for, what exactly should change, and how anyone will know it's done", "A deadline", "The developer's name"]
+    answer: 1
+    bite: "18.2"
+    why: "Without the who, the what and checkable acceptance criteria, nobody can build it or say when it's finished."
+  - q: "Halfway through, a feature keeps gaining 'one more small thing'. That's…"
+    options: ["Technical debt", "A sprint", "Triage", "Scope creep"]
+    answer: 3
+    bite: "18.2"
+    why: "Scope creep is work growing one extra at a time. A written list of non-goals is the defense."
+  - q: "What would happen if a team skipped the mockup and built the page straight from a description?"
+    options: ["They'd probably discover layout and content disagreements only after building, when they cost far more to fix", "Nothing different", "The page would load faster", "Testing would be easier"]
+    answer: 0
+    bite: "18.3"
+    why: "People react to pictures. Without one, the reaction comes when the page is already built."
+  - q: "Why does a polished mockup sometimes cause frustration about schedules?"
+    options: ["It's usually wrong", "Designers are slow", "It looks finished, though none of the data, rules or tests behind it exist yet", "It can't be shown on a phone"]
+    answer: 2
+    bite: "18.3"
+    why: "The picture is the visible surface. Most of the work is underneath it."
+  - q: "Your team's backlog has 600 items. What's the most useful thing to do?"
+    options: ["Order it ruthlessly and close the items that will never be done", "Work faster", "Add more fields to each ticket", "Start all of them"]
+    answer: 0
+    bite: "18.4"
+    why: "A backlog's value is its order. Items nobody will reach only hide the ones that matter."
+  - q: "Why does agile deliver in small pieces?"
+    options: ["Small pieces are cheaper to type", "Developers prefer it", "It needs no planning", "Each piece gets real feedback, so misunderstandings surface in weeks, not at the end"]
+    answer: 3
+    bite: "18.5"
+    why: "Feedback early and often is the whole point. A year-long plan finds its mistakes in year two."
+  - q: "PayrollHub allows one open pull request per side at a time. In kanban terms, that is…"
+    options: ["A sprint", "A WIP limit of one", "A backlog", "A retrospective"]
+    answer: 1
+    bite: "18.5"
+    why: "It caps work in progress, so each change is finished and live before the next one starts."
+  - q: "A developer says 'three to eight days, depending on how messy the old data is'. That's…"
+    options: ["A good estimate: a range, plus the reason for the uncertainty", "Evasive", "Too vague to be useful", "A sign they haven't thought about it"]
+    answer: 0
+    bite: "18.6"
+    why: "Ranges are honest, and naming the risk tells you what to watch."
+  - q: "Which is most likely to make an estimate more reliable?"
+    options: ["Asking for a single exact number", "Adding more people", "Splitting the work into small pieces and re-estimating as you learn", "Starting sooner"]
+    answer: 2
+    bite: "18.6"
+    why: "Small pieces have small errors, and each finished piece turns unknowns into knowns."
+  - q: "Why does a small change in an old, patched-up area often take much longer than expected?"
+    options: ["Old code runs slower", "Technical debt: shortcuts and leftovers have to be understood and worked around first", "Developers avoid old code", "The computer is older"]
+    answer: 1
+    bite: "18.7"
+    why: "That extra time is the interest on the debt, paid on every change in that area."
+  - q: "A feature was deployed on Monday but users first saw it on Thursday. What could explain that?"
+    options: ["The deploy failed", "Users' browsers were slow", "It was rolled back", "A feature flag kept it switched off until it was released"]
+    answer: 3
+    bite: "18.8"
+    why: "Deploying puts code on servers; releasing makes it available. A feature flag separates the two."
+  - q: "Why is it risky to keep documentation somewhere far from the code?"
+    options: ["It takes more storage", "It can't be searched", "It drifts: the code changes and nobody remembers to update the docs", "It's harder to print"]
+    answer: 2
+    bite: "18.8"
+    why: "Docs next to the code get updated in the same piece of work. Docs elsewhere quietly go stale."

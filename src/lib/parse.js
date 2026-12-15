@@ -46,16 +46,7 @@ function buildPages(lessonId, body) {
   }));
 }
 
-const STOP = new Set('the and that this with from your have what when they them then than into only just more most very each which their there will would about other these those some like does been were also because while where after before every being could should over such much many even here make made well back still both same take takes them its it’s isn’t don’t can’t'.split(' '));
-function tokens(text) {
-  return new Set(
-    text
-      .toLowerCase()
-      .replace(/<[^>]+>/g, ' ')
-      .match(/[a-z]{4,}/g)
-      ?.filter((w) => !STOP.has(w)) ?? [],
-  );
-}
+import { tokens } from './words.js';
 
 function naturalCompare(a, b) {
   const pa = a.split('.').map(Number);
@@ -126,7 +117,9 @@ export function buildCourse(files) {
           level: data.level === 'deeper' ? 'deeper' : 'core',
           after: data.after ? String(data.after) : null,
           recap: data.recap ?? '',
-          minutes: data.minutes?.full ?? data.minutes?.short ?? 5,
+          // Reading time from the words themselves (180 a minute, plus a minute
+          // for the questions), so every unit is estimated the same way.
+          minutes: Math.max(2, Math.ceil(wordCount(body) / WORDS_PER_MIN) + (data.check?.length ? 1 : 0)),
           pages: buildPages(id, body),
           check: (data.check ?? []).map((q, i) => ({ ...q, id: `${id}#q${i + 1}`, lesson: id })),
           cards: (data.cards ?? []).map((c, i) => ({ ...c, id: `${id}#c${i + 1}`, lesson: id })),
@@ -169,20 +162,3 @@ export function buildCourse(files) {
   return { parts, units, lessons, terms, exams: outline.exams ?? [] };
 }
 
-// Which page of a lesson best explains a flashcard or question: the page
-// sharing the most distinctive words with it.
-export function bestPage(lesson, text) {
-  if (!lesson) return null;
-  const t = tokens(text);
-  let best = lesson.pages[0];
-  let score = -1;
-  for (const p of lesson.pages) {
-    let s = 0;
-    for (const w of t) if (p.tokens.has(w)) s++;
-    if (s > score) {
-      score = s;
-      best = p;
-    }
-  }
-  return best;
-}

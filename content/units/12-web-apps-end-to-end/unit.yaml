@@ -1,0 +1,286 @@
+id: 12
+title: Web apps end to end
+summary: Frontend vs backend, APIs, JSON, logins and sessions
+intro: >-
+  What actually happens between your click and the answer on screen: the frontend in
+  your browser, the backend on a server, and the API they talk through. Then how the
+  server knows who you are, what you're allowed to do, and where your data lives as
+  you move around. Eight short core lessons, five optional deeper ones, and a
+  13-question quiz.
+
+# Key terms. Each is linked (tappable) on pages in LATER lessons, pointing
+# back to the lesson that teaches it. `match` lists the exact words to link
+# when the plain term would catch the wrong meaning; `exact: true` matches case.
+terms:
+  - term: frontend
+    lesson: "12.1"
+    match: ["frontend", "frontends", "front end"]
+    def: "The part of a web app that runs in your browser: it draws the screens and reacts to your clicks."
+  - term: backend
+    lesson: "12.1"
+    match: ["backend", "backends", "back end"]
+    def: "The part of a web app that runs on a server: it holds the data, does the real work and enforces the rules."
+  - term: client
+    lesson: "12.1"
+    match: ["client", "clients"]
+    def: "The program that asks, in a client-server conversation. In a web app, usually the browser."
+  - term: API
+    lesson: "12.2"
+    match: ["API", "APIs"]
+    exact: true
+    def: "Application programming interface: the agreed list of requests one program can make of another, and the exact shape of each request and answer."
+  - term: serialization
+    lesson: "12.2"
+    match: ["serialize", "serializing", "serialization", "serialized"]
+    def: "Turning a program's data into text (usually JSON) to send it somewhere, to be parsed back into data at the other end."
+  - term: endpoint
+    lesson: "12.3"
+    match: ["endpoint", "endpoints"]
+    def: "One address an API answers at, such as /api/v1/tracker. With a method, it's one item on the API's menu."
+  - term: REST
+    lesson: "12.3"
+    match: ["REST", "RESTful"]
+    exact: true
+    def: "A common style of API where addresses name things (nouns) and the HTTP method says what to do with them."
+  - term: path parameter
+    lesson: "12.3"
+    match: ["path parameter", "path parameters"]
+    def: "A changing part of an endpoint's address, like the 42 in /employees/42, that tells the server which item you mean."
+  - term: HTTP method
+    lesson: "12.4"
+    match: ["HTTP method", "HTTP methods"]
+    def: "The verb on a web request saying what it wants: GET, POST, PUT, PATCH or DELETE."
+  - term: GET
+    lesson: "12.4"
+    exact: true
+    def: "The HTTP method for reading. It must never change anything, so it's safe to repeat."
+  - term: POST
+    lesson: "12.4"
+    exact: true
+    def: "The HTTP method for creating something or starting an action. Sending it twice may do it twice."
+  - term: request body
+    lesson: "12.4"
+    match: ["request body", "request bodies"]
+    def: "The data sent along with a request, usually JSON, such as the entry being saved."
+  - term: status code
+    lesson: "12.5"
+    match: ["status code", "status codes"]
+    def: "The three-digit number that starts every web answer. 2xx worked, 3xx look elsewhere, 4xx your request was wrong, 5xx the server failed."
+  - term: 4xx error
+    lesson: "12.5"
+    match: ["4xx"]
+    def: "A status code starting with 4, meaning the request was the problem: 400 bad request, 401 not signed in, 403 not allowed, 404 not found."
+  - term: 5xx error
+    lesson: "12.5"
+    match: ["5xx"]
+    def: "A status code starting with 5, meaning the server failed. Not the user's fault, and often worth retrying."
+  - term: authorization
+    lesson: "12.6"
+    match: ["authorization", "authorized"]
+    def: "Deciding what a person, once identified, may do or see. Failing it gives 403 Forbidden."
+  - term: session
+    lesson: "12.7"
+    match: ["session", "sessions"]
+    def: "A sign-in remembered on the server: it keeps a record and gives the browser an id to show on each request."
+  - term: access token
+    lesson: "12.7"
+    match: ["access token", "access tokens", "bearer token", "bearer tokens"]
+    def: "A pass, given after sign-in, that a program shows on every request to prove who it's acting for."
+  - term: JWT
+    lesson: "12.7"
+    match: ["JWT", "JWTs"]
+    exact: true
+    def: "JSON Web Token: a small piece of JSON (who, until when) plus a signature proving the server issued it and nobody changed it."
+  - term: sessionStorage
+    lesson: "12.8"
+    match: ["sessionStorage"]
+    def: "Like local storage, a small store the browser keeps for a site, but forgotten as soon as the tab is closed."
+  - term: application state
+    lesson: "12.8"
+    match: ["application state", "app state"]
+    def: "Everything an app is remembering right now: who you are, what's loaded, what's selected, what you've typed but not saved."
+  - term: source of truth
+    lesson: "12.8"
+    match: ["source of truth"]
+    def: "The one copy of some data that counts when copies disagree. In a web app, usually the server's database."
+  - term: middleware
+    lesson: "12.9"
+    def: "Code every request passes through on its way to its handler, doing one shared job such as logging or checking sign-in."
+  - term: generated API client
+    lesson: "12.10"
+    match: ["generated API client", "generated client"]
+    def: "Frontend code written by a tool from the backend's own definitions, so both sides always agree on the API."
+  - term: signing key
+    lesson: "12.11"
+    match: ["signing key", "signing keys"]
+    def: "The secret a server uses to sign tokens. Whoever holds it can mint a valid token for anyone."
+  - term: OAuth
+    lesson: "12.12"
+    exact: true
+    def: "A standard way to let one app act on your account in another without learning your password, using tokens you can limit and revoke."
+  - term: refresh token
+    lesson: "12.12"
+    match: ["refresh token", "refresh tokens"]
+    def: "A longer-lived token used only to get a fresh access token when the short-lived one expires."
+  - term: token link
+    lesson: "12.13"
+    match: ["token link", "token links"]
+    def: "A link with a long random code in it that grants one specific action or view to whoever opens it, no sign-in needed."
+
+# Every link checked to exist (YouTube oEmbed) on 2026-12-15, with its real length.
+# audio: good  = works with the screen off, for Listen
+# audio: watch = leans on what's on screen; listed on the unit page only
+videos:
+  - id: 1mXrxc_sv1o
+    title: "Front-end vs back-end: What's the difference?"
+    channel: Codecademy
+    minutes: 1
+    audio: good
+    order: 1
+    covers: ["12.1"]
+  - id: Qw8qVSZEWBc
+    title: "What Is an API? Types, Uses, & AI Integration"
+    channel: IBM Technology
+    minutes: 8
+    audio: good
+    order: 2
+    covers: ["12.2"]
+  - id: lsMQRaeKNDk
+    title: "What is a REST API?"
+    channel: IBM Technology
+    minutes: 9
+    audio: good
+    order: 3
+    covers: ["12.3", "12.4"]
+  - id: qmpUfWN7hh4
+    title: "HTTP Status Codes Explained In 5 Minutes"
+    channel: ByteByteGo
+    minutes: 5
+    audio: good
+    order: 4
+    covers: ["12.5"]
+  - id: DakSdpODf-U
+    title: "Authentication vs Authorization explained in 3 minutes"
+    channel: Permit
+    minutes: 3
+    audio: good
+    order: 5
+    covers: ["12.6"]
+  - id: fyTxwIa-1U0
+    title: "Session Vs JWT: The Differences You May Not Know!"
+    channel: ByteByteGo
+    minutes: 7
+    audio: good
+    order: 6
+    covers: ["12.7", "12.11"]
+  - id: g8-Xrpl_Uhk
+    title: "What is \"State\" in Programming?"
+    channel: Academind
+    minutes: 6
+    audio: good
+    order: 7
+    covers: ["12.8"]
+  - id: NzEYYemQ3_8
+    title: "Frontend, API, Backend and Database explained"
+    channel: Tamara Jost
+    minutes: 5
+    audio: watch
+    order: 8
+    covers: ["12.1", "12.2"]
+  - id: -mN3VyJuCjM
+    title: "What Is REST API? Examples And How To Use It: Crash Course System Design #3"
+    channel: ByteByteGo
+    minutes: 5
+    audio: watch
+    order: 9
+    covers: ["12.3"]
+  - id: PfujVETI-i4
+    title: "REST API Fundamentals: Learn to Use GET, POST, PUT, & DELETE"
+    channel: Postman
+    minutes: 5
+    audio: watch
+    order: 10
+    covers: ["12.4"]
+  - id: UBUNrFtufWo
+    title: "Session vs Token Authentication in 100 Seconds"
+    channel: Fireship
+    minutes: 2
+    audio: watch
+    order: 11
+    covers: ["12.7"]
+  - id: ZV5yTm4pT8g
+    title: "OAuth 2 Explained In Simple Terms"
+    channel: ByteByteGo
+    minutes: 5
+    audio: watch
+    order: 12
+    covers: ["12.12"]
+
+# The unit quiz: core lessons only. `bite` says which lesson a question tests, so a
+# miss brings that lesson's flashcards forward.
+quiz:
+  - q: "A web form checks that the hours field isn't negative before saving. Is that enough to keep negative hours out of the system?"
+    options: ["Yes, the form won't let them through", "Only if the browser is up to date", "No: requests can be sent without the form, so the backend must check too", "Yes, as long as the field is required"]
+    answer: 2
+    bite: "12.1"
+    why: "Frontend code runs on the user's machine and can be bypassed. Only a check on the server can't be skipped."
+  - q: "Your browser loads a page from a server, and that server then asks UKG for data. In the second conversation, which one is the client?"
+    options: ["The server, because it's the one asking UKG", "Your browser", "UKG", "Nobody; servers can't be clients"]
+    answer: 0
+    bite: "12.1"
+    why: "Client and server are roles in a conversation. Whoever asks is the client, even if it's a server the rest of the time."
+  - q: "Why do teams treat a change to an API's response shape so carefully?"
+    options: ["APIs are expensive to run", "Other programs depend on the exact names and shapes, and break if they change without warning", "JSON can't be edited", "Browsers cache APIs forever"]
+    answer: 1
+    bite: "12.2"
+    why: "An API is a contract. Change your side alone and every program relying on the old shape breaks."
+  - q: "In a REST API, what would you expect `GET /employees/42` to do?"
+    options: ["Delete employee 42", "Create 42 employees", "Return 42 employees", "Return employee number 42"]
+    answer: 3
+    bite: "12.3"
+    why: "The address names one item in the employees collection; GET reads it."
+  - q: "A developer builds a link that, when visited with GET, sends a reminder email. What's the risk?"
+    options: ["None", "Link previews, browsers or crawlers may visit it automatically and send the email without anyone clicking", "GET can't send email", "It will be slower"]
+    answer: 1
+    bite: "12.4"
+    why: "Everything on the web assumes GET is harmless and repeats it freely. Actions belong behind POST."
+  - q: "Which pair could share the same address but do different things?"
+    options: ["GET /tracker/7 and DELETE /tracker/7", "/tracker and /tracker", "Two GETs to /tracker/7", "None; one address, one action"]
+    answer: 0
+    bite: "12.4"
+    why: "In REST the method says what to do. GET reads entry 7; DELETE removes it."
+  - q: "Someone signed in as a facility rep sees 'Forbidden' when opening an admin page. Which status code did the server send?"
+    options: ["401", "404", "500", "403"]
+    answer: 3
+    bite: "12.5"
+    why: "403 means: we know who you are, and you aren't allowed. 401 would mean the server doesn't know who you are."
+  - q: "An integration gets a 503 from another company's API. What does that tell you?"
+    options: ["Your request was malformed", "Their server couldn't answer just then; it's on their side and may work later", "Your password is wrong", "The data doesn't exist"]
+    answer: 1
+    bite: "12.5"
+    why: "5xx codes are server-side failures. Unlike most 4xx, trying again later may succeed."
+  - q: "What's the difference between authentication and authorization?"
+    options: ["They're the same thing", "Authentication is for admins; authorization is for everyone else", "Authentication proves who you are; authorization decides what you may do", "Authorization happens in the browser, authentication on the server"]
+    answer: 2
+    bite: "12.6"
+    why: "Two separate questions: who are you, and what are you allowed to do. Both are checked on the server."
+  - q: "An admin removes a user's access to a facility. When does it take effect in an app that checks permissions on every request?"
+    options: ["On their next click", "When they next sign in", "After 30 days", "Only after a deploy"]
+    answer: 0
+    bite: "12.6"
+    why: "Checking each request means the server always uses current permissions, not the ones from sign-in."
+  - q: "Why can't someone edit the user id inside a JWT to become another person?"
+    options: ["JWTs are encrypted", "The browser blocks it", "The signature would no longer match the contents, so the server rejects it", "User ids are secret"]
+    answer: 2
+    bite: "12.7"
+    why: "The signature is made from the contents with a secret key only the server holds. Any change breaks it."
+  - q: "Why does an app that uses long-lived tokens still look the user up on each request?"
+    options: ["To make requests slower", "Because a token can't be taken back before it expires, so the lookup is how access can be cut off sooner", "JWTs don't contain a user id", "To refresh the token every time"]
+    answer: 1
+    bite: "12.7"
+    why: "A signed token stays valid until it expires. Checking the account each time restores an off switch."
+  - q: "You edit an entry, the screen shows your change, but a colleague doesn't see it. What's the most likely explanation?"
+    options: ["Your colleague's browser is broken", "The change is in your page's memory but never reached the server's database", "The database has two copies", "Your colleague isn't signed in"]
+    answer: 1
+    bite: "12.8"
+    why: "The database is the shared source of truth. Until the change is saved there, only your page knows about it."

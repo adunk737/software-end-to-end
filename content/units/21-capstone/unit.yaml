@@ -1,0 +1,149 @@
+id: 21
+title: Capstone
+summary: Trace one PayrollHub feature from click to database and back
+intro: >-
+  One click, followed all the way: Save on a new unemployment claim, from the Svelte
+  page through the generated API client, the network, the Go router and handler, and
+  Postgres, then back to the screen. The last lesson follows a change to that feature
+  from a developer's branch to the live server. Almost every earlier unit has a stop
+  on the way.
+
+# Key terms. The capstone mostly reuses earlier units' terms; it adds only these.
+terms:
+  - term: end-to-end trace
+    lesson: "21.1"
+    match: ["end-to-end trace", "end-to-end traces"]
+    def: "Following one action through every part of a system, from the screen to the database and back, naming the code at each stop."
+  - term: round trip
+    lesson: "21.7"
+    match: ["round trip", "round trips"]
+    def: "One request from the browser to the server and its reply coming back. Saving a claim makes two: create, then reload the list."
+
+# Every link checked to exist (YouTube oEmbed) on 2026-12-15, with its real length.
+# audio: good  = works with the screen off, for Listen
+# audio: watch = leans on what's on screen; listed on the unit page only
+videos:
+  - id: seE7f34zcnc
+    title: "What Happens After You Click a Website Button?"
+    channel: Compile Media
+    minutes: 5
+    audio: watch
+    order: 1
+    covers: ["21.1", "21.7"]
+  - id: keo0dglCj7I
+    title: "What Happens When You Click a Link?"
+    channel: Computerphile
+    minutes: 10
+    audio: good
+    order: 2
+    covers: ["21.3"]
+  - id: -Zea7GB2OwA
+    title: "What are HTTP requests?"
+    channel: Codecademy
+    minutes: 5
+    audio: good
+    order: 3
+    covers: ["21.3"]
+  - id: xv0Be4QfkH0
+    title: "Web Application Architecture: Full Request-Response Lifecycle"
+    channel: ByteMonk
+    minutes: 8
+    audio: watch
+    order: 4
+    covers: ["21.3", "21.4", "21.7"]
+  - id: H1eEFfAkIik
+    title: "SvelteKit in 100 seconds"
+    channel: Fireship
+    minutes: 3
+    audio: watch
+    order: 5
+    covers: ["21.1"]
+  - id: btjBNKP49Rk
+    title: "PostgreSQL vs MySQL"
+    channel: IBM Technology
+    minutes: 7
+    audio: good
+    order: 6
+    covers: ["21.6"]
+  - id: LNLKZ4Rvk8w
+    title: "Continuous Deployment vs. Continuous Delivery"
+    channel: IBM Technology
+    minutes: 6
+    audio: good
+    order: 7
+    covers: ["21.8"]
+  - id: YLtlz88zrLg
+    title: "CI/CD Tutorial using GitHub Actions - Automated Testing & Automated Deployments"
+    channel: Tom Shaw
+    minutes: 6
+    audio: watch
+    order: 8
+    covers: ["21.8"]
+
+# The unit quiz: it tests putting the whole journey together, not single facts.
+quiz:
+  - q: "Put the Save journey in order."
+    options: ["Router → page → handler → client → Postgres", "Page → Postgres → handler → router → client", "Page → API client → HTTP request → router and guards → handler → query in Postgres → JSON back → page redraws", "Client → page → Postgres → router → handler"]
+    answer: 2
+    bite: "21.1"
+    why: "Outward from the screen to the database, then the same way back. Each stage only talks to its neighbors."
+  - q: "The page's save() never mentions a URL, HTTP or SQL. Why?"
+    options: ["Those jobs belong to other layers: the generated client knows the address, the server knows the SQL", "Svelte forbids it", "It uses a hidden database in the browser", "It's an oversight"]
+    answer: 0
+    bite: "21.1"
+    why: "Each layer hides its details from the one above. The page calls one function and waits."
+  - q: "A developer renames respondBy to responseDue in internal/api/types.go but forgets to run make gen-api. What's the likely result?"
+    options: ["Nothing; the names don't matter", "The page keeps sending respondBy; the server ignores it and saves an empty deadline", "Postgres renames the column", "The router rejects every request"]
+    answer: 1
+    bite: "21.2"
+    why: "The client and the server would disagree on a name. The JSON decoder quietly skips fields it doesn't know, so the date arrives empty. That's what generating the client prevents."
+  - q: "Which part of the Save request says who you are?"
+    options: ["The path /api/v1/unemployment", "The Content-Type header", "The claimant field", "The Authorization header with your sign-in token"]
+    answer: 3
+    bite: "21.3"
+    why: "The token identifies you. The body is about the claim, not about you."
+  - q: "A facility rep crafts the same POST by hand, with a valid token. Where is it stopped?"
+    options: ["At corporateHrOnly in the router, with 403, before the handler runs", "Nowhere; it's saved", "In Postgres", "In the browser"]
+    answer: 0
+    bite: "21.4"
+    why: "Hiding the tab is a convenience; the server's guard is the real lock, and it applies to every request however it was sent."
+  - q: "A request with a valid token is answered 401 'account is not approved'. What does that tell you?"
+    options: ["The password is wrong", "The server is down", "The token is fine, but approval of the account was withdrawn, and the server checks that on every request", "The claim is invalid"]
+    answer: 2
+    bite: "21.4"
+    why: "jwtAuth checks approval per request, so withdrawing access works on the next click rather than when the token expires."
+  - q: "Why can't a crafted request save a claim under someone else's name?"
+    options: ["The handler takes the user from the verified token (userID(r)), never from the body", "Claims have no owner", "Postgres checks the claimant's name", "The page prevents it"]
+    answer: 0
+    bite: "21.5"
+    why: "Identity comes from the part of the request the server verified, not from anything the sender typed."
+  - q: "In any web app, a rule is checked by the page in the browser but not by the server. What follows?"
+    options: ["Nothing could ever break the rule", "The router enforces it automatically", "The database always enforces it too", "A request sent some other way than the page could break it, because only the server's checks hold"]
+    answer: 3
+    bite: "21.5"
+    why: "Anything can send a request, not just the page. Browser checks are convenience; rules that must hold belong on the server."
+  - q: "A claimant's name contains an apostrophe and a semicolon. Why does that not break the INSERT?"
+    options: ["The page removes them", "The values travel separately from the SQL as $1, $2 … placeholders, so they're always treated as data", "Postgres ignores punctuation", "It does break it"]
+    answer: 1
+    bite: "21.6"
+    why: "Placeholders keep commands and data apart, the standard defense against SQL injection."
+  - q: "What gives the new claim its id?"
+    options: ["Postgres, which assigns it and sends it back through RETURNING *", "The Go handler", "The browser", "The developer"]
+    answer: 0
+    bite: "21.6"
+    why: "The id column is an identity column: Postgres numbers each row, and RETURNING hands the saved row back in the same trip."
+  - q: "Yesterday a claim showed '1d left'; today it shows 'due today'. Nothing was saved. How?"
+    options: ["A nightly job updated the database", "The server changed it", "The badge is calculated in the browser from respondBy and today's date each time the page draws", "It's cached"]
+    answer: 2
+    bite: "21.7"
+    why: "The server stores only the deadline. The page works out what it means today, so it's never stale."
+  - q: "After Save, the table shows the new claim. Where did that row come from?"
+    options: ["The page added what you typed", "A second request, GET /api/v1/unemployment, that re-read every claim from the database", "The POST's reply, inserted by the page", "Browser storage"]
+    answer: 1
+    bite: "21.7"
+    why: "save() calls load() after the create succeeds. The table is always the database's view, not the page's guess."
+  - q: "A new column for claims is merged. What makes sure the column exists in the live database before the new code uses it?"
+    options: ["Someone runs the SQL by hand after the deploy", "Postgres adds columns automatically", "The old server creates it", "The migration ships inside the new program, which applies it at startup before it handles requests"]
+    answer: 3
+    bite: "21.8"
+    why: "Code and schema travel together in one image, and db.Migrate runs before the server starts answering."

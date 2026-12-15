@@ -16,7 +16,7 @@
     const t = term;
     term = null;
     const l = lessonById.get(t.lesson);
-    const p = l?.pages.find((pg) => pg.md.toLowerCase().includes(t.term.toLowerCase())) ?? l?.pages[0];
+    const p = l?.pages.find((pg) => (pg.html ?? '').toLowerCase().includes(t.term.toLowerCase())) ?? l?.pages[0];
     go(`read/${t.lesson}/${p?.n ?? 1}`);
   }
 </script>

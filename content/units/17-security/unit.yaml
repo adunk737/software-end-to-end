@@ -1,0 +1,268 @@
+id: 17
+title: Security
+summary: Passwords, encryption, common attacks, secrets, least access, health-data rules
+intro: >-
+  How systems are protected, and how they're attacked: passwords and second factors,
+  phishing, encryption and its keys, the classic web attacks, access control and
+  audit logs, the basics of HIPAA, and ransomware. Most of it turns out to be
+  habits and process as much as code, which makes it everyone's job.
+
+# Key terms. Each is linked (tappable) on pages in LATER lessons, pointing
+# back to the lesson that teaches it. `match` lists the exact words to link
+# when the plain term would catch the wrong meaning; `exact: true` matches case.
+terms:
+  - term: salt
+    lesson: "17.1"
+    match: ["salt", "salted"]
+    def: "A random value stored with each password hash and mixed into it, so identical passwords hash differently and precomputed tables fail."
+  - term: password hashing
+    lesson: "17.1"
+    match: ["bcrypt", "Argon2", "slow hash", "slow hashes"]
+    def: "Storing passwords as deliberately slow, salted hashes (bcrypt, scrypt, Argon2), so each guess costs an attacker real time."
+  - term: credential stuffing
+    lesson: "17.1"
+    def: "Trying usernames and passwords leaked from one site on other sites, betting that people reuse them."
+  - term: password manager
+    lesson: "17.1"
+    match: ["password manager", "password managers"]
+    def: "An app that creates and remembers a different strong password for every site, so one leak can't open the rest."
+  - term: MFA
+    lesson: "17.2"
+    match: ["MFA", "2FA", "two-factor", "multi-factor authentication"]
+    def: "Multi-factor authentication: two different kinds of proof (something you know, have or are), so a stolen password alone isn't enough."
+  - term: TOTP
+    lesson: "17.2"
+    match: ["TOTP", "authenticator app", "authenticator apps"]
+    def: "Time-based one-time password: the six-digit code an authenticator app computes from a shared secret and the current time."
+  - term: SIM swap
+    lesson: "17.2"
+    match: ["SIM swap", "SIM swapping"]
+    def: "Tricking a phone company into moving someone's number to a criminal's SIM card, so texted codes go to the criminal."
+  - term: phishing
+    lesson: "17.3"
+    match: ["phishing", "phished"]
+    def: "A message pretending to be from someone trusted, built to get you to click, log in, pay or change details."
+  - term: social engineering
+    lesson: "17.3"
+    def: "Manipulating people, rather than computers, into helping an attacker: by email, phone, text or in person."
+  - term: spear phishing
+    lesson: "17.3"
+    def: "Phishing written for one particular person, using real names and details so it looks genuine."
+  - term: encryption
+    lesson: "17.4"
+    match: ["encryption", "encrypted", "encrypts", "encrypt"]
+    def: "Scrambling data with a key so only someone holding the key can read it. Unlike a hash, it can be reversed with the key."
+  - term: encryption in transit
+    lesson: "17.4"
+    match: ["in transit"]
+    def: "Protecting data while it crosses a network, such as HTTPS between a browser and a server."
+  - term: encryption at rest
+    lesson: "17.4"
+    match: ["at rest"]
+    def: "Protecting stored data (disks, databases, backups) so a stolen or discarded copy can't be read."
+  - term: secrets management
+    lesson: "17.4"
+    match: ["secrets management", "secrets manager"]
+    def: "Keeping keys, passwords and tokens out of code and images, giving each only to what needs it, and being able to replace them quickly."
+  - term: SQL injection
+    lesson: "17.5"
+    match: ["SQL injection", "injection attack", "injection attacks"]
+    def: "Input that a program pastes into a database command, so the input becomes part of the command. Prevented with parameterized queries."
+  - term: parameterized query
+    lesson: "17.5"
+    match: ["parameterized query", "parameterized queries"]
+    def: "A database command sent with placeholders ($1) and the values separately, so a value can never be run as a command."
+  - term: XSS
+    lesson: "17.5"
+    match: ["XSS", "cross-site scripting"]
+    def: "Cross-site scripting: getting a script shown on someone else's page so it runs in their browser, with their login."
+  - term: CSRF
+    lesson: "17.5"
+    match: ["CSRF", "cross-site request forgery"]
+    def: "Cross-site request forgery: a malicious page making your browser send a request to a site you're logged in to."
+  - term: access control
+    lesson: "17.6"
+    def: "The server-side checks, on every request, of what a signed-in person may see and do."
+  - term: RBAC
+    lesson: "17.6"
+    match: ["RBAC", "role-based access control"]
+    def: "Role-based access control: permissions are given to roles, and roles to people."
+  - term: audit log
+    lesson: "17.6"
+    match: ["audit log", "audit logs", "audit trail", "audit row", "audit rows"]
+    def: "A record of who did what, to what, when and from where, kept where the people it records can't change it."
+  - term: HIPAA
+    lesson: "17.7"
+    exact: true
+    def: "The US law (1996) protecting identifiable health information held by health plans, most providers and their vendors."
+  - term: PHI
+    lesson: "17.7"
+    match: ["PHI", "protected health information"]
+    exact: true
+    def: "Protected health information: health details that can be tied to a person, held by a HIPAA-covered organization."
+  - term: minimum necessary
+    lesson: "17.7"
+    def: "HIPAA's principle of using or sharing only the health information a task actually needs."
+  - term: ransomware
+    lesson: "17.8"
+    def: "Malware that encrypts an organization's files and demands payment for the key, often after stealing a copy."
+  - term: malware
+    lesson: "17.8"
+    def: "Malicious software: anything installed to harm, spy on or take over a computer."
+  - term: immutable backup
+    lesson: "17.8"
+    match: ["immutable backup", "immutable backups", "offline backup", "offline backups"]
+    def: "A backup copy that can't be changed or deleted for a set time, or is kept disconnected, so ransomware can't take it hostage."
+  - term: zero-day
+    lesson: "17.13"
+    match: ["zero-day", "zero-days"]
+    def: "A flaw attackers know about before any fix exists, so defenders have had zero days to patch it."
+
+# Every link checked to exist (YouTube oEmbed) on 2026-12-15, with its real length.
+# audio: good  = works with the screen off, for Listen
+# audio: watch = leans on what's on screen; listed on the unit page only
+videos:
+  - id: bPVaOlJ6ln0
+    title: "Cybersecurity: Crash Course Computer Science #31"
+    channel: CrashCourse
+    minutes: 13
+    audio: good
+    order: 1
+    covers: ["17.1", "17.6"]
+  - id: 8ZtInClXe1Q
+    title: "How NOT to Store Passwords!"
+    channel: Computerphile
+    minutes: 9
+    audio: good
+    order: 2
+    covers: ["17.1"]
+  - id: hGRii5f_uSc
+    title: "Why You Should Turn On Two Factor Authentication"
+    channel: Tom Scott
+    minutes: 8
+    audio: good
+    order: 3
+    covers: ["17.2"]
+  - id: _GzE99AmAQU
+    title: "Hackers & Cyber Attacks: Crash Course Computer Science #32"
+    channel: CrashCourse
+    minutes: 12
+    audio: good
+    order: 4
+    covers: ["17.3", "17.5"]
+  - id: iETENR5MEB8
+    title: "What is Secrets Management?"
+    channel: IBM Technology
+    minutes: 9
+    audio: good
+    order: 5
+    covers: ["17.4", "17.12"]
+  - id: CS4Q5EMHVEY
+    title: "HIPAA 101: Everything you need to know about protecting patient privacy"
+    channel: Clover Learning
+    minutes: 7
+    audio: good
+    order: 6
+    covers: ["17.7"]
+  - id: lIsWpCMBxHQ
+    title: "What is Ransomware?"
+    channel: IBM Technology
+    minutes: 4
+    audio: good
+    order: 7
+    covers: ["17.8"]
+  - id: 7U-RbOKanYs
+    title: "Password Cracking"
+    channel: Computerphile
+    minutes: 20
+    audio: watch
+    order: 8
+    covers: ["17.9"]
+  - id: xYfiOnufBSk
+    title: "How Passkeys Work"
+    channel: Computerphile
+    minutes: 19
+    audio: watch
+    order: 9
+    covers: ["17.10"]
+  - id: _jKylhJtPmI
+    title: "Hacking Websites with SQL Injection"
+    channel: Computerphile
+    minutes: 9
+    audio: watch
+    order: 10
+    covers: ["17.5"]
+  - id: L5l9lSnNMxg
+    title: "Cracking Websites with Cross Site Scripting"
+    channel: Computerphile
+    minutes: 9
+    audio: watch
+    order: 11
+    covers: ["17.5"]
+
+quiz:
+  - q: "A company's user table is stolen. Which storage leaves attackers the most work?"
+    options: ["Slow hashes such as bcrypt, each with its own random salt", "Passwords encrypted with a key kept in the same database", "Plain fast hashes, no salt", "Passwords as typed"]
+    answer: 0
+    bite: "17.1"
+    why: "Salt forces a separate effort per user and defeats precomputed tables; slowness makes every single guess expensive."
+  - q: "Your password for one site leaks, and soon someone logs in to your work account with it. What attack is this?"
+    options: ["SQL injection", "A zero-day", "A rainbow table", "Credential stuffing: reused passwords tried on other sites"]
+    answer: 3
+    bite: "17.1"
+    why: "Leaked passwords are tried everywhere. A different password per site, from a password manager, stops this cold."
+  - q: "An attacker has your password but your account uses an authenticator app. What do they most likely try next?"
+    options: ["Give up", "Trick you into reading out or typing in a current code", "Guess the six digits in one try", "Reset the server's clock"]
+    answer: 1
+    bite: "17.2"
+    why: "The factor itself is strong, so attackers go after the person. A code is only ever for typing into the real site."
+  - q: "An email that looks like it's from IT says your mailbox will be deleted in one hour unless you sign in at a link. What's the safest move?"
+    options: ["Go to the real site or contact IT through a route you already know, and report the email", "Click quickly before the deadline", "Reply asking whether it's real", "Forward it to your team"]
+    answer: 0
+    bite: "17.3"
+    why: "Urgency plus a link is the phishing pattern. Use a channel you already trust; the message's own links and contacts may be the attacker's."
+  - q: "A backup disk with an encrypted copy of payroll data is lost. Why might that be fine, or not?"
+    options: ["It's always fine because it's encrypted", "It's never fine", "It's fine only if the key wasn't kept with the disk, or anywhere the finder can reach", "It depends on the disk's size"]
+    answer: 2
+    bite: "17.4"
+    why: "Encryption moves the risk to the key. Kept apart, the disk is unreadable; kept together, it's barely locked."
+  - q: "Why does HTTPS alone not protect data stored on a server's disk?"
+    options: ["It does protect it", "Disks can't be encrypted", "HTTPS is only for images", "It only protects data while it travels; at the server it's decrypted to be used and stored"]
+    answer: 3
+    bite: "17.4"
+    why: "In transit and at rest are different protections, and a system needs to think about both."
+  - q: "A search box builds its database command by pasting in whatever the user typed. What's the fix?"
+    options: ["Tell users not to type quotes", "Use a parameterized query, sending the value separately from the command", "Make the search box shorter", "Encrypt the database"]
+    answer: 1
+    bite: "17.5"
+    why: "Data and instructions must travel separately. Then no input, however crafted, becomes part of the command."
+  - q: "The HR library lets authors format text. Why does the server clean saved text against a short list of allowed tags?"
+    options: ["To save disk space", "To fix spelling", "So nobody can save a script that would run in other readers' browsers", "Because browsers can't show formatting"]
+    answer: 2
+    bite: "17.5"
+    why: "That's the defense against cross-site scripting when some formatting must be allowed."
+  - q: "Why must permission checks happen on the server, not only by hiding buttons?"
+    options: ["Anyone can send requests directly, button or no button", "Servers are faster", "Buttons can't be hidden", "Browsers don't allow hiding"]
+    answer: 0
+    bite: "17.6"
+    why: "The screen is a convenience. Only the server's check actually protects the data."
+  - q: "Months later, someone asks who changed an employee's pay rate. What answers it?"
+    options: ["Asking around the office", "The audit log, if it records who changed what and when", "The backup", "The error log"]
+    answer: 1
+    bite: "17.6"
+    why: "An audit log exists for exactly this, and is only trustworthy if the people it records can't edit it."
+  - q: "Which is the clearest example of HIPAA's 'minimum necessary' idea?"
+    options: ["Storing every field in case it's useful later", "Giving all staff access so nobody is blocked", "Encrypting everything twice", "A scheduler sees appointment times but not full medical histories"]
+    answer: 3
+    bite: "17.7"
+    why: "Use and share only what the task needs. Less access means less to lose and less to misuse."
+  - q: "Ransomware encrypts a company's servers. Which backup is most likely to save it?"
+    options: ["A copy on the same server", "A copy on a network drive the servers can write to", "An offline or unchangeable copy kept off-site, with restores that have been tested", "Last year's printouts"]
+    answer: 2
+    bite: "17.8"
+    why: "Attackers encrypt or delete every backup they can reach. The copy they can't reach or change is the one that works."
+  - q: "How does ransomware most often get in?"
+    options: ["Phishing, stolen passwords on accounts without MFA, and unpatched systems", "Through the power supply", "Only through USB sticks", "Through the backups"]
+    answer: 0
+    bite: "17.8"
+    why: "The same doors as the rest of this unit. Closing them is most of the defense."

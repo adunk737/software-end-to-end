@@ -1,0 +1,270 @@
+id: 20
+title: AI and coding assistants
+summary: How LLMs work, prompts and context, tools and MCP, agents, checking AI work
+intro: >-
+  What a large language model actually is, why it sometimes makes things up, and how
+  tools and agents let it act, all the way to a coding assistant editing PayrollHub.
+  The unit ends with the part that matters most day to day: how to check AI-written
+  work without reading the code.
+
+# Key terms. Each is linked (tappable) on pages in LATER lessons, pointing
+# back to the lesson that teaches it. `match` lists the exact words to link
+# when the plain term would catch the wrong meaning; `exact: true` matches case.
+terms:
+  - term: large language model
+    lesson: "20.1"
+    match: ["large language model", "large language models", "LLM", "LLMs"]
+    exact: true
+    def: "A program trained on huge amounts of text to predict the next piece of text. It writes answers by doing that over and over. Claude is one."
+  - term: neural network
+    lesson: "20.1"
+    match: ["neural network", "neural networks"]
+    def: "A huge arrangement of simple arithmetic whose behavior is set by numbers learned in training, not by rules a person wrote."
+  - term: model weights
+    lesson: "20.1"
+    match: ["model weights", "weights"]
+    def: "The billions of numbers, set by training, that decide how a model turns input into predictions. Also called parameters."
+  - term: model training
+    lesson: "20.1"
+    match: ["model training", "training a model"]
+    def: "Building a model by showing it vast amounts of text and nudging its weights toward better predictions. Slow, costly, done once."
+  - term: inference
+    lesson: "20.1"
+    def: "Using a finished model: running it on your text to get an answer. It doesn't change the model."
+  - term: knowledge cutoff
+    lesson: "20.1"
+    def: "The point where a model's training data stops. It knows nothing that happened after it unless you tell it."
+  - term: AI token
+    lesson: "20.2"
+    match: ["AI token", "AI tokens"]
+    def: "A chunk of text, from one character to a whole common word, that a language model reads and writes in. Limits and prices are counted in these."
+  - term: context window
+    lesson: "20.2"
+    match: ["context window", "context windows"]
+    def: "The fixed number of tokens a model can consider at once: instructions, conversation, files, tool results and its own answer."
+  - term: prompt
+    lesson: "20.3"
+    match: ["prompt", "prompts"]
+    def: "The text given to a language model. In practice the whole context shapes the answer, not only the words you typed."
+  - term: system prompt
+    lesson: "20.3"
+    match: ["system prompt", "system prompts"]
+    def: "Standing instructions placed before every conversation by whoever built an AI product: its role, rules and tone."
+  - term: hallucination
+    lesson: "20.4"
+    match: ["hallucination", "hallucinations", "hallucinate", "hallucinates"]
+    def: "Output from a model that is fluent and confident but false, such as an invented citation, number or fact."
+  - term: grounding
+    lesson: "20.4"
+    def: "Giving a model the real source (a document, data, or a tool to look things up) and asking it to answer from that."
+  - term: tool use
+    lesson: "20.5"
+    match: ["tool use", "tool call", "tool calls"]
+    def: "A model asking for a tool to be run (read a file, look something up). The surrounding program runs it and returns the result."
+  - term: MCP
+    lesson: "20.5"
+    match: ["MCP", "Model Context Protocol"]
+    exact: true
+    def: "The Model Context Protocol: an open standard for offering tools and data to AI apps, so one server works with any app that speaks it."
+  - term: MCP server
+    lesson: "20.5"
+    match: ["MCP server", "MCP servers"]
+    def: "A program that offers tools to AI apps in the MCP format. PayrollHub runs one at /mcp."
+  - term: connector
+    lesson: "20.5"
+    match: ["connector", "connectors"]
+    def: "What Claude calls an MCP server you've added to it, such as a connection to a company app."
+  - term: AI agent
+    lesson: "20.6"
+    match: ["agent", "agents", "agentic"]
+    def: "A model that uses tools in a loop toward a goal: decide a step, act, read the result, decide again."
+  - term: agent loop
+    lesson: "20.6"
+    def: "The cycle an agent repeats: choose a step, call a tool, read the result, choose again, until done or stopped."
+  - term: human in the loop
+    lesson: "20.6"
+    def: "A person who must approve certain actions, usually risky ones, before an AI can take them."
+  - term: coding assistant
+    lesson: "20.7"
+    match: ["coding assistant", "coding assistants"]
+    def: "An AI agent whose tools are a developer's: reading and searching files, editing them, and running terminal commands. Claude Code is one."
+  - term: sycophancy
+    lesson: "20.8"
+    def: "A model's tendency to agree with or please the person it's talking to, even when that means going along with something wrong."
+  - term: pretraining
+    lesson: "20.9"
+    def: "The first, most expensive stage of training: learning to predict text from a vast general collection."
+  - term: fine-tuning
+    lesson: "20.9"
+    def: "Further, smaller training on chosen examples to shape how a model behaves or to suit one job."
+  - term: RLHF
+    lesson: "20.9"
+    exact: true
+    def: "Reinforcement learning from human feedback: people compare answers, and the model is trained toward the ones they preferred."
+  - term: temperature
+    lesson: "20.10"
+    def: "A setting for how adventurous a model's choice of next token is. Low is more repeatable; high is more varied."
+  - term: prompt injection
+    lesson: "20.11"
+    def: "Instructions hidden in content an AI reads, like a document or web page, that it may follow as if they came from the user."
+  - term: data retention
+    lesson: "20.13"
+    def: "Whether, and for how long, a service keeps what you send it, and what it may use it for."
+
+# Every link checked to exist (YouTube oEmbed) on 2026-12-15, with its real length.
+# audio: good  = works with the screen off, for Listen
+# audio: watch = leans on what's on screen; listed on the unit page only
+videos:
+  - id: 5sLYAQS9sWQ
+    title: "How Large Language Models Work"
+    channel: IBM Technology
+    minutes: 6
+    audio: good
+    order: 1
+    covers: ["20.1"]
+  - id: LPZh9BOjkQs
+    title: "Large Language Models explained briefly"
+    channel: 3Blue1Brown
+    minutes: 8
+    audio: watch
+    order: 2
+    covers: ["20.1", "20.10"]
+  - id: -QVoIxEpFkM
+    title: "What is a Context Window? Unlocking LLM Secrets"
+    channel: IBM Technology
+    minutes: 12
+    audio: good
+    order: 3
+    covers: ["20.2"]
+  - id: ysPbXH0LpIE
+    title: "Prompting 101"
+    channel: Anthropic (Code w/ Claude)
+    minutes: 25
+    audio: watch
+    order: 4
+    covers: ["20.3"]
+  - id: cfqtFvWOfg0
+    title: "Why Large Language Models Hallucinate"
+    channel: IBM Technology
+    minutes: 10
+    audio: good
+    order: 5
+    covers: ["20.4"]
+  - id: 005JLRt3gXI
+    title: "Why do AI models hallucinate?"
+    channel: Claude (Anthropic)
+    minutes: 5
+    audio: good
+    order: 6
+    covers: ["20.4"]
+  - id: eur8dUO9mvE
+    title: "What is MCP? Integrate AI Agents with Databases & APIs"
+    channel: IBM Technology
+    minutes: 4
+    audio: good
+    order: 7
+    covers: ["20.5"]
+  - id: F8NKVhkZZWI
+    title: "What are AI Agents?"
+    channel: IBM Technology
+    minutes: 12
+    audio: good
+    order: 8
+    covers: ["20.6"]
+  - id: 6bs5b4FltCU
+    title: "How Claude Code Works"
+    channel: Claude (Anthropic)
+    minutes: 3
+    audio: watch
+    order: 9
+    covers: ["20.7"]
+  - id: h4tHDFCPmQE
+    title: "Vibe Coding vs. Agentic Coding: Which Should You Use?"
+    channel: IBM Technology
+    minutes: 9
+    audio: good
+    order: 10
+    covers: ["20.7", "20.8"]
+  - id: jrHRe9lSqqA
+    title: "What Is a Prompt Injection Attack?"
+    channel: IBM Technology
+    minutes: 11
+    audio: good
+    order: 11
+    covers: ["20.11"]
+  - id: zjkBMFhNj_g
+    title: "[1hr Talk] Intro to Large Language Models"
+    channel: Andrej Karpathy
+    minutes: 60
+    audio: good
+    order: 12
+    covers: ["20.1", "20.9", "20.11"]
+
+# The unit quiz: core lessons only. `bite` says which lesson a question tests, so a
+# miss brings that lesson's flashcards forward.
+quiz:
+  - q: "A colleague says the AI 'looked up the answer in its database'. What's closer to the truth?"
+    options: ["It searched the web", "It read the answer from a stored list of questions", "It asked a human operator", "It generated the answer piece by piece, as a likely continuation of the text it was given"]
+    answer: 3
+    bite: "20.1"
+    why: "A language model writes by repeated prediction. Unless it's given a tool to search with, nothing is being looked up."
+  - q: "Why doesn't your conversation today make the model smarter tomorrow?"
+    options: ["Using a model (inference) doesn't change its weights; only training does", "Conversations are deleted at midnight", "The model is too busy to learn", "It does; every chat retrains it"]
+    answer: 0
+    bite: "20.1"
+    why: "The finished model is run, not rebuilt. Only text fed back into a conversation changes what it does in that conversation."
+  - q: "You paste a 300-page handbook and a long chat history, and the answers get vaguer. A likely reason?"
+    options: ["The model is tired", "Handbooks can't be read by AI", "The context is crowded, and the detail that matters is buried, or no longer fits in the window", "The model's weights changed"]
+    answer: 2
+    bite: "20.2"
+    why: "The context window is finite, and clutter makes the important part harder to use. Give it the relevant section instead."
+  - q: "Why do AI services price by the token?"
+    options: ["Tokens are the unit of work: the model reads and writes them one at a time, so more tokens means more computing", "Tokens are a currency", "It's a legal requirement", "So the price never changes"]
+    answer: 0
+    bite: "20.2"
+    why: "Every token in and out is work on the provider's GPUs. Long inputs, long outputs and long conversations all cost more."
+  - q: "Two people ask the same AI product the same question and get differently framed answers about the same facts. Besides randomness, what else shapes an answer that you might not see?"
+    options: ["The person's typing speed", "The time zone", "The color of the screen", "The system prompt and any other context the product adds"]
+    answer: 3
+    bite: "20.3"
+    why: "The model answers from the whole context, including standing instructions put there by the product's builder."
+  - q: "What's the best single improvement to 'Why is the report wrong?'"
+    options: ["Add 'please'", "Say which report, what you expected, what you saw instead, and paste the exact numbers", "Ask in capital letters", "Ask it to try harder"]
+    answer: 1
+    bite: "20.3"
+    why: "The model knows nothing about your situation unless it's in the context. Specifics turn a guess into an answer."
+  - q: "An AI gives you a confident, specific state regulation number for a filing rule. What should you do?"
+    options: ["Check it against the actual regulation before relying on it", "Use it; the confidence shows it's right", "Ask it whether it's sure, and use it if it says yes", "Ignore AI for anything legal"]
+    answer: 0
+    bite: "20.4"
+    why: "Specific citations are a classic hallucination. Asking it whether it's sure isn't a check; the source is."
+  - q: "Why is 'answer using the attached policy' safer than 'what is our policy?'"
+    options: ["It's shorter", "Attachments make the model faster", "It grounds the answer in a real source you can check, instead of the model's guess about your company", "It isn't safer"]
+    answer: 2
+    bite: "20.4"
+    why: "The model has never seen your company's policy. Putting it in the context gives it something real to work from."
+  - q: "Claude, connected to PayrollHub through MCP, calls a tool. What decides whether the call is allowed?"
+    options: ["Claude decides", "PayrollHub checks the permissions of the account whose token the call carries", "Anthropic decides", "Nothing; MCP calls are always allowed"]
+    answer: 1
+    bite: "20.5"
+    why: "The token is tied to the person who approved the connection, and the server checks that person's access on every call."
+  - q: "What is the difference between a chat assistant and an agent?"
+    options: ["Agents use a different kind of model", "Agents never ask for permission", "Agents can't make mistakes", "An agent runs in a loop, choosing and taking actions with tools until a goal is met"]
+    answer: 3
+    bite: "20.6"
+    why: "Same model, plus tools, plus a loop. That's also why agents need limits: they act, and errors carry forward."
+  - q: "A coding assistant's edit is refused because the text it named appears twice in the file. Why is that a good rule?"
+    options: ["It saves tokens", "Files can't contain repeated text", "Changing the wrong copy would be a silent mistake; making it name a unique spot keeps every edit exact", "It isn't; it's a bug"]
+    answer: 2
+    bite: "20.7"
+    why: "Exact, unique replacements mean an edit can only change what it clearly names."
+  - q: "Which of these is real evidence that an AI's fix works?"
+    options: ["A test that failed before the change and passes after it", "It says 'Verified'", "A long explanation", "It apologizes for the earlier bug"]
+    answer: 0
+    bite: "20.8"
+    why: "Evidence is something that could have come out the other way. A sentence from the model can't."
+  - q: "An AI's pull request fixes a bug and also edits an existing test so it passes. What's the right reaction?"
+    options: ["Fine; tests often need updating", "Ask why the test changed. It may be right, or the test may have been changed to agree with the bug.", "Reject anything that touches tests", "Delete the test"]
+    answer: 1
+    bite: "20.8"
+    why: "A changed test isn't wrong in itself, but it's exactly the place where a bug can be made to look correct."

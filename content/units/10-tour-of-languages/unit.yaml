@@ -1,0 +1,263 @@
+id: 10
+title: Tour of languages
+summary: Python, JavaScript/TypeScript, Go, Java/C#, C/C++, Rust, SQL, Swift/Kotlin, shell
+intro: >-
+  A walk through the languages you'll hear developers mention: where each came
+  from, what it's for, where it's used and what it costs. You won't learn to write
+  any of them. You will learn to tell, when a developer names a language, what kind
+  of job it was chosen for, and what questions to ask when someone proposes a new one.
+
+# Key terms. Each is linked (tappable) on pages in LATER lessons, pointing
+# back to the lesson that teaches it. `match` lists the exact words to link
+# when the plain term would catch the wrong meaning; `exact: true` matches case.
+# C, C++ and C# are not terms: their symbols can't be matched as whole words.
+terms:
+  - term: language family
+    lesson: "10.1"
+    match: ["language family", "language families"]
+    def: "Languages related by descent and borrowing, like human languages. Learn one member and the others look familiar."
+  - term: C family
+    lesson: "10.1"
+    match: ["C family", "C-family"]
+    exact: true
+    def: "Languages that borrowed C's curly braces and semicolons: C++, Java, C#, JavaScript and, loosely, Go."
+  - term: general-purpose language
+    lesson: "10.1"
+    match: ["general-purpose language", "general-purpose languages"]
+    def: "A language you could build almost anything in, like Python, Go or Java."
+  - term: domain-specific language
+    lesson: "10.1"
+    match: ["domain-specific language", "domain-specific languages"]
+    def: "A language built for one kind of job, like SQL for databases or HTML for web pages."
+  - term: Python
+    lesson: "10.2"
+    exact: true
+    def: "A readable, general-purpose language from 1991. The leader for data analysis, AI and small automation scripts; slower to run than most."
+  - term: ecosystem
+    lesson: "10.2"
+    match: ["ecosystem", "ecosystems"]
+    def: "Everything around a language: its shared libraries, tools, documentation and community. Often the real reason to choose one."
+  - term: TypeScript
+    lesson: "10.3"
+    exact: true
+    def: "JavaScript plus labels saying what kind of value each thing holds, checked before the code runs and then stripped to plain JavaScript."
+  - term: framework
+    lesson: "10.3"
+    match: ["framework", "frameworks"]
+    def: "Ready-made code that handles a kind of app's plumbing, so a team writes only its own parts. React, Svelte and Django are frameworks."
+  - term: Go language
+    lesson: "10.4"
+    match: ["in Go", "Go code", "Go server", "Go servers", "Golang", "Go program", "Go programs"]
+    exact: true
+    def: "Google's plain, fast language for servers (2009). Builds into one self-contained file; PayrollHub's servers are written in it."
+  - term: standard library
+    lesson: "10.4"
+    match: ["standard library", "standard libraries"]
+    def: "The code that comes with a language. Go's includes a web server, JSON handling and database access."
+  - term: Java
+    lesson: "10.5"
+    exact: true
+    def: "Sun's 1995 language built on 'write once, run anywhere'. A workhorse of big-company software; unrelated to JavaScript."
+  - term: JVM
+    lesson: "10.5"
+    def: "The Java Virtual Machine: a program that runs Java's in-between format on any computer. Kotlin runs on it too."
+  - term: Kotlin
+    lesson: "10.5"
+    def: "A modern language that runs on the JVM alongside Java. Google's preferred language for Android apps."
+  - term: Swift
+    lesson: "10.5"
+    exact: true
+    def: "Apple's language for iPhone, iPad and Mac apps, introduced in 2014 to replace Objective-C."
+  - term: systems programming
+    lesson: "10.6"
+    match: ["systems programming", "systems language", "systems languages"]
+    def: "Writing the software other software stands on: operating systems, databases, browsers, firmware."
+  - term: Rust
+    lesson: "10.6"
+    exact: true
+    def: "A fast systems language (1.0 in 2015) whose borrow checker refuses programs that could misuse memory, before they run."
+  - term: borrow checker
+    lesson: "10.6"
+    def: "The part of Rust's build that tracks who may use each piece of memory and when, and rejects programs that break the rules."
+  - term: SQL
+    lesson: "10.7"
+    exact: true
+    def: "The language for asking relational databases for data and changing it. You describe the result; the database decides how."
+  - term: Bash
+    lesson: "10.7"
+    exact: true
+    def: "The most common shell language on Linux servers, used to write scripts that chain commands together."
+  - term: Makefile
+    lesson: "10.7"
+    match: ["Makefile", "Makefiles"]
+    def: "A file of short names for a project's common commands, so `make test` runs the same steps for everyone."
+  - term: legacy code
+    lesson: "10.8"
+    match: ["legacy code", "legacy system", "legacy systems"]
+    def: "Older code still in use, often in a language or style nobody would choose today. Valuable, hard to change, rarely worth a full rewrite."
+  - term: COBOL
+    lesson: "10.10"
+    def: "A 1959 language for business records and exact money arithmetic. Still runs core systems at many banks and governments."
+  - term: YAML
+    lesson: "10.12"
+    def: "A settings format that uses indentation instead of brackets. Used for build pipelines and tool settings; spacing mistakes are its trap."
+  - term: memory-safe language
+    lesson: "10.13"
+    match: ["memory-safe", "memory safety"]
+    def: "A language that stops programs touching memory they shouldn't, by checking as it runs (Go, Java) or before it runs (Rust)."
+
+# Every link checked to exist (YouTube oEmbed) on 2026-12-15, with its real length.
+# audio: good  = works with the screen off, for Listen
+# audio: watch = leans on what's on screen; listed on the unit page only
+videos:
+  - id: 9uW6B9LPntY
+    title: "A brief history of programming..."
+    channel: Fireship
+    minutes: 6
+    audio: good
+    order: 1
+    covers: ["10.1"]
+  - id: ci1PJexnfNE
+    title: "Why C is so Influential"
+    channel: Computerphile
+    minutes: 11
+    audio: good
+    order: 2
+    covers: ["10.1", "10.6"]
+  - id: de2Hsvxaf8M
+    title: "'C' Programming Language: Brian Kernighan"
+    channel: Computerphile
+    minutes: 8
+    audio: good
+    order: 3
+    covers: ["10.6", "10.9"]
+  - id: rFejpH_tAHM
+    title: "Simplicity is Complicated"
+    channel: "dotGo 2015 (Rob Pike, co-creator of Go)"
+    minutes: 23
+    audio: good
+    order: 4
+    covers: ["10.4"]
+  - id: hnlz0YYCpBU
+    title: "Python Vs C++ Vs Java!"
+    channel: ByteByteGo
+    minutes: 5
+    audio: good
+    order: 5
+    covers: ["10.2", "10.5", "10.8"]
+  - id: x7X9w_GIm1s
+    title: "Python in 100 Seconds"
+    channel: Fireship
+    minutes: 2
+    audio: watch
+    order: 6
+    covers: ["10.2"]
+  - id: zQnBQ4tB3ZA
+    title: "TypeScript in 100 Seconds"
+    channel: Fireship
+    minutes: 2
+    audio: watch
+    order: 7
+    covers: ["10.3"]
+  - id: 446E-r0rXHI
+    title: "Go in 100 Seconds"
+    channel: Fireship
+    minutes: 3
+    audio: watch
+    order: 8
+    covers: ["10.4"]
+  - id: l9AzO1FMgM8
+    title: "Java in 100 Seconds"
+    channel: Fireship
+    minutes: 2
+    audio: watch
+    order: 9
+    covers: ["10.5"]
+  - id: xT8oP0wy-A0
+    title: "Kotlin in 100 Seconds"
+    channel: Fireship
+    minutes: 2
+    audio: watch
+    order: 10
+    covers: ["10.5"]
+  - id: 5C_HPTJg5ek
+    title: "Rust in 100 Seconds"
+    channel: Fireship
+    minutes: 2
+    audio: watch
+    order: 11
+    covers: ["10.6", "10.13"]
+  - id: 7d7-etf-wNI
+    title: "COBOL in 100 seconds"
+    channel: Fireship
+    minutes: 2
+    audio: watch
+    order: 12
+    covers: ["10.10"]
+
+quiz:
+  - q: "A new language is designed today. Why might its designers deliberately make it look like C?"
+    options: ["C-style code runs faster", "Computers can only read curly braces", "Programmers already know that look, so the new language is easier to adopt", "It's required by a standard"]
+    answer: 2
+    bite: "10.1"
+    why: "Borrowing a familiar look is how the C family grew: Java, C#, JavaScript and Go all feel familiar to anyone who knows C."
+  - q: "Which is a domain-specific language?"
+    options: ["SQL", "Java", "Python", "Go"]
+    answer: 0
+    bite: "10.1"
+    why: "SQL is built for one job, talking to databases. The others are general-purpose."
+  - q: "Python is slow to run, yet it dominates data analysis. How do its data libraries stay fast?"
+    options: ["They don't; analysts just wait", "Python is secretly Java", "They run in the browser", "They do the heavy math in C underneath, with Python as the readable layer on top"]
+    answer: 3
+    bite: "10.2"
+    why: "Python is the friendly front; fast compiled code does the number-crunching. Readable and quick enough is the winning mix."
+  - q: "A Python script has a typo in a branch that runs only at year end. When is the typo most likely to be found?"
+    options: ["Before the script is ever run", "At year end, when that line finally runs", "Never, Python fixes typos", "When the file is saved"]
+    answer: 1
+    bite: "10.2"
+    why: "Python checks many mistakes only when a line actually runs, so rarely used code can hide problems for months."
+  - q: "A screen calls `weeklyPay(\"forty\", 20)` where a number is expected. In TypeScript, when is this caught?"
+    options: ["When a user clicks the button", "In the editor and the type check, before the code ships", "Never", "Only on Fridays"]
+    answer: 1
+    bite: "10.3"
+    why: "Catching mismatches before the code runs is the whole point of TypeScript's labels."
+  - q: "Why does Go code check `if err != nil` so often?"
+    options: ["It is a bug in Go", "To slow the program down", "Go returns errors as ordinary values, and its style is to handle each one right where it happens", "It prints the word nil"]
+    answer: 2
+    bite: "10.4"
+    why: "No hidden shortcut for errors means more lines, but you can always see where each failure is handled."
+  - q: "What makes a Go server easy to put on a new machine?"
+    options: ["It builds into one self-contained file that can just be copied and run", "It needs a browser", "It installs Python first", "It runs inside the database"]
+    answer: 0
+    bite: "10.4"
+    why: "One file, nothing else to install. PayrollHub copies each server's file into a small server image."
+  - q: "A company needs native apps for both iPhone and Android. Without a cross-platform tool, what does that usually mean?"
+    options: ["One app in Java", "One app in C", "One app in SQL", "Two apps: one in Swift and one in Kotlin"]
+    answer: 3
+    bite: "10.5"
+    why: "Each phone platform has its own standard language, so native apps are usually written twice."
+  - q: "Why are Java and C# so common in banks and large companies?"
+    options: ["They are the shortest languages to write", "They run only on phones", "They're mature, stable and well supported, with many developers to hire", "They have no memory"]
+    answer: 2
+    bite: "10.5"
+    why: "For software meant to last decades, stability and a large hiring pool matter more than novelty."
+  - q: "What do C programs gain, and risk, by managing memory by hand?"
+    options: ["Gain speed and control, risk crashes and security holes from memory mistakes", "Gain safety, risk slowness", "Gain nothing, risk nothing", "Gain colors, risk sound"]
+    answer: 0
+    bite: "10.6"
+    why: "Direct control makes C fast and small, and lets one slip overwrite memory it shouldn't."
+  - q: "Rust is as fast as C but much safer. What does it cost?"
+    options: ["It runs slowly", "It needs a browser", "It can't run on Linux", "It's harder to learn: the borrow checker rejects programs until memory use is provably safe"]
+    answer: 3
+    bite: "10.6"
+    why: "Rust moves the safety checks to build time. The program pays nothing; the programmer pays in learning."
+  - q: "What is the key difference between how you write SQL and how you write Go?"
+    options: ["SQL is always shorter", "In SQL you describe the result you want; in Go you write the steps to get it", "SQL can't filter data", "Go can't use databases"]
+    answer: 1
+    bite: "10.7"
+    why: "SQL leaves the 'how' to the database, which picks the fastest route to the result you described."
+  - q: "A developer wants to rewrite a reliable ten-year-old system in a fashionable new language. What is the best first question?"
+    options: ["Is the new language popular online?", "What problem would this solve that the current system can't, and who will maintain it afterward?", "How fast can we delete the old one?", "Which color theme does it support?"]
+    answer: 1
+    bite: "10.8"
+    why: "Rewrites are costly and risky, and every language needs someone to maintain it. The case has to beat that."

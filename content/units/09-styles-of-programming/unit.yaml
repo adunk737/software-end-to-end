@@ -1,0 +1,278 @@
+id: 9
+title: Styles of programming
+summary: Types, objects, functional style, how memory is managed
+intro: >-
+  The same program can be organized in very different ways, and each language
+  leans toward some of them. This unit covers the main styles (procedural,
+  object-oriented and functional) and the big ideas that come with them: types,
+  generics, null, memory management and doing several things at once, each
+  shown in PayrollHub's Go and TypeScript.
+
+# Key terms. Each is linked (tappable) on pages in LATER lessons, pointing
+# back to the lesson that teaches it. `match` lists the exact words to link
+# when the plain term would catch the wrong meaning; `exact: true` matches case.
+terms:
+  - term: paradigm
+    lesson: "9.1"
+    match: ["paradigm", "paradigms", "programming style", "programming styles"]
+    def: "A style of organizing code: procedural (steps), object-oriented (objects), functional (transformations). Most programs mix them."
+  - term: procedural programming
+    lesson: "9.1"
+    match: ["procedural"]
+    def: "Writing a program as steps in order, grouped into named procedures that act on data kept separately. Like a checklist."
+  - term: object-oriented programming
+    lesson: "9.2"
+    match: ["object-oriented", "OOP"]
+    def: "A style that bundles data together with the actions allowed on it, as objects built from class blueprints."
+  - term: class
+    lesson: "9.2"
+    match: ["classes and objects", "class and object"]
+    def: "In object-oriented code, the blueprint for a kind of object: what data each one holds and what actions it can do."
+  - term: encapsulation
+    lesson: "9.2"
+    def: "Keeping an object's data private so it can only be changed through the object's own actions, where the rules are enforced."
+  - term: polymorphism
+    lesson: "9.2"
+    def: "Different kinds of object answering the same request in their own way, so code can use any of them without knowing which."
+  - term: functional programming
+    lesson: "9.3"
+    match: ["functional programming", "functional style"]
+    def: "A style built from pure functions and unchanging data: inputs in, new data out, as few side effects as possible."
+  - term: pure function
+    lesson: "9.3"
+    match: ["pure function", "pure functions"]
+    def: "A function whose answer depends only on its inputs and which changes nothing else. Same inputs, same answer, every time."
+  - term: side effect
+    lesson: "9.3"
+    match: ["side effect", "side effects"]
+    def: "Anything code does besides return its answer: saving to a database, sending an email, changing a shared value."
+  - term: immutable
+    lesson: "9.3"
+    match: ["immutable", "immutability"]
+    def: "Can't be changed once made. To 'change' immutable data you make a new copy with the difference."
+  - term: static typing
+    lesson: "9.4"
+    match: ["static typing", "statically typed", "static types"]
+    def: "Checking that every value is the right type before the program runs, when it's built. Go, Java, C#, Rust, TypeScript."
+  - term: dynamic typing
+    lesson: "9.4"
+    match: ["dynamic typing", "dynamically typed"]
+    def: "Checking types only as each line runs, so a mismatch shows up when that code is reached. Python, JavaScript, Ruby."
+  - term: type inference
+    lesson: "9.4"
+    def: "The language working out a value's type from how it's written, so code is checked without labeling everything."
+  - term: generics
+    lesson: "9.5"
+    match: ["generics", "generic function", "generic functions"]
+    def: "Writing code once with a placeholder for a type, then using it with many types while the checker still knows what's inside."
+  - term: "null"
+    lesson: "9.6"
+    match: ["null", "nil"]
+    def: "A special value meaning 'no value here' (nil in Go, None in Python). Not the same as zero; code that forgets it may be null crashes."
+  - term: garbage collection
+    lesson: "9.7"
+    match: ["garbage collection", "garbage collector", "garbage-collected"]
+    def: "The language automatically finding memory a program can no longer reach and freeing it. Used by Go, Java, JavaScript, Python, C#."
+  - term: memory safety
+    lesson: "9.7"
+    match: ["memory safety", "memory-safe"]
+    def: "A guarantee that a program can't read or write memory it shouldn't, such as memory already freed. C and C++ don't give it."
+  - term: concurrency
+    lesson: "9.8"
+    match: ["concurrency", "concurrent", "concurrently"]
+    def: "Organizing a program as several tasks in progress at once, taking turns as they wait."
+  - term: parallelism
+    lesson: "9.8"
+    match: ["parallelism", "in parallel"]
+    def: "Tasks literally running at the same instant, on different processor cores."
+  - term: channel
+    lesson: "9.8"
+    match: ["Go channel", "Go channels", "a channel"]
+    def: "In Go, a pipe that one goroutine puts values into and another takes them out of, so tasks pass work instead of sharing memory."
+  - term: deadlock
+    lesson: "9.8"
+    match: ["deadlock", "deadlocks", "deadlocked"]
+    def: "Two or more tasks each waiting for something another holds, so none can ever continue."
+  - term: inheritance
+    lesson: "9.9"
+    match: ["class inheritance", "inherits from"]
+    def: "Making a class a specialized version of another, so it gets everything the parent has ('a Nurse is an Employee')."
+  - term: composition
+    lesson: "9.9"
+    match: ["composition over inheritance"]
+    def: "Building a type out of smaller parts it contains ('an Employee has a schedule') rather than inheriting from a parent."
+  - term: option type
+    lesson: "9.10"
+    match: ["option type", "option types"]
+    def: "A type that says a value might be missing, so the checker won't let code use it until the empty case is handled."
+  - term: duck typing
+    lesson: "9.11"
+    def: "Accepting any value that has the actions the code needs, whatever it's called: if it quacks like a duck, it's a duck."
+  - term: memory leak
+    lesson: "9.12"
+    match: ["memory leak", "memory leaks"]
+    def: "Memory a program holds on to but will never use again, so its memory use creeps up until it slows or is stopped."
+  - term: event loop
+    lesson: "9.13"
+    def: "The part of JavaScript that runs waiting work (arrived answers, clicks) one item at a time on its single thread."
+  - term: async/await
+    lesson: "9.13"
+    match: ["async", "await"]
+    exact: true
+    def: "Keywords that let code wait for slow work, like a server request, while reading top to bottom, without freezing everything else."
+
+# Every link checked to exist (YouTube oEmbed) on 2026-12-15, with its real length.
+# audio: good  = works with the screen off, for Listen
+# audio: watch = leans on what's on screen; listed on the unit page only
+videos:
+  - id: sqV3pL5x8PI
+    title: "Programming Paradigms"
+    channel: Computerphile
+    minutes: 11
+    audio: good
+    order: 1
+    covers: ["9.1", "9.2", "9.3"]
+  - id: LnX3B9oaKzw
+    title: "Functional Programming & Haskell"
+    channel: Computerphile
+    minutes: 9
+    audio: good
+    order: 2
+    covers: ["9.3"]
+  - id: oV9rvDllKEg
+    title: "Concurrency is not Parallelism (Rob Pike)"
+    channel: gnbitcom
+    minutes: 31
+    audio: good
+    order: 3
+    covers: ["9.8"]
+  - id: ybrQvs4x0Ps
+    title: "Null References: The Billion Dollar Mistake (Tony Hoare)"
+    channel: JoseCan
+    minutes: 62
+    audio: good
+    order: 4
+    covers: ["9.6", "9.10"]
+  - id: 67m5jwoNkfo
+    title: "Memory Leakage as Fast As Possible"
+    channel: Techquickie
+    minutes: 5
+    audio: good
+    order: 5
+    covers: ["9.12"]
+  - id: pTB0EiLXUC8
+    title: "Object-Oriented Programming, Simplified"
+    channel: Programming with Mosh
+    minutes: 8
+    audio: watch
+    order: 6
+    covers: ["9.2"]
+  - id: GqXpFycPWLE
+    title: "Static vs Dynamic Typing"
+    channel: Boot dev
+    minutes: 6
+    audio: watch
+    order: 7
+    covers: ["9.4"]
+  - id: WpTKqnfp5dY
+    title: "Advanced Golang: Generics Explained"
+    channel: Code With Ryan
+    minutes: 14
+    audio: watch
+    order: 8
+    covers: ["9.5"]
+  - id: c32zXYAK7CI
+    title: "Garbage Collection (Mark & Sweep)"
+    channel: Computerphile
+    minutes: 16
+    audio: watch
+    order: 9
+    covers: ["9.7", "9.12"]
+  - id: 3Kqal7QaCCM
+    title: "How the Garbage Collector Works in Java, Python, and Go"
+    channel: ByteByteGo
+    minutes: 5
+    audio: watch
+    order: 10
+    covers: ["9.7"]
+  - id: RlM9AfWf1WU
+    title: "Concurrency Vs Parallelism"
+    channel: ByteByteGo
+    minutes: 4
+    audio: watch
+    order: 11
+    covers: ["9.8"]
+  - id: RvYYCGs45L4
+    title: "JavaScript Promise in 100 Seconds"
+    channel: Fireship
+    minutes: 2
+    audio: watch
+    order: 12
+    covers: ["9.13"]
+
+quiz:
+  - q: "Why do programming styles exist at all?"
+    options: ["They're different ways of keeping large programs understandable and safe to change", "Each computer only understands one", "To make programs run faster", "Because languages are copyrighted"]
+    answer: 0
+    bite: "9.1"
+    why: "Writing instructions is the easy part. Each style is a set of habits for organizing them so people can still follow and change them."
+  - q: "In a big procedural program, a total is wrong and could have been changed by any of 300 procedures. Which style's main idea targets that problem most directly?"
+    options: ["Sorting", "Dynamic typing", "Recursion", "Object-oriented: only the object's own actions may change its data"]
+    answer: 3
+    bite: "9.2"
+    why: "Encapsulation puts one door on the data, so you know exactly which code could have changed it."
+  - q: "Go has no classes. How does PayrollHub's Go code get the benefits of objects?"
+    options: ["It doesn't use data", "With structs (bundles of fields) that have actions attached, and interfaces for 'anything that can do X'", "By converting to Java", "With global variables"]
+    answer: 1
+    bite: "9.2"
+    why: "Go keeps the useful parts of object-oriented style without classes or inheritance."
+  - q: "Which function is pure?"
+    options: ["One that reads today's date and returns how many days until payday", "One that saves a timecard", "One that takes a pay date and today's date and returns the days between them", "One that emails a reminder"]
+    answer: 2
+    bite: "9.3"
+    why: "Its answer depends only on what it's given. Reading the clock yourself, saving and emailing all reach outside."
+  - q: "PayrollHub's report engine once stored today's date at startup and kept using it for weeks. What was the fix?"
+    options: ["Restart the server nightly", "Hand the engine a function that answers 'what's today?' each time it's asked", "Store the date in the browser", "Stop using dates"]
+    answer: 1
+    bite: "9.3"
+    why: "Passing a function rather than a fixed value means 'today' is worked out when the question is asked; tests pass a function that returns a fixed date."
+  - q: "A developer renames a field in a Go struct in PayrollHub, regenerates the API client, and a screen still uses the old name. When is that caught?"
+    options: ["Before anything ships, because the TypeScript check fails", "When a user opens the screen", "Never", "Only if someone notices in a meeting"]
+    answer: 0
+    bite: "9.4"
+    why: "make gen-api turns the Go structs into TypeScript interfaces, so a mismatch becomes a type error caught by the check before deploy."
+  - q: "What's the trade-off with dynamic typing?"
+    options: ["Slower to write, but catches more mistakes early", "It needs a garbage collector", "It can't handle text", "Quicker to write, but some type mistakes only show up when that code runs"]
+    answer: 3
+    bite: "9.4"
+    why: "No labels to write, so it's quick. The checking that static types do up front happens later, possibly in front of a user."
+  - q: "PayrollHub's pageOf[T any] pages through audit flags, UKG totals and other lists. Without generics, what would the choices be?"
+    options: ["None; it would work the same", "A copy per list type, or an 'anything goes' version that loses type checking", "Only page one list", "Use a database instead"]
+    answer: 1
+    bite: "9.5"
+    why: "Generics are the way to write it once and still have the checker know exactly what each page holds."
+  - q: "Four buildings score 80, 90, 85 and 'unknown'. Code treats unknown as 0. What happens to the average?"
+    options: ["It stays 85", "It rises", "It drops to about 64, and the unknown building ranks last", "The program refuses to run"]
+    answer: 2
+    bite: "9.6"
+    why: "Zero is a real score. Counting 'nobody told us' as zero drags the average down and unfairly ranks that building worst."
+  - q: "What's the most common crash caused by null?"
+    options: ["Code asking a missing value for something, like its name, as if it were there", "Running out of disk space", "Two tasks changing the same thing", "A loop that never ends"]
+    answer: 0
+    bite: "9.6"
+    why: "There's nothing there to ask. Errors like 'cannot read properties of null' are among the most common in software."
+  - q: "Why are memory bugs a security problem in C and C++, but rarely in Go?"
+    options: ["Go programs are smaller", "C and C++ don't use memory", "Go encrypts memory", "In C and C++ the programmer frees memory by hand and mistakes let code read or write memory it shouldn't; Go's garbage collector prevents that"]
+    answer: 3
+    bite: "9.7"
+    why: "Manual freeing makes use-after-free and similar bugs possible. Garbage-collected languages are memory-safe by design."
+  - q: "PayrollHub's Go code is garbage-collected, yet it still writes 'defer rows.Close()' after database queries. Why?"
+    options: ["To free memory faster", "It's a leftover from C", "The collector only manages memory; other borrowed resources, like open database results, must be handed back explicitly", "To sort the rows"]
+    answer: 2
+    bite: "9.7"
+    why: "Garbage collection takes care of memory, not connections or open result sets."
+  - q: "PayrollHub's Sage backfill took over five hours one month at a time. Why does pulling several months at once help so much?"
+    options: ["Most of each request is waiting for Sage to answer, and those waits can overlap", "The computer gets faster", "Sage prefers it", "It skips months"]
+    answer: 0
+    bite: "9.8"
+    why: "Concurrency overlaps waiting. The sync still caps how many run at once, because Sage is shared with accounting."

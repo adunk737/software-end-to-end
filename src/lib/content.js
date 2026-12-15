@@ -1,30 +1,16 @@
-// The course, bundled into the app at build time from content/ — nothing is
-// fetched at run time, which is why it works offline. Parsing lives in
-// parse.js so the audio script builds the very same pages.
-import { buildCourse } from './parse.js';
+// The course, parsed from content/ at build time (see vite.config.js) and
+// bundled into the app — nothing is fetched at run time, which is why it
+// works offline. Parsing lives in parse.js so the audio script builds the
+// very same pages.
+import course from 'virtual:course';
 import audioManifest from '../generated/audio.json';
 
-const courseRaw = import.meta.glob('/content/course.yaml', { query: '?raw', import: 'default', eager: true });
-const unitRaw = import.meta.glob('/content/units/*/unit.yaml', { query: '?raw', import: 'default', eager: true });
-const biteRaw = import.meta.glob('/content/units/*/bites/*.md', { query: '?raw', import: 'default', eager: true });
+export const { parts, exams } = course;
+export const units = parts.flatMap((p) => p.units);
+export const terms = units.flatMap((u) => u.terms ?? []);
 
-const course = buildCourse({
-  course: Object.values(courseRaw)[0],
-  units: Object.entries(unitRaw).map(([path, unit]) => {
-    const dir = path.replace(/\/unit\.yaml$/, '');
-    return {
-      dir,
-      unit,
-      bites: Object.entries(biteRaw)
-        .filter(([p]) => p.startsWith(dir + '/bites/'))
-        .map(([p, src]) => ({ path: p, src })),
-    };
-  }),
-});
-
-export const { parts, units, exams, terms } = course;
 export const readyUnits = units.filter((u) => u.ready);
-export const allLessons = course.lessons;
+export const allLessons = units.flatMap((u) => u.lessons);
 export const coreLessons = allLessons.filter((l) => l.level === 'core');
 export const allCards = allLessons.flatMap((l) => l.cards.map((c) => ({ ...c, unit: l.unit })));
 export const allVideos = readyUnits.flatMap((u) => u.videos);

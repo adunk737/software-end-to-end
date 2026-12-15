@@ -1,0 +1,276 @@
+id: 16
+title: Shipping and running software
+summary: Builds, containers, the cloud, deploys, logs, monitoring, outages
+intro: >-
+  How code becomes a running service, and how that service is kept running: builds
+  and artifacts, containers and registries, where software is hosted, the
+  environments it passes through, the pipeline that ships it, and what happens when
+  it breaks. It's the part of software you notice most when it goes wrong.
+
+# Key terms. Each is linked (tappable) on pages in LATER lessons, pointing
+# back to the lesson that teaches it. `match` lists the exact words to link
+# when the plain term would catch the wrong meaning; `exact: true` matches case.
+terms:
+  - term: build
+    lesson: "16.1"
+    match: ["the build", "a build", "make build"]
+    def: "The automated step that turns source code into something runnable: compiling, bundling the screens and packaging the result."
+  - term: artifact
+    lesson: "16.1"
+    match: ["artifact", "artifacts"]
+    def: "The finished package a build produces (a binary, a zip, a container image). It's what gets tested, stored and shipped."
+  - term: container
+    lesson: "16.2"
+    match: ["container", "containers"]
+    def: "A running copy of a container image: an isolated process that sees only its own files, sharing the host's kernel."
+  - term: container image
+    lesson: "16.2"
+    match: ["container image", "container images", "Docker image", "Docker images"]
+    def: "A sealed package holding a program and every file it needs to run, down to a small slice of Linux."
+  - term: Docker
+    lesson: "16.2"
+    exact: true
+    def: "The most widely used tool for building container images and running containers."
+  - term: Dockerfile
+    lesson: "16.2"
+    def: "A text file of steps for building a container image: start from this base, copy these files, run this."
+  - term: registry
+    lesson: "16.2"
+    match: ["registry", "registries"]
+    def: "A storage service for container images. Builds push images in; servers pull them out. ghcr.io is GitHub's."
+  - term: image tag
+    lesson: "16.10"
+    match: ["image tag", "image tags"]
+    def: "A movable label naming an image in a registry, like latest. Labels can be reassigned, so a tag isn't always one fixed build."
+  - term: PaaS
+    lesson: "16.3"
+    match: ["PaaS", "platform as a service", "managed platform"]
+    def: "Platform as a service: you hand over code or a container and the provider runs it, servers and operating system included."
+  - term: serverless
+    lesson: "16.3"
+    def: "Hosting where you supply only small pieces of code and the provider runs them on demand, with no server for you to manage."
+  - term: deployment environment
+    lesson: "16.4"
+    match: ["environments"]
+    def: "One separate copy of a system with its own data and settings: development, test, staging or production."
+  - term: production
+    lesson: "16.4"
+    match: ["production", "prod"]
+    def: "The live environment, with real users and real data. Every other environment exists so mistakes happen there first."
+  - term: staging environment
+    lesson: "16.4"
+    match: ["staging environment", "staging server", "staging copy"]
+    def: "A near-copy of production where a change gets a final rehearsal. Only as useful as it is similar to the real thing."
+  - term: CI/CD
+    lesson: "16.5"
+    match: ["CI/CD", "continuous delivery", "continuous deployment"]
+    def: "Continuous integration (check every change automatically) plus continuous delivery or deployment (carry each passing change on toward production)."
+  - term: runner
+    lesson: "16.5"
+    match: ["runner", "runners"]
+    def: "The machine that carries out a pipeline's jobs. Rented fresh from GitHub, or self-hosted on a machine you own."
+  - term: deploy
+    lesson: "16.6"
+    match: ["deploy", "deploys", "deployment", "deployments", "deployed"]
+    def: "Replacing the running version in an environment with a new artifact: fetch it, stop the old one gently, start the new one, check its health."
+  - term: rollback
+    lesson: "16.6"
+    match: ["rollback", "rollbacks", "roll back"]
+    def: "Putting the previous version back after a bad deploy. It swaps code, not data: database changes stay."
+  - term: health check
+    lesson: "16.7"
+    match: ["health check", "health checks", "healthcheck"]
+    def: "A small address a program answers to say it's up and fit to work, polled by load balancers and container tools."
+  - term: monitoring
+    lesson: "16.7"
+    def: "Watching a running system's numbers over time (errors, speed, disk, data freshness) and alerting someone when they go wrong."
+  - term: alert fatigue
+    lesson: "16.7"
+    def: "When alerts fire so often, for so little, that people stop reading them, and miss the one that mattered."
+  - term: incident
+    lesson: "16.8"
+    match: ["incident", "incidents"]
+    def: "Any unplanned event that hurts a service: slow, wrong or broken. Handled by restoring service first and finding the cause after."
+  - term: outage
+    lesson: "16.8"
+    match: ["outage", "outages"]
+    def: "An incident where the service stops working altogether."
+  - term: postmortem
+    lesson: "16.8"
+    match: ["postmortem", "postmortems"]
+    def: "A blameless written review after an incident: what happened, when, why it was possible, and what will change."
+  - term: multi-stage build
+    lesson: "16.9"
+    match: ["multi-stage build", "multi-stage builds"]
+    def: "A Dockerfile whose final stage copies only finished results from earlier stages, so build tools never ship."
+  - term: cross-compiling
+    lesson: "16.9"
+    match: ["cross-compile", "cross-compiles", "cross-compiling", "cross-compiled"]
+    def: "Building a program on one kind of chip (such as ARM) to run on another (such as Intel-style amd64)."
+  - term: canary release
+    lesson: "16.12"
+    match: ["canary release", "canary deploy", "canary"]
+    def: "Sending a new version to a small share of users first and widening it only if it behaves."
+  - term: blue-green deploy
+    lesson: "16.12"
+    match: ["blue-green"]
+    def: "Running two full sets of servers and switching all traffic from the old set to the new one at once. Switching back is the rollback."
+  - term: uptime
+    lesson: "16.13"
+    def: "The share of time a service is up, often quoted in nines: 99.9% allows about 43 minutes down a month."
+
+# Every link checked to exist (YouTube oEmbed) on 2026-12-15, with its real length.
+# audio: good  = works with the screen off, for Listen
+# audio: watch = leans on what's on screen; listed on the unit page only
+videos:
+  - id: 0qotVMX-J5s
+    title: "Containerization Explained"
+    channel: IBM Technology
+    minutes: 8
+    audio: good
+    order: 1
+    covers: ["16.2"]
+  - id: cjXI-yxqGTI
+    title: "Containers vs VMs: What's the difference?"
+    channel: IBM Technology
+    minutes: 8
+    audio: good
+    order: 2
+    covers: ["16.2", "16.3"]
+  - id: -ErtUzkj6tY
+    title: "Cloud Explained in 5 Minutes"
+    channel: TechWorld with Nana
+    minutes: 5
+    audio: good
+    order: 3
+    covers: ["16.3"]
+  - id: ddDJxFnv-qs
+    title: "CI/CD Explained in 5 Minutes"
+    channel: TechWorld with Nana
+    minutes: 5
+    audio: good
+    order: 4
+    covers: ["16.5"]
+  - id: ytx6jr2TyxI
+    title: "Observability vs Monitoring - Whats the difference?"
+    channel: Better Stack
+    minutes: 4
+    audio: good
+    order: 5
+    covers: ["16.7"]
+  - id: NUmfDGS2anU
+    title: "CrowdStrike IT outage: How and why it happened"
+    channel: BBC News
+    minutes: 5
+    audio: good
+    order: 6
+    covers: ["16.6", "16.8"]
+  - id: E3ReKuJ8ewA
+    title: "The Art of SLOs (Service Level Objectives)"
+    channel: Google Cloud Tech
+    minutes: 4
+    audio: good
+    order: 7
+    covers: ["16.13"]
+  - id: Gjnup-PuquQ
+    title: "Docker in 100 Seconds"
+    channel: Fireship
+    minutes: 2
+    audio: watch
+    order: 8
+    covers: ["16.2"]
+  - id: 42UP1fxi2SY
+    title: "CI/CD In 5 Minutes"
+    channel: ByteByteGo
+    minutes: 6
+    audio: watch
+    order: 9
+    covers: ["16.5"]
+  - id: xSPA2yBgDgA
+    title: "How Big Tech Ships Code to Production"
+    channel: ByteByteGo
+    minutes: 4
+    audio: watch
+    order: 10
+    covers: ["16.4", "16.5"]
+  - id: AWVTKBUnoIg
+    title: "Top 5 Most-Used Deployment Strategies"
+    channel: ByteByteGo
+    minutes: 10
+    audio: watch
+    order: 11
+    covers: ["16.6", "16.12"]
+  - id: H9RSeDUdkCA
+    title: "Real men test in production… The truth about the CrowdStrike disaster"
+    channel: Fireship
+    minutes: 6
+    audio: watch
+    order: 12
+    covers: ["16.8"]
+
+quiz:
+  - q: "Why does a careful team ship the exact artifact that passed its checks instead of rebuilding before release?"
+    options: ["Rebuilding is against the rules of Go", "Artifacts are free and builds cost money", "A rebuild can quietly differ from what was tested, if tools or dependencies changed", "Rebuilding deletes the source code"]
+    answer: 2
+    bite: "16.1"
+    why: "Build once, ship that. The tested artifact is known; a fresh build is a new, untested thing."
+  - q: "A program works on a developer's laptop but crashes on the server with 'library not found'. What would a container image have done?"
+    options: ["Carried the program's libraries and files along with it, so the server had the same surroundings", "Nothing, containers only make things faster", "Deleted the library", "Moved the database"]
+    answer: 0
+    bite: "16.2"
+    why: "That's the problem containers exist for: the image brings the program's surroundings with it."
+  - q: "A server pulls 'myapp:latest' on Monday and again on Friday. What's true?"
+    options: ["It got the same image both times", "The registry refuses the second pull", "'latest' always means the fastest version", "It may have got two different images, and the name can't tell you which"]
+    answer: 3
+    bite: "16.2"
+    why: "Tags are movable labels. Specific tags (a timestamp plus a commit) or digests name one build for good."
+  - q: "Your company rents a virtual machine. Its disk fills up and the app stops. Whose job was it to notice?"
+    options: ["The cloud provider's", "Yours: the provider runs the hardware, but what's on the machine is the tenant's to look after", "Nobody's, disks can't fill", "The users'"]
+    answer: 1
+    bite: "16.3"
+    why: "Renting a VM hands over the hardware, not the housekeeping. Watching the disk is part of running it."
+  - q: "Why do teams run two copies of an app behind a load balancer?"
+    options: ["So one copy can restart or fail while the other keeps answering", "To store twice as much data", "Because each user needs their own copy", "To make deploys slower and safer"]
+    answer: 0
+    bite: "16.3"
+    why: "The balancer sends each request to a copy that's answering, so a deploy or a crash doesn't become an outage."
+  - q: "How does the same artifact use a test database in one environment and the real one in production?"
+    options: ["It's compiled differently for each", "It asks the user", "Each environment gives it different settings, such as environment variables", "Production has its own version of the code"]
+    answer: 2
+    bite: "16.4"
+    why: "Same artifact, different settings. That's what makes 'what we tested is what we shipped' true."
+  - q: "A team has no staging environment. What carries more weight as a result?"
+    options: ["Nothing; staging never helps", "Manual testing in production", "The users' bug reports", "The automated checks in the pipeline, and the ability to roll back quickly"]
+    answer: 3
+    bite: "16.4"
+    why: "Without a rehearsal stage, the gates before production and a fast way back are the safety net."
+  - q: "In a CI/CD pipeline, the end-to-end tests fail on main. What happens to the image build and deploy?"
+    options: ["They run anyway, in case the tests were wrong", "They don't run: each stage is a gate", "They run the previous image", "They wait for a manager"]
+    answer: 1
+    bite: "16.5"
+    why: "A pipeline stops at the first failure. Nothing after it runs until the change is fixed."
+  - q: "What's the advantage of a pull-based deploy, where a tool on the server fetches new images?"
+    options: ["It's always faster", "It skips the tests", "Nothing outside needs permission to log in to the server to install things", "It can't fail"]
+    answer: 2
+    bite: "16.6"
+    why: "The server reaches out to the registry; no pipeline holds the keys to the server."
+  - q: "A deploy added a database column, and then the app was rolled back. What must be true for this to be safe?"
+    options: ["The previous version must cope with the database as it now is", "The rollback deletes the column", "Nothing, rollbacks always undo everything", "The database must be restored from backup"]
+    answer: 0
+    bite: "16.6"
+    why: "Code swaps back; data changes stay. Database changes are written so the older code can live with them."
+  - q: "Right after a deploy, how do you know for sure which version is running?"
+    options: ["The pipeline says 'success'", "Ask the running app, for example a health check that reports its commit", "Check the newest commit on GitHub", "Ask the last developer who merged"]
+    answer: 1
+    bite: "16.7"
+    why: "The pipeline knows what it pushed. Only the running app knows what it's running."
+  - q: "Which alert is most likely to be useful?"
+    options: ["CPU went above 50% for one second", "A user changed their password", "Every error line in every log", "Data that should arrive hourly hasn't arrived for three hours"]
+    answer: 3
+    bite: "16.7"
+    why: "Alert on symptoms people would care about, rarely enough that each alert is taken seriously."
+  - q: "During an incident, why restore service before finding the root cause?"
+    options: ["The root cause doesn't matter", "It's faster to write the postmortem first", "People need to work now; the cause can be found afterwards, calmly, from the logs", "Rollbacks find the cause automatically"]
+    answer: 2
+    bite: "16.8"
+    why: "Mitigate first, then investigate. The investigation still happens, without people stuck waiting."

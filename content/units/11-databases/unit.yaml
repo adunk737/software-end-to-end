@@ -1,0 +1,279 @@
+id: 11
+title: Databases
+summary: Tables, SQL, keys, indexes, transactions, migrations, non-SQL databases
+intro: >-
+  Almost everything PayrollHub knows lives in one database. This unit covers how
+  that data is organized into tables, how SQL asks it questions, what keeps it
+  fast, correct and safe when many people use it at once, and how its shape
+  changes, gets backed up and gets restored.
+
+# Key terms. Each is linked (tappable) on pages in LATER lessons, pointing
+# back to the lesson that teaches it. `match` lists the exact words to link
+# when the plain term would catch the wrong meaning; `exact: true` matches case.
+terms:
+  - term: database
+    lesson: "11.1"
+    match: ["database", "databases"]
+    def: "An organized store of data, run by a program that lets many people and programs read and change it safely at once."
+  - term: relational database
+    lesson: "11.1"
+    match: ["relational database", "relational databases"]
+    def: "A database that keeps data in tables linked by keys, and is queried with SQL. Postgres, MySQL, SQL Server and SQLite are relational."
+  - term: table
+    lesson: "11.1"
+    match: ["table", "tables"]
+    def: "In a database, the home for one kind of thing (employees, checks), with one row per item and one column per fact."
+  - term: row
+    lesson: "11.1"
+    match: ["row", "rows"]
+    def: "One item in a database table: one employee, one check."
+  - term: column
+    lesson: "11.1"
+    match: ["column", "columns"]
+    def: "One fact about every row in a table, such as net pay, with a fixed type the database enforces."
+  - term: primary key
+    lesson: "11.1"
+    match: ["primary key", "primary keys"]
+    def: "The column whose value uniquely identifies each row and never changes, usually a number the database hands out."
+  - term: Postgres
+    lesson: "11.1"
+    match: ["Postgres", "PostgreSQL"]
+    def: "A free, open-source relational database server, and the one PayrollHub runs on."
+  - term: query
+    lesson: "11.2"
+    match: ["query", "queries"]
+    def: "One question (or instruction) sent to a database, usually written in SQL."
+  - term: SELECT
+    lesson: "11.2"
+    exact: true
+    def: "The SQL statement for reading data: SELECT these columns FROM this table WHERE rows match, ORDER BY something."
+  - term: GROUP BY
+    lesson: "11.2"
+    exact: true
+    def: "The SQL that sorts rows into piles sharing a value, so COUNT, SUM or AVG can total each pile."
+  - term: foreign key
+    lesson: "11.3"
+    match: ["foreign key", "foreign keys"]
+    def: "A column holding another table's primary key, pointing at a row there. The database can refuse or cascade deletes that would break it."
+  - term: JOIN
+    lesson: "11.3"
+    match: ["JOIN", "LEFT JOIN"]
+    exact: true
+    def: "Combining rows from two tables by matching keys. A LEFT JOIN keeps every row from the first table even without a match."
+  - term: index
+    lesson: "11.4"
+    match: ["index", "indexes", "indices"]
+    def: "A sorted list of a column's values pointing at their rows, so the database can jump to matches instead of reading the whole table."
+  - term: full table scan
+    lesson: "11.4"
+    match: ["full table scan", "table scan"]
+    def: "Reading every row of a table to find matches, which is what happens when no index helps. Fine for small tables, slow for big ones."
+  - term: transaction
+    lesson: "11.5"
+    match: ["transaction", "transactions"]
+    def: "A group of database changes that all happen or none do. Commit makes them permanent; rollback undoes them all."
+  - term: ACID
+    lesson: "11.5"
+    exact: true
+    def: "A database's four promises about transactions: Atomic, Consistent, Isolated, Durable."
+  - term: schema
+    lesson: "11.6"
+    match: ["schema"]
+    def: "A database's shape: its tables, columns and types, keys, constraints and indexes."
+  - term: migration
+    lesson: "11.6"
+    match: ["migration", "migrations"]
+    def: "A numbered script that changes a database's schema or fixes its data, run once, in order, on every copy of the database."
+  - term: NoSQL
+    lesson: "11.7"
+    def: "'Not only SQL': databases that don't store data as related tables, such as document, key-value, wide-column and graph databases."
+  - term: document database
+    lesson: "11.7"
+    match: ["document database", "document databases"]
+    def: "A NoSQL database storing each record as one self-contained JSON-like document, such as MongoDB."
+  - term: key-value store
+    lesson: "11.7"
+    match: ["key-value store", "key-value stores"]
+    def: "A NoSQL database that does one thing very fast: give back the value stored under a key. Often used as a cache."
+  - term: backup
+    lesson: "11.8"
+    match: ["backup", "backups"]
+    def: "A copy of data kept apart from the original, so it can be restored after a mistake, failure or attack."
+  - term: 3-2-1 rule
+    lesson: "11.8"
+    match: ["3-2-1 rule", "3-2-1"]
+    def: "Keep 3 copies of your data, on 2 kinds of storage, with 1 somewhere else."
+  - term: SQLite
+    lesson: "11.9"
+    def: "A complete relational database in a single file, run inside an app with no separate server."
+  - term: ORM
+    lesson: "11.10"
+    exact: true
+    def: "Object-relational mapper: a library that lets code treat database rows as ordinary objects and writes the SQL behind the scenes."
+  - term: sqlc
+    lesson: "11.10"
+    def: "A tool that turns hand-written SQL queries into ready-to-call Go functions. PayrollHub runs it with make gen-sqlc."
+  - term: constraint
+    lesson: "11.11"
+    match: ["constraint", "constraints"]
+    def: "A rule declared in the schema (NOT NULL, UNIQUE, CHECK, a foreign key) that the database enforces on every write."
+  - term: seed data
+    lesson: "11.12"
+    match: ["seed data", "seeder", "seeders"]
+    def: "Starting rows an app inserts for itself on startup, such as default lists and settings, usually only when they're missing."
+
+# Every link checked to exist (YouTube oEmbed) on 2026-12-15, with its real length.
+# audio: good  = works with the screen off, for Listen
+# audio: watch = leans on what's on screen; listed on the unit page only
+videos:
+  - id: hRulZhTtUTg
+    title: "What is a Database?"
+    channel: IBM Technology
+    minutes: 8
+    audio: good
+    order: 1
+    covers: ["11.1"]
+  - id: OqjJjpjDRLc
+    title: "What is a Relational Database?"
+    channel: IBM Technology
+    minutes: 8
+    audio: good
+    order: 2
+    covers: ["11.1", "11.3"]
+  - id: et1n7-UxI2M
+    title: "What is SQL?"
+    channel: IBM Technology
+    minutes: 9
+    audio: good
+    order: 3
+    covers: ["11.2"]
+  - id: Q5aTUc7c4jg
+    title: "SQL vs. NoSQL: What's the difference?"
+    channel: IBM Technology
+    minutes: 6
+    audio: good
+    order: 4
+    covers: ["11.7"]
+  - id: WJzsX32qMJY
+    title: "3-2-1 Backup Rule Explained: Protect Your Data from Disaster"
+    channel: IBM Technology
+    minutes: 11
+    audio: good
+    order: 5
+    covers: ["11.8"]
+  - id: zsjvFFKOm3c
+    title: "SQL Explained in 100 Seconds"
+    channel: Fireship
+    minutes: 2
+    audio: watch
+    order: 6
+    covers: ["11.2"]
+  - id: 9yeOJ0ZMUYw
+    title: "SQL Joins Explained"
+    channel: Socratica
+    minutes: 10
+    audio: watch
+    order: 7
+    covers: ["11.3"]
+  - id: Jemuod4wKWo
+    title: "What is a database index?"
+    channel: Hussein Nasser
+    minutes: 5
+    audio: watch
+    order: 8
+    covers: ["11.4"]
+  - id: GAe5oB742dw
+    title: "ACID Properties in Databases With Examples"
+    channel: ByteByteGo
+    minutes: 5
+    audio: watch
+    order: 9
+    covers: ["11.5"]
+  - id: hqF-OExJNfQ
+    title: "What Are Database Migrations"
+    channel: Backend Simplified
+    minutes: 5
+    audio: watch
+    order: 10
+    covers: ["11.6"]
+  - id: W2Z7fbCLSTw
+    title: "7 Database Paradigms"
+    channel: Fireship
+    minutes: 10
+    audio: watch
+    order: 11
+    covers: ["11.7"]
+  - id: E9AgJnsEvG4
+    title: "Relational vs. Non-Relational Databases"
+    channel: IBM Technology
+    minutes: 8
+    audio: good
+    order: 12
+    covers: ["11.7"]
+
+quiz:
+  - q: "Why does a database give every row a primary key instead of identifying it by name?"
+    options: ["Names take too much space", "Databases can't sort names", "Names can repeat and change; a key is unique and permanent, so everything pointing at the row keeps working", "Keys are required by law"]
+    answer: 2
+    bite: "11.1"
+    why: "Other rows point at this one by its key. A key that changed or repeated would break those pointers."
+  - q: "What can a database column do that a spreadsheet cell can't?"
+    options: ["Refuse values of the wrong type, or a missing value, for every program that writes to it", "Hold text", "Be sorted", "Have a heading"]
+    answer: 0
+    bite: "11.1"
+    why: "Types and NOT NULL are rules the database enforces on every write, not just suggestions."
+  - q: "Read this: SELECT name FROM employees WHERE facility = 'Oak Creek' ORDER BY name. What comes back?"
+    options: ["Every column for every employee", "Nothing; it changes data", "The number of employees at Oak Creek", "The names of Oak Creek's employees, in alphabetical order"]
+    answer: 3
+    bite: "11.2"
+    why: "SELECT picks the column, FROM the table, WHERE the rows, ORDER BY the sorting."
+  - q: "A query has GROUP BY facility and count(*). How many rows does the answer have?"
+    options: ["One per employee", "Exactly one", "One per facility", "One per column"]
+    answer: 2
+    bite: "11.2"
+    why: "GROUP BY makes one pile per facility, and the answer has one row per pile, each with its count."
+  - q: "A report lists every off-cycle check with the name of the person who cut it. Some of those people have left and their accounts are gone. Which JOIN keeps their checks in the report?"
+    options: ["A LEFT JOIN", "A plain JOIN", "No JOIN can", "GROUP BY"]
+    answer: 0
+    bite: "11.3"
+    why: "A LEFT JOIN keeps every check, leaving the name blank where no user matches. A plain JOIN would drop them."
+  - q: "In PayrollHub's Library, why can't a document that is still linked to a step be deleted?"
+    options: ["The screen hides the button", "Nobody has permission", "Documents are stored in a different database", "The link's foreign key is set to RESTRICT, so the database itself refuses"]
+    answer: 3
+    bite: "11.3"
+    why: "The rule lives in the schema, so every route to the database obeys it."
+  - q: "A screen that searches a 5-million-row table by facility and date has become slow. What is the usual first fix?"
+    options: ["Buy a bigger screen", "Add an index on facility and date, so the database stops reading every row", "Delete old rows", "Switch to a spreadsheet"]
+    answer: 1
+    bite: "11.4"
+    why: "An index lets the database jump to the matching rows instead of scanning the whole table."
+  - q: "What is the cost of adding an index?"
+    options: ["Reads get slower", "Every insert, update and delete must also update the index, and it takes space", "The data becomes read-only", "Nothing at all"]
+    answer: 1
+    bite: "11.4"
+    why: "Indexes trade a little write work and storage for much faster reads."
+  - q: "A timecard upload's transaction fails while saving flags. What does the person see afterward?"
+    options: ["Half of the new analysis", "An empty screen forever", "Their previous analysis, untouched, and an error message", "Two analyses mixed together"]
+    answer: 2
+    bite: "11.5"
+    why: "The rollback undoes every change in the transaction, including the delete of the old analysis."
+  - q: "Why is a full disk so dangerous for a database?"
+    options: ["Committing a change means writing it to the log on disk first; with no room, nothing can be saved, and recovery can fail", "It makes queries return wrong answers", "It deletes old tables", "It only affects backups"]
+    answer: 0
+    bite: "11.5"
+    why: "Durability depends on the log. No space for the log means no commits."
+  - q: "Both PayrollHub apps start at the same time and both try to apply migration 00431. What stops it running twice?"
+    options: ["Nothing; it runs twice", "Migrations can't run on startup", "The second app deletes it", "The migration step takes a lock in Postgres, so the second app waits and then finds nothing pending"]
+    answer: 3
+    bite: "11.6"
+    why: "The lock serializes the two apps; the database's record of applied migrations does the rest."
+  - q: "Payroll adjustment requests have different fields per category. Why does PayrollHub store those extra fields in a JSONB column instead of a separate NoSQL database?"
+    options: ["NoSQL databases can't store text", "JSONB is faster than any table", "Postgres can hold document-shaped data in a column, keeping everything in one database with its transactions and keys", "It's required by UKG"]
+    answer: 2
+    bite: "11.7"
+    why: "One database is simpler to run, back up and keep consistent. Postgres's JSONB covers the document-shaped part."
+  - q: "What is the only real proof that a backup works?"
+    options: ["Restoring it somewhere and checking the data", "The backup job says 'success'", "The file is large", "It was made recently"]
+    answer: 0
+    bite: "11.8"
+    why: "Jobs fail quietly and files can be unusable. A tested restore is the only proof."

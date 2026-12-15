@@ -1,0 +1,282 @@
+id: 5
+title: The web
+summary: Browsers, HTML, CSS, JavaScript, cookies
+intro: >-
+  What your browser does with the bytes Unit 4 delivered: the three languages
+  every page is made of, how pages remember you, why apps like PayrollHub are
+  built as single-page apps, and what it takes for a page to work on every
+  screen and for every person.
+
+# Key terms. Each is linked (tappable) on pages in LATER lessons, pointing
+# back to the lesson that teaches it. `match` lists the exact words to link
+# when the plain term would catch the wrong meaning; `exact: true` matches case.
+terms:
+  - term: browser
+    lesson: "5.1"
+    match: ["browser", "browsers", "web browser", "web browsers"]
+    def: "The program that fetches web pages and turns their HTML, CSS and JavaScript into something you can see and use."
+  - term: World Wide Web
+    lesson: "5.1"
+    match: ["World Wide Web", "the web"]
+    def: "Pages and apps linked together and fetched over the internet with HTTP. One service on the internet, not the internet itself."
+  - term: rendering
+    lesson: "5.1"
+    match: ["render", "renders", "rendering", "rendered"]
+    def: "Turning a page's HTML, CSS and current state into pixels on the screen."
+  - term: browser engine
+    lesson: "5.1"
+    match: ["browser engine", "browser engines"]
+    def: "The core of a browser that reads and draws pages: Blink (Chrome, Edge), WebKit (Safari), Gecko (Firefox)."
+  - term: HTML
+    lesson: "5.2"
+    exact: true
+    def: "HyperText Markup Language: plain text with tags that say what each part of a page is, like a heading, a link, a button or a table."
+  - term: HTML element
+    lesson: "5.2"
+    match: ["HTML element", "HTML elements", "HTML tag", "HTML tags"]
+    def: "One piece of a page, from its opening tag (<p>) to its closing tag (</p>). Elements nest inside each other."
+  - term: attribute
+    lesson: "5.2"
+    match: ["HTML attribute", "HTML attributes"]
+    def: "A detail written inside an HTML tag, like href=\"/roster\" on a link or alt=\"…\" on an image."
+  - term: hyperlink
+    lesson: "5.2"
+    match: ["hyperlink", "hyperlinks"]
+    def: "A link: clickable text or an image that takes you to another page or place, made with the <a> tag."
+  - term: semantic HTML
+    lesson: "5.2"
+    match: ["semantic HTML"]
+    def: "Choosing HTML tags for what things are (a heading, a button), not how they look. It's what screen readers and keyboards rely on."
+  - term: CSS
+    lesson: "5.3"
+    exact: true
+    def: "Cascading Style Sheets: rules that say how HTML looks, from colors and fonts to whole page layouts."
+  - term: selector
+    lesson: "5.3"
+    match: ["selector", "selectors"]
+    def: "The part of a CSS rule that says which elements it applies to, like h1 or .warning."
+  - term: cascade
+    lesson: "5.3"
+    match: ["the cascade"]
+    def: "How CSS settles conflicting rules: the more specific selector wins; if they're equal, the later rule wins."
+  - term: JavaScript
+    lesson: "5.4"
+    exact: true
+    def: "The programming language every browser runs. It makes pages respond to clicks and typing, change what's shown, and fetch data."
+  - term: DOM
+    lesson: "5.4"
+    exact: true
+    def: "Document Object Model: the browser's live tree of a page's elements. JavaScript changes it, and the screen shows its current state."
+  - term: event
+    lesson: "5.4"
+    match: ["click event", "click events", "browser event", "browser events"]
+    def: "Something that happens on a page, like a click, a keypress or a form being sent, that JavaScript can respond to."
+  - term: web form
+    lesson: "5.5"
+    match: ["web form", "web forms", "HTML form", "HTML forms"]
+    def: "Labeled inputs and a submit button. Submitting sends the values to a server in an HTTP request."
+  - term: cookie
+    lesson: "5.6"
+    match: ["cookie", "cookies"]
+    def: "A small value a site asks the browser to keep and send back with every request to it. How most sites remember who you are."
+  - term: local storage
+    lesson: "5.6"
+    match: ["local storage", "localStorage"]
+    def: "Space in the browser where a site's JavaScript saves values. Never sent anywhere automatically; lives only in that browser on that device."
+  - term: origin
+    lesson: "5.6"
+    match: ["same origin", "same-origin"]
+    def: "A site's scheme, host and port together. Browsers keep each origin's cookies and storage walled off from every other."
+  - term: single-page app
+    lesson: "5.7"
+    match: ["single-page app", "single-page apps", "SPA", "SPAs"]
+    def: "A web app that loads once, then draws every screen with JavaScript and fetches only data as you move around."
+  - term: responsive design
+    lesson: "5.8"
+    match: ["responsive design"]
+    def: "Building one page that rearranges itself for any screen width, from a large monitor down to a phone."
+  - term: media query
+    lesson: "5.8"
+    match: ["media query", "media queries"]
+    def: "A CSS rule that only applies when a condition is true, like 'the screen is 900 pixels wide or less'."
+  - term: accessibility
+    lesson: "5.8"
+    match: ["accessibility", "a11y"]
+    def: "Making pages usable by everyone, including people using screen readers, keyboards only, zoom or captions."
+  - term: screen reader
+    lesson: "5.8"
+    match: ["screen reader", "screen readers"]
+    def: "Software that reads a page aloud (or to a braille display) and lets someone move around it by keyboard or gesture."
+  - term: WCAG
+    lesson: "5.8"
+    exact: true
+    def: "Web Content Accessibility Guidelines: the W3C's standard for accessible web pages, which most organizations follow."
+  - term: alt text
+    lesson: "5.8"
+    def: "A written description of an image, in the img tag's alt attribute, read aloud by screen readers and shown if the image fails."
+  - term: developer tools
+    lesson: "5.9"
+    match: ["developer tools", "dev tools", "DevTools"]
+    def: "The inspection panels built into every desktop browser: the live DOM and CSS, errors, every network request, and stored data."
+  - term: service worker
+    lesson: "5.12"
+    match: ["service worker", "service workers"]
+    def: "JavaScript a site installs in the browser that sits between its pages and the network, so it can answer from saved copies offline."
+
+# Every link checked to exist (YouTube oEmbed) on 2026-12-15, with its real length.
+# audio: good  = works with the screen off, for Listen
+# audio: watch = leans on what's on screen; listed on the unit page only
+videos:
+  - id: guvsH5OFizE
+    title: "The World Wide Web"
+    channel: "Crash Course Computer Science, episode 30"
+    minutes: 12
+    audio: good
+    order: 1
+    covers: ["5.1", "5.10"]
+  - id: gT0Lh1eYk78
+    title: "HTML, CSS, JavaScript Explained [in 4 minutes for beginners]"
+    channel: Danielle Thé
+    minutes: 4
+    audio: good
+    order: 2
+    covers: ["5.1", "5.2", "5.3", "5.4"]
+  - id: upDLs1sn7g4
+    title: "What is JavaScript?"
+    channel: Programming with Mosh
+    minutes: 5
+    audio: good
+    order: 3
+    covers: ["5.4"]
+  - id: Ln4bik2e0YI
+    title: "What are cookies?"
+    channel: Chrome for Developers
+    minutes: 4
+    audio: good
+    order: 4
+    covers: ["5.6"]
+  - id: Ow9-wxuq780
+    title: "What are third-party cookies?"
+    channel: Chrome for Developers
+    minutes: 4
+    audio: good
+    order: 5
+    covers: ["5.13"]
+  - id: 20SHvU2PKsM
+    title: "Introduction to Web Accessibility and W3C Standards"
+    channel: W3C Web Accessibility Initiative (WAI)
+    minutes: 4
+    audio: good
+    order: 6
+    covers: ["5.8"]
+  - id: ok-plXXHlWw
+    title: "HTML in 100 Seconds"
+    channel: Fireship
+    minutes: 3
+    audio: watch
+    order: 7
+    covers: ["5.2"]
+  - id: OEV8gMkCHXQ
+    title: "CSS in 100 Seconds"
+    channel: Fireship
+    minutes: 2
+    audio: watch
+    order: 8
+    covers: ["5.3"]
+  - id: J-02VNxE7lE
+    title: "HTML vs DOM? Let's debug them"
+    channel: Chrome for Developers
+    minutes: 5
+    audio: watch
+    order: 9
+    covers: ["5.4", "5.9"]
+  - id: oNSX21dh6kw
+    title: "What is Responsive Web Design?"
+    channel: One Month
+    minutes: 2
+    audio: watch
+    order: 10
+    covers: ["5.8"]
+  - id: 8aGhZQkoFbQ
+    title: "What the heck is the event loop anyway?"
+    channel: "Philip Roberts, JSConf EU"
+    minutes: 27
+    audio: watch
+    order: 11
+    covers: ["5.11"]
+  - id: jVfXiv03y5c
+    title: "Introduction to Service Workers"
+    channel: Chrome for Developers
+    minutes: 13
+    audio: watch
+    order: 12
+    covers: ["5.12"]
+
+# The unit quiz: core lessons only. `bite` says which lesson a question tests, so
+# a miss brings that lesson's flashcards forward.
+quiz:
+  - q: "A page shows the right text but no colors, fonts or layout, just plain black text down the left. Which file most likely failed to load?"
+    options: ["The HTML", "The JavaScript", "The images", "The CSS"]
+    answer: 3
+    bite: "5.1"
+    why: "HTML supplied the content, so that arrived. Looks and layout are CSS's job."
+  - q: "Why might the same web app feel slower on an old laptop than a new one, on the same network?"
+    options: ["Old laptops get worse internet", "The browser on your computer does the fetching, building, styling and running of JavaScript, and that takes computing power", "Servers send old laptops less data", "It can't; only the network matters"]
+    answer: 1
+    bite: "5.1"
+    why: "A web app's code runs on your machine. A slower computer runs it more slowly."
+  - q: "A developer replaces a 'button' made of a styled <div> with a real <button>. What does that gain?"
+    options: ["Nothing; they look the same", "The page gets shorter", "Keyboard use and screen-reader support come with the real element automatically", "It changes the color"]
+    answer: 2
+    bite: "5.2"
+    why: "HTML describes what things are. A real button behaves like one for everyone, not just for mouse users."
+  - q: "A designer changes one color in the shared stylesheet and buttons change on fifty pages. Why?"
+    options: ["CSS rules apply by selector wherever matching elements appear, so one rule styles every page that loads it", "It's a bug", "The server rebuilt each page", "Browsers copy styles between pages"]
+    answer: 0
+    bite: "5.3"
+    why: "That's the point of a shared stylesheet: one rule, consistent everywhere."
+  - q: "A style you added isn't showing up, though the browser loaded it. What's the most likely reason?"
+    options: ["CSS is broken", "Another, more specific or later rule wins the cascade", "The HTML is too long", "Styles only apply after a restart"]
+    answer: 1
+    bite: "5.3"
+    why: "When rules conflict, the cascade picks one. Developer tools show the losing rule crossed out."
+  - q: "You view a page's original HTML file, but it doesn't contain a table you can see on screen. How can that be?"
+    options: ["The screen is wrong", "The table is an image", "The HTML file is cached", "JavaScript added the table to the DOM after the page loaded"]
+    answer: 3
+    bite: "5.4"
+    why: "The HTML is the starting recipe. The DOM is the live page, and JavaScript can build much of it."
+  - q: "A form's date field stops future dates in the browser. Someone sends a future date anyway. How is that possible?"
+    options: ["Browser checks can be bypassed; only the server's checks can be trusted", "It isn't", "Browsers allow it on Fridays", "The date was rounded"]
+    answer: 0
+    bite: "5.5"
+    why: "The browser is on the user's side of the line. The server must check every value again."
+  - q: "What's the difference between how a cookie and local storage get to the server?"
+    options: ["Both are sent automatically", "Neither can reach the server", "A cookie is sent automatically with every request; local storage only if the page's code sends it", "Local storage is sent automatically, cookies aren't"]
+    answer: 2
+    bite: "5.6"
+    why: "That's the defining difference. Cookies ride along; local storage stays put unless code moves it."
+  - q: "PayrollHub keeps your menu preference in local storage. You sign in on a different computer. What do you see?"
+    options: ["Your preference, copied from the first computer", "An error", "A copy from the server", "The default, because local storage lives only in the browser where it was saved"]
+    answer: 3
+    bite: "5.6"
+    why: "Local storage never leaves that browser on that device. A different computer starts fresh."
+  - q: "In a single-page app, you click from the dashboard to another screen. What usually crosses the network?"
+    options: ["A whole new HTML page", "Only the data the new screen needs", "The whole app again", "Nothing ever"]
+    answer: 1
+    bite: "5.7"
+    why: "The app's code is already loaded and draws the screen itself."
+  - q: "Why does PayrollHub's server send the same starting page for /roster, /audit and any other app address?"
+    options: ["It's a bug", "Those are screens the app draws, not files; the app reads the address and draws the right one", "To save memory", "Because the pages are identical"]
+    answer: 1
+    bite: "5.7"
+    why: "In a single-page app the screens exist in the code, so the server only has to deliver the app."
+  - q: "A page looks perfect on a laptop but is unreadably tiny on a phone. What is it most likely missing?"
+    options: ["JavaScript", "A cookie", "The viewport setting, and media queries for small screens", "HTTPS"]
+    answer: 2
+    bite: "5.8"
+    why: "Without the viewport line, phones shrink a desktop-width page. Media queries then adapt the layout."
+  - q: "Rows with errors are shown only by turning them red. Who does that fail?"
+    options: ["People who can't tell red apart, and screen-reader users, since color alone carries the meaning", "Nobody", "Only phone users", "Only people using Firefox"]
+    answer: 0
+    bite: "5.8"
+    why: "Add a word or an icon as well as the color, so the meaning doesn't depend on seeing it."

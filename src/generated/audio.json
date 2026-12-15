@@ -3,14 +3,14 @@
   "lessons": {
     "1.1": {
       "file": "lessons/1.1.m4a",
-      "seconds": 137.9,
+      "seconds": 136.6,
       "pages": [
         0,
         51.8,
-        93.4,
-        111.6
+        93.6,
+        111.7
       ],
-      "hash": "77e4c6a782d0"
+      "hash": "2e7aa5726992"
     },
     "1.2": {
       "file": "lessons/1.2.m4a",
@@ -73,15 +73,15 @@
     },
     "1.7": {
       "file": "lessons/1.7.m4a",
-      "seconds": 131.8,
+      "seconds": 131,
       "pages": [
         0,
-        49,
-        69.8,
-        92.8,
-        109
+        48.9,
+        69.6,
+        92.7,
+        108.9
       ],
-      "hash": "afec1ea70d21"
+      "hash": "156ba1274adf"
     },
     "1.8": {
       "file": "lessons/1.8.m4a",
@@ -105,7 +105,7 @@
         163.7,
         186.7
       ],
-      "hash": "053b2e410077"
+      "hash": "1cf693877310"
     },
     "2.2": {
       "file": "lessons/2.2.m4a",
@@ -116,7 +116,7 @@
         113.6,
         144
       ],
-      "hash": "bb78ce8df565"
+      "hash": "9675066c37f5"
     },
     "2.3": {
       "file": "lessons/2.3.m4a",
@@ -139,7 +139,7 @@
         110.8,
         142.9
       ],
-      "hash": "303c410c91ce"
+      "hash": "d9db21d3589a"
     },
     "2.5": {
       "file": "lessons/2.5.m4a",
@@ -150,7 +150,7 @@
         98.7,
         122.4
       ],
-      "hash": "a63bdead5275"
+      "hash": "0f500373fd38"
     },
     "2.6": {
       "file": "lessons/2.6.m4a",
@@ -212,7 +212,7 @@
     },
     "3.3": {
       "file": "lessons/3.3.m4a",
-      "seconds": 166.6,
+      "seconds": 159.3,
       "pages": [
         0,
         74.1,
@@ -220,7 +220,7 @@
         110,
         138.7
       ],
-      "hash": "f0cd16c083f2"
+      "hash": "d6f793baf25d"
     },
     "3.4": {
       "file": "lessons/3.4.m4a",
@@ -248,15 +248,15 @@
     },
     "3.6": {
       "file": "lessons/3.6.m4a",
-      "seconds": 151.2,
+      "seconds": 149.9,
       "pages": [
         0,
-        47.2,
-        79.2,
-        96.9,
-        116.9
+        47.1,
+        79.1,
+        96.8,
+        116.7
       ],
-      "hash": "dd2366b929ef"
+      "hash": "ab62a557fd58"
     },
     "3.7": {
       "file": "lessons/3.7.m4a",
@@ -267,18 +267,1751 @@
         96,
         120.8
       ],
-      "hash": "6e36b3476fdb"
+      "hash": "a0422797592b"
     },
     "3.8": {
       "file": "lessons/3.8.m4a",
-      "seconds": 152.2,
+      "seconds": 154.1,
       "pages": [
         0,
         73.2,
         105.8,
         123.2
       ],
-      "hash": "290e8eb91cf8"
+      "hash": "707f94946b46"
+    },
+    "4.1": {
+      "file": "lessons/4.1.m4a",
+      "seconds": 181,
+      "pages": [
+        0,
+        55.1,
+        88,
+        132.7,
+        154
+      ],
+      "hash": "2abc96b66ebe"
+    },
+    "4.2": {
+      "file": "lessons/4.2.m4a",
+      "seconds": 203.9,
+      "pages": [
+        0,
+        55.5,
+        101.9,
+        151,
+        169
+      ],
+      "hash": "6a56319347aa"
+    },
+    "4.3": {
+      "file": "lessons/4.3.m4a",
+      "seconds": 180.9,
+      "pages": [
+        0,
+        56.1,
+        81.4,
+        100.2,
+        146.6
+      ],
+      "hash": "cecbf53354ad"
+    },
+    "4.4": {
+      "file": "lessons/4.4.m4a",
+      "seconds": 214.5,
+      "pages": [
+        0,
+        60.2,
+        96.9,
+        147.6,
+        177.8
+      ],
+      "hash": "f022039cb59e"
+    },
+    "4.5": {
+      "file": "lessons/4.5.m4a",
+      "seconds": 189,
+      "pages": [
+        0,
+        52.6,
+        93.2,
+        124.8,
+        142.3,
+        159.9
+      ],
+      "hash": "bc60b76acfc8"
+    },
+    "4.6": {
+      "file": "lessons/4.6.m4a",
+      "seconds": 217.1,
+      "pages": [
+        0,
+        53.6,
+        84,
+        104.8,
+        144.5,
+        179.9
+      ],
+      "hash": "2b7cf80fbd1a"
+    },
+    "4.7": {
+      "file": "lessons/4.7.m4a",
+      "seconds": 193.4,
+      "pages": [
+        0,
+        64.8,
+        94.9,
+        134.6,
+        161.2
+      ],
+      "hash": "b9246ab52f11"
+    },
+    "4.8": {
+      "file": "lessons/4.8.m4a",
+      "seconds": 247.7,
+      "pages": [
+        0,
+        84.2,
+        140.9,
+        196.6,
+        214.8
+      ],
+      "hash": "868a0ea2d9fd"
+    },
+    "5.1": {
+      "file": "lessons/5.1.m4a",
+      "seconds": 184,
+      "pages": [
+        0,
+        62,
+        93,
+        129.5,
+        152.6
+      ],
+      "hash": "47f479d18e37"
+    },
+    "5.2": {
+      "file": "lessons/5.2.m4a",
+      "seconds": 125,
+      "pages": [
+        0,
+        19.4,
+        40.7,
+        59.6,
+        69.4,
+        88.7
+      ],
+      "hash": "42737fda7cbb"
+    },
+    "5.3": {
+      "file": "lessons/5.3.m4a",
+      "seconds": 147.7,
+      "pages": [
+        0,
+        31.8,
+        59.8,
+        91.4,
+        115.7
+      ],
+      "hash": "7b4bf5ffac06"
+    },
+    "5.4": {
+      "file": "lessons/5.4.m4a",
+      "seconds": 168.9,
+      "pages": [
+        0,
+        51.7,
+        85.6,
+        115.3,
+        139.1,
+        157.3
+      ],
+      "hash": "30603deb88ba"
+    },
+    "5.5": {
+      "file": "lessons/5.5.m4a",
+      "seconds": 161.6,
+      "pages": [
+        0,
+        26.5,
+        52.4,
+        78.7,
+        101.4,
+        124.3
+      ],
+      "hash": "6c49fce5722c"
+    },
+    "5.6": {
+      "file": "lessons/5.6.m4a",
+      "seconds": 177.5,
+      "pages": [
+        0,
+        54.3,
+        109.9,
+        128.6,
+        147.3
+      ],
+      "hash": "a5e867596359"
+    },
+    "5.7": {
+      "file": "lessons/5.7.m4a",
+      "seconds": 169.6,
+      "pages": [
+        0,
+        51.3,
+        73.8,
+        103.4,
+        131.1
+      ],
+      "hash": "9f10c6965d25"
+    },
+    "5.8": {
+      "file": "lessons/5.8.m4a",
+      "seconds": 190.3,
+      "pages": [
+        0,
+        59.7,
+        79,
+        125.9,
+        163.7
+      ],
+      "hash": "c67fba748a6f"
+    },
+    "6.1": {
+      "file": "lessons/6.1.m4a",
+      "seconds": 176.2,
+      "pages": [
+        0,
+        58.9,
+        87.2,
+        123.5,
+        145.8
+      ],
+      "hash": "2aeb8c40c419"
+    },
+    "6.2": {
+      "file": "lessons/6.2.m4a",
+      "seconds": 181.1,
+      "pages": [
+        0,
+        53.7,
+        76.4,
+        112.4,
+        146.1
+      ],
+      "hash": "1c22dc845fd3"
+    },
+    "6.3": {
+      "file": "lessons/6.3.m4a",
+      "seconds": 189.5,
+      "pages": [
+        0,
+        63.5,
+        92,
+        114.3,
+        150.6
+      ],
+      "hash": "28c826d5b3a8"
+    },
+    "6.4": {
+      "file": "lessons/6.4.m4a",
+      "seconds": 179.1,
+      "pages": [
+        0,
+        59.6,
+        86.1,
+        124.3,
+        145.1
+      ],
+      "hash": "420c2cccd18b"
+    },
+    "6.5": {
+      "file": "lessons/6.5.m4a",
+      "seconds": 164.5,
+      "pages": [
+        0,
+        51.3,
+        86.1,
+        107.1,
+        131
+      ],
+      "hash": "8c8ca911f5cd"
+    },
+    "6.6": {
+      "file": "lessons/6.6.m4a",
+      "seconds": 176.7,
+      "pages": [
+        0,
+        57.3,
+        82.7,
+        114.9,
+        137.8
+      ],
+      "hash": "507a1268a212"
+    },
+    "6.7": {
+      "file": "lessons/6.7.m4a",
+      "seconds": 155.9,
+      "pages": [
+        0,
+        49.2,
+        79.1,
+        95.6,
+        117.3
+      ],
+      "hash": "1385506eff5c"
+    },
+    "6.8": {
+      "file": "lessons/6.8.m4a",
+      "seconds": 160,
+      "pages": [
+        0,
+        52.6,
+        79.2,
+        99.4,
+        125.2
+      ],
+      "hash": "c8ee062046d7"
+    },
+    "7.1": {
+      "file": "lessons/7.1.m4a",
+      "seconds": 181.4,
+      "pages": [
+        0,
+        49,
+        90.4,
+        111.6,
+        142.6
+      ],
+      "hash": "c2e9e621bec7"
+    },
+    "7.2": {
+      "file": "lessons/7.2.m4a",
+      "seconds": 181.9,
+      "pages": [
+        0,
+        69.4,
+        105.6,
+        130.6,
+        146.5
+      ],
+      "hash": "eaefe5e887dd"
+    },
+    "7.3": {
+      "file": "lessons/7.3.m4a",
+      "seconds": 172.1,
+      "pages": [
+        0,
+        61.8,
+        103.8,
+        125.6,
+        148
+      ],
+      "hash": "a1b95116d1e3"
+    },
+    "7.4": {
+      "file": "lessons/7.4.m4a",
+      "seconds": 157,
+      "pages": [
+        0,
+        52.1,
+        85.8,
+        103.9,
+        128.9
+      ],
+      "hash": "422a463de42b"
+    },
+    "7.5": {
+      "file": "lessons/7.5.m4a",
+      "seconds": 170.2,
+      "pages": [
+        0,
+        61.5,
+        93.4,
+        115.8,
+        141.8
+      ],
+      "hash": "da225225c265"
+    },
+    "7.6": {
+      "file": "lessons/7.6.m4a",
+      "seconds": 188,
+      "pages": [
+        0,
+        61.5,
+        100.6,
+        128.6,
+        151.3
+      ],
+      "hash": "f244cf4b09b2"
+    },
+    "7.7": {
+      "file": "lessons/7.7.m4a",
+      "seconds": 156.4,
+      "pages": [
+        0,
+        49.8,
+        87.8,
+        123.9
+      ],
+      "hash": "4d68bba26e49"
+    },
+    "7.8": {
+      "file": "lessons/7.8.m4a",
+      "seconds": 210.3,
+      "pages": [
+        0,
+        59.9,
+        89.7,
+        132.7,
+        176.3
+      ],
+      "hash": "3de3462659cc"
+    },
+    "8.1": {
+      "file": "lessons/8.1.m4a",
+      "seconds": 166,
+      "pages": [
+        0,
+        50.4,
+        78.7,
+        111.5,
+        136.5
+      ],
+      "hash": "289ce87f029d"
+    },
+    "8.2": {
+      "file": "lessons/8.2.m4a",
+      "seconds": 169.8,
+      "pages": [
+        0,
+        59.8,
+        85.1,
+        108.5,
+        135.9,
+        156.3
+      ],
+      "hash": "8bad57742f10"
+    },
+    "8.3": {
+      "file": "lessons/8.3.m4a",
+      "seconds": 171.6,
+      "pages": [
+        0,
+        59.8,
+        95.1,
+        115.1,
+        144.4
+      ],
+      "hash": "1cb79a297dec"
+    },
+    "8.4": {
+      "file": "lessons/8.4.m4a",
+      "seconds": 159.5,
+      "pages": [
+        0,
+        50.8,
+        80.2,
+        105.5,
+        131.6
+      ],
+      "hash": "88b4b8dcec36"
+    },
+    "8.5": {
+      "file": "lessons/8.5.m4a",
+      "seconds": 174.4,
+      "pages": [
+        0,
+        52.2,
+        84.4,
+        120.8,
+        143.6
+      ],
+      "hash": "762ab78124a4"
+    },
+    "8.6": {
+      "file": "lessons/8.6.m4a",
+      "seconds": 161.5,
+      "pages": [
+        0,
+        48.8,
+        72.9,
+        106.4,
+        132.4
+      ],
+      "hash": "6f6377ea978b"
+    },
+    "8.7": {
+      "file": "lessons/8.7.m4a",
+      "seconds": 166.4,
+      "pages": [
+        0,
+        49.3,
+        75.1,
+        100.8,
+        139.6
+      ],
+      "hash": "41ee404f7c9c"
+    },
+    "8.8": {
+      "file": "lessons/8.8.m4a",
+      "seconds": 215,
+      "pages": [
+        0,
+        93.9,
+        117.4,
+        149.4,
+        186.8
+      ],
+      "hash": "865d225facc3"
+    },
+    "9.1": {
+      "file": "lessons/9.1.m4a",
+      "seconds": 171.8,
+      "pages": [
+        0,
+        69.7,
+        94.7,
+        119.6,
+        145.8
+      ],
+      "hash": "618a6ad526fa"
+    },
+    "9.2": {
+      "file": "lessons/9.2.m4a",
+      "seconds": 178.5,
+      "pages": [
+        0,
+        55.4,
+        90.5,
+        115.5,
+        147.2
+      ],
+      "hash": "54e7f59abd30"
+    },
+    "9.3": {
+      "file": "lessons/9.3.m4a",
+      "seconds": 176.5,
+      "pages": [
+        0,
+        55.2,
+        86.1,
+        120.4,
+        145.5
+      ],
+      "hash": "8d4e6dce2c9c"
+    },
+    "9.4": {
+      "file": "lessons/9.4.m4a",
+      "seconds": 198.1,
+      "pages": [
+        0,
+        75,
+        102,
+        126.8,
+        151,
+        167.1
+      ],
+      "hash": "c8fd29e7c867"
+    },
+    "9.5": {
+      "file": "lessons/9.5.m4a",
+      "seconds": 143.3,
+      "pages": [
+        0,
+        60.6,
+        82.6,
+        94.2,
+        117.8
+      ],
+      "hash": "1c2549e69cff"
+    },
+    "9.6": {
+      "file": "lessons/9.6.m4a",
+      "seconds": 181.8,
+      "pages": [
+        0,
+        55.9,
+        83.3,
+        111.9,
+        140.7
+      ],
+      "hash": "63318dfd79e4"
+    },
+    "9.7": {
+      "file": "lessons/9.7.m4a",
+      "seconds": 178.7,
+      "pages": [
+        0,
+        51.7,
+        96.3,
+        129.2,
+        152.1
+      ],
+      "hash": "a8445b77167c"
+    },
+    "9.8": {
+      "file": "lessons/9.8.m4a",
+      "seconds": 171.7,
+      "pages": [
+        0,
+        50.3,
+        71.6,
+        101.4,
+        126.7,
+        144.4
+      ],
+      "hash": "9021e898132c"
+    },
+    "10.1": {
+      "file": "lessons/10.1.m4a",
+      "seconds": 229.9,
+      "pages": [
+        0,
+        49.8,
+        126.8,
+        152,
+        177.9,
+        200.5
+      ],
+      "hash": "f00d65e12dee"
+    },
+    "10.2": {
+      "file": "lessons/10.2.m4a",
+      "seconds": 176.5,
+      "pages": [
+        0,
+        52.6,
+        83.4,
+        108.5,
+        140.7
+      ],
+      "hash": "36fee93d91a6"
+    },
+    "10.3": {
+      "file": "lessons/10.3.m4a",
+      "seconds": 175.7,
+      "pages": [
+        0,
+        50,
+        74.8,
+        114.9,
+        141.3
+      ],
+      "hash": "4f49a40585df"
+    },
+    "10.4": {
+      "file": "lessons/10.4.m4a",
+      "seconds": 166.7,
+      "pages": [
+        0,
+        47.1,
+        88.5,
+        111.2,
+        136.1
+      ],
+      "hash": "c8eb2b493edf"
+    },
+    "10.5": {
+      "file": "lessons/10.5.m4a",
+      "seconds": 181.4,
+      "pages": [
+        0,
+        54,
+        78.8,
+        108.3,
+        155.4
+      ],
+      "hash": "34f0378ef1a8"
+    },
+    "10.6": {
+      "file": "lessons/10.6.m4a",
+      "seconds": 188.9,
+      "pages": [
+        0,
+        54.2,
+        79.7,
+        109.1,
+        152.6
+      ],
+      "hash": "eb3146580fc2"
+    },
+    "10.7": {
+      "file": "lessons/10.7.m4a",
+      "seconds": 180.8,
+      "pages": [
+        0,
+        49,
+        80.8,
+        122.2,
+        143.5
+      ],
+      "hash": "6480cc70356a"
+    },
+    "10.8": {
+      "file": "lessons/10.8.m4a",
+      "seconds": 188.3,
+      "pages": [
+        0,
+        69.4,
+        98.1,
+        126.3,
+        157.7
+      ],
+      "hash": "29f07fa46d2c"
+    },
+    "11.1": {
+      "file": "lessons/11.1.m4a",
+      "seconds": 180.3,
+      "pages": [
+        0,
+        63.2,
+        93.1,
+        123.8,
+        145.8
+      ],
+      "hash": "6ab624b36a74"
+    },
+    "11.2": {
+      "file": "lessons/11.2.m4a",
+      "seconds": 189.4,
+      "pages": [
+        0,
+        48.5,
+        70.8,
+        94.1,
+        128.7,
+        150.9
+      ],
+      "hash": "99bd1a0d7480"
+    },
+    "11.3": {
+      "file": "lessons/11.3.m4a",
+      "seconds": 151.6,
+      "pages": [
+        0,
+        53.4,
+        77.9,
+        95.4,
+        118.7
+      ],
+      "hash": "e2fd89f670ff"
+    },
+    "11.4": {
+      "file": "lessons/11.4.m4a",
+      "seconds": 185.8,
+      "pages": [
+        0,
+        56.8,
+        82.3,
+        101.5,
+        124.7,
+        147.6
+      ],
+      "hash": "16b8054ca0e4"
+    },
+    "11.5": {
+      "file": "lessons/11.5.m4a",
+      "seconds": 166.9,
+      "pages": [
+        0,
+        52.1,
+        88.7,
+        115,
+        138
+      ],
+      "hash": "94fc42c991d6"
+    },
+    "11.6": {
+      "file": "lessons/11.6.m4a",
+      "seconds": 174.3,
+      "pages": [
+        0,
+        61.8,
+        86.6,
+        113.6,
+        135.4
+      ],
+      "hash": "362cca2df431"
+    },
+    "11.7": {
+      "file": "lessons/11.7.m4a",
+      "seconds": 191.5,
+      "pages": [
+        0,
+        57.7,
+        101.2,
+        129.5,
+        158.4
+      ],
+      "hash": "c4313efb6ad5"
+    },
+    "11.8": {
+      "file": "lessons/11.8.m4a",
+      "seconds": 159.8,
+      "pages": [
+        0,
+        55.7,
+        75.8,
+        100.7,
+        127.3
+      ],
+      "hash": "008b932945d3"
+    },
+    "12.1": {
+      "file": "lessons/12.1.m4a",
+      "seconds": 159.1,
+      "pages": [
+        0,
+        48,
+        75.6,
+        108.8,
+        132.9
+      ],
+      "hash": "f7f2177f4a8e"
+    },
+    "12.2": {
+      "file": "lessons/12.2.m4a",
+      "seconds": 140.7,
+      "pages": [
+        0,
+        56.6,
+        84.3,
+        116.6
+      ],
+      "hash": "9bd25d29a35e"
+    },
+    "12.3": {
+      "file": "lessons/12.3.m4a",
+      "seconds": 175.7,
+      "pages": [
+        0,
+        59.1,
+        97.1,
+        118.5,
+        141.8
+      ],
+      "hash": "adf167963380"
+    },
+    "12.4": {
+      "file": "lessons/12.4.m4a",
+      "seconds": 175.5,
+      "pages": [
+        0,
+        59,
+        86,
+        123.1,
+        143.4
+      ],
+      "hash": "a0c0ee734baf"
+    },
+    "12.5": {
+      "file": "lessons/12.5.m4a",
+      "seconds": 193.6,
+      "pages": [
+        0,
+        61,
+        134,
+        156.9
+      ],
+      "hash": "9ec8a6fba297"
+    },
+    "12.6": {
+      "file": "lessons/12.6.m4a",
+      "seconds": 161.6,
+      "pages": [
+        0,
+        51.3,
+        84,
+        104.3,
+        126.2
+      ],
+      "hash": "b99e3cd90f89"
+    },
+    "12.7": {
+      "file": "lessons/12.7.m4a",
+      "seconds": 166.3,
+      "pages": [
+        0,
+        45.6,
+        76,
+        110.5,
+        130.1
+      ],
+      "hash": "c48aa8ccd6fa"
+    },
+    "12.8": {
+      "file": "lessons/12.8.m4a",
+      "seconds": 178.5,
+      "pages": [
+        0,
+        47.1,
+        105.6,
+        125.8,
+        146.8
+      ],
+      "hash": "35d08c140342"
+    },
+    "13.1": {
+      "file": "lessons/13.1.m4a",
+      "seconds": 159.7,
+      "pages": [
+        0,
+        56.2,
+        82.2,
+        108.5,
+        129.9
+      ],
+      "hash": "2e47be2dccb2"
+    },
+    "13.2": {
+      "file": "lessons/13.2.m4a",
+      "seconds": 170.8,
+      "pages": [
+        0,
+        63.9,
+        96.5,
+        117,
+        141.3
+      ],
+      "hash": "cbe422338a57"
+    },
+    "13.3": {
+      "file": "lessons/13.3.m4a",
+      "seconds": 151.8,
+      "pages": [
+        0,
+        57.1,
+        78.7,
+        99.2,
+        118.9
+      ],
+      "hash": "5112e2e6b4fd"
+    },
+    "13.4": {
+      "file": "lessons/13.4.m4a",
+      "seconds": 154.9,
+      "pages": [
+        0,
+        49.3,
+        69.5,
+        96,
+        119.5
+      ],
+      "hash": "8583ec4b1884"
+    },
+    "13.5": {
+      "file": "lessons/13.5.m4a",
+      "seconds": 184.8,
+      "pages": [
+        0,
+        56.5,
+        78.6,
+        101.3,
+        121.3,
+        143.7
+      ],
+      "hash": "8b334c3c21ee"
+    },
+    "13.6": {
+      "file": "lessons/13.6.m4a",
+      "seconds": 175.3,
+      "pages": [
+        0,
+        44,
+        93.9,
+        118.5,
+        136.9
+      ],
+      "hash": "f5cb1c6629dc"
+    },
+    "13.7": {
+      "file": "lessons/13.7.m4a",
+      "seconds": 146.8,
+      "pages": [
+        0,
+        50.7,
+        94.7,
+        116.3
+      ],
+      "hash": "92bc89916a97"
+    },
+    "13.8": {
+      "file": "lessons/13.8.m4a",
+      "seconds": 178.5,
+      "pages": [
+        0,
+        53.6,
+        96.4,
+        147.9
+      ],
+      "hash": "10ca8c7e246c"
+    },
+    "14.1": {
+      "file": "lessons/14.1.m4a",
+      "seconds": 180,
+      "pages": [
+        0,
+        60.9,
+        94.4,
+        122.7,
+        145.7
+      ],
+      "hash": "698004d737be"
+    },
+    "14.2": {
+      "file": "lessons/14.2.m4a",
+      "seconds": 169,
+      "pages": [
+        0,
+        52.8,
+        77.7,
+        101.7,
+        129.5
+      ],
+      "hash": "f46ac0f91f5c"
+    },
+    "14.3": {
+      "file": "lessons/14.3.m4a",
+      "seconds": 149.8,
+      "pages": [
+        0,
+        48.5,
+        75.6,
+        97.8,
+        113.6
+      ],
+      "hash": "1029c171e75b"
+    },
+    "14.4": {
+      "file": "lessons/14.4.m4a",
+      "seconds": 154.1,
+      "pages": [
+        0,
+        47.4,
+        73.9,
+        97.4,
+        119.4
+      ],
+      "hash": "20dd599f4ab2"
+    },
+    "14.5": {
+      "file": "lessons/14.5.m4a",
+      "seconds": 148.4,
+      "pages": [
+        0,
+        54.1,
+        85,
+        100.7,
+        122.8
+      ],
+      "hash": "38848e7c8be5"
+    },
+    "14.6": {
+      "file": "lessons/14.6.m4a",
+      "seconds": 161.5,
+      "pages": [
+        0,
+        48.3,
+        71.2,
+        92.3,
+        115.9
+      ],
+      "hash": "4685c3220de1"
+    },
+    "14.7": {
+      "file": "lessons/14.7.m4a",
+      "seconds": 151.9,
+      "pages": [
+        0,
+        46.2,
+        80.8,
+        105.8,
+        123.4
+      ],
+      "hash": "144b450cb29f"
+    },
+    "14.8": {
+      "file": "lessons/14.8.m4a",
+      "seconds": 174.2,
+      "pages": [
+        0,
+        46.9,
+        80.8,
+        122.4,
+        145.9
+      ],
+      "hash": "2d65949d777d"
+    },
+    "15.1": {
+      "file": "lessons/15.1.m4a",
+      "seconds": 180.5,
+      "pages": [
+        0,
+        50.6,
+        70.5,
+        91.5,
+        112.6,
+        133.9
+      ],
+      "hash": "cceacd26ff8f"
+    },
+    "15.2": {
+      "file": "lessons/15.2.m4a",
+      "seconds": 144.4,
+      "pages": [
+        0,
+        55.6,
+        73.1,
+        99.1,
+        115.2
+      ],
+      "hash": "e08d11c04699"
+    },
+    "15.3": {
+      "file": "lessons/15.3.m4a",
+      "seconds": 164.5,
+      "pages": [
+        0,
+        45.4,
+        82.9,
+        102.3,
+        120.3
+      ],
+      "hash": "0f8eb0a893dd"
+    },
+    "15.4": {
+      "file": "lessons/15.4.m4a",
+      "seconds": 146.7,
+      "pages": [
+        0,
+        51.5,
+        87.6,
+        110.9
+      ],
+      "hash": "39b98036d82d"
+    },
+    "15.5": {
+      "file": "lessons/15.5.m4a",
+      "seconds": 154.7,
+      "pages": [
+        0,
+        52.7,
+        76.4,
+        103,
+        123.6
+      ],
+      "hash": "3ca8041a793c"
+    },
+    "15.6": {
+      "file": "lessons/15.6.m4a",
+      "seconds": 151.9,
+      "pages": [
+        0,
+        54.1,
+        80.1,
+        101.8,
+        116.5
+      ],
+      "hash": "e25b3dd90df5"
+    },
+    "15.7": {
+      "file": "lessons/15.7.m4a",
+      "seconds": 170.5,
+      "pages": [
+        0,
+        55.9,
+        80.3,
+        114.6,
+        137.3
+      ],
+      "hash": "daa8273739cf"
+    },
+    "15.8": {
+      "file": "lessons/15.8.m4a",
+      "seconds": 144,
+      "pages": [
+        0,
+        51.1,
+        70.2,
+        108.4
+      ],
+      "hash": "d91e1a5c1daf"
+    },
+    "16.1": {
+      "file": "lessons/16.1.m4a",
+      "seconds": 165.7,
+      "pages": [
+        0,
+        56.6,
+        87.8,
+        107.8,
+        134.9
+      ],
+      "hash": "72d0f184d073"
+    },
+    "16.2": {
+      "file": "lessons/16.2.m4a",
+      "seconds": 165.3,
+      "pages": [
+        0,
+        56.1,
+        87.6,
+        108.2,
+        131.1
+      ],
+      "hash": "a9be4dd79b28"
+    },
+    "16.3": {
+      "file": "lessons/16.3.m4a",
+      "seconds": 184.6,
+      "pages": [
+        0,
+        74.3,
+        100.9,
+        124.9,
+        153.4
+      ],
+      "hash": "22b5a82bc6c7"
+    },
+    "16.4": {
+      "file": "lessons/16.4.m4a",
+      "seconds": 172.7,
+      "pages": [
+        0,
+        61.5,
+        86.2,
+        111.7,
+        138.1
+      ],
+      "hash": "01565191a052"
+    },
+    "16.5": {
+      "file": "lessons/16.5.m4a",
+      "seconds": 168.2,
+      "pages": [
+        0,
+        62.8,
+        83.3,
+        107.5,
+        130
+      ],
+      "hash": "b2ef59e8c6c3"
+    },
+    "16.6": {
+      "file": "lessons/16.6.m4a",
+      "seconds": 166.9,
+      "pages": [
+        0,
+        49.1,
+        81,
+        107.9,
+        134.4
+      ],
+      "hash": "b053f0dbe126"
+    },
+    "16.7": {
+      "file": "lessons/16.7.m4a",
+      "seconds": 151.3,
+      "pages": [
+        0,
+        43.9,
+        65.9,
+        87.9,
+        122.9
+      ],
+      "hash": "7d6a20baad8d"
+    },
+    "16.8": {
+      "file": "lessons/16.8.m4a",
+      "seconds": 152.6,
+      "pages": [
+        0,
+        49.4,
+        73.5,
+        95.8,
+        118.5
+      ],
+      "hash": "401dde713ce5"
+    },
+    "17.1": {
+      "file": "lessons/17.1.m4a",
+      "seconds": 176.8,
+      "pages": [
+        0,
+        53.9,
+        89.3,
+        116.3,
+        142
+      ],
+      "hash": "0a672c890b76"
+    },
+    "17.2": {
+      "file": "lessons/17.2.m4a",
+      "seconds": 171.3,
+      "pages": [
+        0,
+        55.3,
+        97.7,
+        121,
+        140.3
+      ],
+      "hash": "c63e41bb2b6d"
+    },
+    "17.3": {
+      "file": "lessons/17.3.m4a",
+      "seconds": 169,
+      "pages": [
+        0,
+        52.7,
+        86.2,
+        114.8,
+        137.8
+      ],
+      "hash": "07241ec7a761"
+    },
+    "17.4": {
+      "file": "lessons/17.4.m4a",
+      "seconds": 174.7,
+      "pages": [
+        0,
+        55.3,
+        81.3,
+        107.6,
+        139.2
+      ],
+      "hash": "a1476ac4dbcf"
+    },
+    "17.5": {
+      "file": "lessons/17.5.m4a",
+      "seconds": 172.4,
+      "pages": [
+        0,
+        52.9,
+        87.4,
+        107.4,
+        136.5
+      ],
+      "hash": "1d546ffa33f1"
+    },
+    "17.6": {
+      "file": "lessons/17.6.m4a",
+      "seconds": 165.5,
+      "pages": [
+        0,
+        56.5,
+        82.5,
+        103.9,
+        131.7
+      ],
+      "hash": "64388f904185"
+    },
+    "17.7": {
+      "file": "lessons/17.7.m4a",
+      "seconds": 202.1,
+      "pages": [
+        0,
+        73,
+        120.5,
+        146.1,
+        170.9
+      ],
+      "hash": "58e50e81daec"
+    },
+    "17.8": {
+      "file": "lessons/17.8.m4a",
+      "seconds": 186.5,
+      "pages": [
+        0,
+        65.6,
+        115.8,
+        137,
+        156.2
+      ],
+      "hash": "cda05e1098ef"
+    },
+    "18.1": {
+      "file": "lessons/18.1.m4a",
+      "seconds": 164.4,
+      "pages": [
+        0,
+        51.1,
+        94.6,
+        114.1,
+        136.9
+      ],
+      "hash": "53bb1e64fa8f"
+    },
+    "18.2": {
+      "file": "lessons/18.2.m4a",
+      "seconds": 163.7,
+      "pages": [
+        0,
+        51.5,
+        77.7,
+        102.7,
+        130.4
+      ],
+      "hash": "0fa76a1722da"
+    },
+    "18.3": {
+      "file": "lessons/18.3.m4a",
+      "seconds": 139.8,
+      "pages": [
+        0,
+        44,
+        70.7,
+        92.6,
+        112.4
+      ],
+      "hash": "f090b6221fcf"
+    },
+    "18.4": {
+      "file": "lessons/18.4.m4a",
+      "seconds": 155,
+      "pages": [
+        0,
+        50.3,
+        73.6,
+        100.6,
+        123.4
+      ],
+      "hash": "3348ffc1df59"
+    },
+    "18.5": {
+      "file": "lessons/18.5.m4a",
+      "seconds": 164.8,
+      "pages": [
+        0,
+        51.3,
+        77.9,
+        103.5,
+        132.9
+      ],
+      "hash": "e81cd9d28198"
+    },
+    "18.6": {
+      "file": "lessons/18.6.m4a",
+      "seconds": 166,
+      "pages": [
+        0,
+        49.8,
+        73.2,
+        105.8,
+        127.7
+      ],
+      "hash": "7c6d9e4b090a"
+    },
+    "18.7": {
+      "file": "lessons/18.7.m4a",
+      "seconds": 157.6,
+      "pages": [
+        0,
+        47.3,
+        82.3,
+        101.2,
+        120.9
+      ],
+      "hash": "ccacc7fb3886"
+    },
+    "18.8": {
+      "file": "lessons/18.8.m4a",
+      "seconds": 168,
+      "pages": [
+        0,
+        47.1,
+        74.4,
+        103.6,
+        131.9
+      ],
+      "hash": "d18de3b098d9"
+    },
+    "19.1": {
+      "file": "lessons/19.1.m4a",
+      "seconds": 188.3,
+      "pages": [
+        0,
+        55.8,
+        111.6,
+        155.7
+      ],
+      "hash": "104d931985e8"
+    },
+    "19.2": {
+      "file": "lessons/19.2.m4a",
+      "seconds": 157.8,
+      "pages": [
+        0,
+        60.6,
+        83.4,
+        104.5,
+        122.5
+      ],
+      "hash": "cea0180735a8"
+    },
+    "19.3": {
+      "file": "lessons/19.3.m4a",
+      "seconds": 163.3,
+      "pages": [
+        0,
+        56.6,
+        87.1,
+        112.3,
+        129.5
+      ],
+      "hash": "d3c5d65501df"
+    },
+    "19.4": {
+      "file": "lessons/19.4.m4a",
+      "seconds": 160.3,
+      "pages": [
+        0,
+        51.1,
+        83.9,
+        106.6,
+        125.8
+      ],
+      "hash": "3af4dae781e0"
+    },
+    "19.5": {
+      "file": "lessons/19.5.m4a",
+      "seconds": 167.1,
+      "pages": [
+        0,
+        56.6,
+        78.1,
+        105.8,
+        131.4
+      ],
+      "hash": "60a07b96d08e"
+    },
+    "19.6": {
+      "file": "lessons/19.6.m4a",
+      "seconds": 160.4,
+      "pages": [
+        0,
+        47.6,
+        68.9,
+        95.6,
+        120.5
+      ],
+      "hash": "ee2ac4850f43"
+    },
+    "19.7": {
+      "file": "lessons/19.7.m4a",
+      "seconds": 172.5,
+      "pages": [
+        0,
+        73.5,
+        95,
+        114.3,
+        139.7
+      ],
+      "hash": "163bc54cf8fa"
+    },
+    "19.8": {
+      "file": "lessons/19.8.m4a",
+      "seconds": 173.4,
+      "pages": [
+        0,
+        49.8,
+        80,
+        106.1,
+        133.2
+      ],
+      "hash": "ad0ab4ee5abf"
+    },
+    "20.1": {
+      "file": "lessons/20.1.m4a",
+      "seconds": 180.1,
+      "pages": [
+        0,
+        54.3,
+        88.7,
+        121.9,
+        151.5
+      ],
+      "hash": "3444d4f42901"
+    },
+    "20.2": {
+      "file": "lessons/20.2.m4a",
+      "seconds": 168.2,
+      "pages": [
+        0,
+        49.2,
+        79.4,
+        117.9,
+        137.6
+      ],
+      "hash": "d6d8d0608c0d"
+    },
+    "20.3": {
+      "file": "lessons/20.3.m4a",
+      "seconds": 150.4,
+      "pages": [
+        0,
+        42.5,
+        78.6,
+        96.9,
+        118.4
+      ],
+      "hash": "664f51de1a37"
+    },
+    "20.4": {
+      "file": "lessons/20.4.m4a",
+      "seconds": 147.3,
+      "pages": [
+        0,
+        41.9,
+        77.4,
+        104,
+        121.3
+      ],
+      "hash": "d209f70eb757"
+    },
+    "20.5": {
+      "file": "lessons/20.5.m4a",
+      "seconds": 163,
+      "pages": [
+        0,
+        47.4,
+        83.9,
+        108.5,
+        126
+      ],
+      "hash": "053892cc8173"
+    },
+    "20.6": {
+      "file": "lessons/20.6.m4a",
+      "seconds": 143.1,
+      "pages": [
+        0,
+        40.5,
+        57.7,
+        91.9,
+        112.6
+      ],
+      "hash": "e23a886f2479"
+    },
+    "20.7": {
+      "file": "lessons/20.7.m4a",
+      "seconds": 154.1,
+      "pages": [
+        0,
+        52.1,
+        82.9,
+        111.4,
+        125.8
+      ],
+      "hash": "e7957f4972d9"
+    },
+    "20.8": {
+      "file": "lessons/20.8.m4a",
+      "seconds": 150,
+      "pages": [
+        0,
+        38.6,
+        66.8,
+        85.3,
+        107.4,
+        124.2
+      ],
+      "hash": "8f0b3a7d364a"
+    },
+    "21.1": {
+      "file": "lessons/21.1.m4a",
+      "seconds": 196.2,
+      "pages": [
+        0,
+        98.4,
+        135.6,
+        169.7
+      ],
+      "hash": "a71237d2497f"
+    },
+    "21.2": {
+      "file": "lessons/21.2.m4a",
+      "seconds": 182.8,
+      "pages": [
+        0,
+        47.6,
+        87.8,
+        117.1,
+        156.2
+      ],
+      "hash": "c4191c5a3878"
+    },
+    "21.3": {
+      "file": "lessons/21.3.m4a",
+      "seconds": 139.8,
+      "pages": [
+        0,
+        41.6,
+        64.4,
+        95.6,
+        116.1
+      ],
+      "hash": "2554f567ddb8"
+    },
+    "21.4": {
+      "file": "lessons/21.4.m4a",
+      "seconds": 183.6,
+      "pages": [
+        0,
+        46.8,
+        106.6,
+        132.7,
+        154.5
+      ],
+      "hash": "015483c364d8"
+    },
+    "21.5": {
+      "file": "lessons/21.5.m4a",
+      "seconds": 155.1,
+      "pages": [
+        0,
+        26.3,
+        46.2,
+        83,
+        106.7,
+        129.9
+      ],
+      "hash": "920d86a00453"
+    },
+    "21.6": {
+      "file": "lessons/21.6.m4a",
+      "seconds": 173.4,
+      "pages": [
+        0,
+        67.1,
+        120.1,
+        150.6
+      ],
+      "hash": "bf9d1d892360"
+    },
+    "21.7": {
+      "file": "lessons/21.7.m4a",
+      "seconds": 198,
+      "pages": [
+        0,
+        64.8,
+        104.3,
+        149.2,
+        175.1
+      ],
+      "hash": "9e98c286ae74"
+    },
+    "21.8": {
+      "file": "lessons/21.8.m4a",
+      "seconds": 177.8,
+      "pages": [
+        0,
+        62.7,
+        95.5,
+        135.1,
+        152.8
+      ],
+      "hash": "eea1125962ac"
     }
   },
   "cards": {
@@ -289,8 +2022,8 @@
     },
     "1.1#c2": {
       "file": "cards/1.1-c2.m4a",
-      "seconds": 12.3,
-      "hash": "29205321bf1b"
+      "seconds": 12.2,
+      "hash": "19a482822551"
     },
     "1.1#c3": {
       "file": "cards/1.1-c3.m4a",
@@ -380,7 +2113,7 @@
     "1.7#c2": {
       "file": "cards/1.7-c2.m4a",
       "seconds": 13.3,
-      "hash": "df346950bade"
+      "hash": "fdff850df09f"
     },
     "1.7#c3": {
       "file": "cards/1.7-c3.m4a",
@@ -470,7 +2203,7 @@
     "2.2#c3": {
       "file": "cards/2.2-c3.m4a",
       "seconds": 17.8,
-      "hash": "a1b3c4d2046c"
+      "hash": "83d5e5018be2"
     },
     "2.3#c1": {
       "file": "cards/2.3-c1.m4a",
@@ -585,7 +2318,7 @@
     "2.12#c1": {
       "file": "cards/2.12-c1.m4a",
       "seconds": 13.3,
-      "hash": "3f4ebe8de897"
+      "hash": "72548d9be8bf"
     },
     "2.12#c2": {
       "file": "cards/2.12-c2.m4a",
@@ -625,7 +2358,7 @@
     "3.2#c2": {
       "file": "cards/3.2-c2.m4a",
       "seconds": 13.6,
-      "hash": "76175c4acf93"
+      "hash": "8fb5bfe6b67c"
     },
     "3.2#c3": {
       "file": "cards/3.2-c3.m4a",
@@ -771,6 +2504,2721 @@
       "file": "cards/3.13-c2.m4a",
       "seconds": 14,
       "hash": "7d8c1ab5fdb3"
+    },
+    "4.1#c1": {
+      "file": "cards/4.1-c1.m4a",
+      "seconds": 11.7,
+      "hash": "aaefa4695600"
+    },
+    "4.1#c2": {
+      "file": "cards/4.1-c2.m4a",
+      "seconds": 13,
+      "hash": "67c1a21b65d3"
+    },
+    "4.1#c3": {
+      "file": "cards/4.1-c3.m4a",
+      "seconds": 10.3,
+      "hash": "0523d4f5a71d"
+    },
+    "4.2#c1": {
+      "file": "cards/4.2-c1.m4a",
+      "seconds": 20.8,
+      "hash": "6de60f7e824f"
+    },
+    "4.2#c2": {
+      "file": "cards/4.2-c2.m4a",
+      "seconds": 20.6,
+      "hash": "6c5f93a9defb"
+    },
+    "4.2#c3": {
+      "file": "cards/4.2-c3.m4a",
+      "seconds": 13.8,
+      "hash": "c898fc0fe9a1"
+    },
+    "4.3#c1": {
+      "file": "cards/4.3-c1.m4a",
+      "seconds": 13.4,
+      "hash": "78f1ae55a9f6"
+    },
+    "4.3#c2": {
+      "file": "cards/4.3-c2.m4a",
+      "seconds": 15.6,
+      "hash": "552268cf1cd3"
+    },
+    "4.3#c3": {
+      "file": "cards/4.3-c3.m4a",
+      "seconds": 14.2,
+      "hash": "e60d8621aade"
+    },
+    "4.4#c1": {
+      "file": "cards/4.4-c1.m4a",
+      "seconds": 14.4,
+      "hash": "3ba8adf74c44"
+    },
+    "4.4#c2": {
+      "file": "cards/4.4-c2.m4a",
+      "seconds": 17.7,
+      "hash": "fe13e5ccc179"
+    },
+    "4.4#c3": {
+      "file": "cards/4.4-c3.m4a",
+      "seconds": 22.4,
+      "hash": "31c589f6c640"
+    },
+    "4.5#c1": {
+      "file": "cards/4.5-c1.m4a",
+      "seconds": 12.4,
+      "hash": "11931758b2ca"
+    },
+    "4.5#c2": {
+      "file": "cards/4.5-c2.m4a",
+      "seconds": 15.2,
+      "hash": "cc26a7309574"
+    },
+    "4.5#c3": {
+      "file": "cards/4.5-c3.m4a",
+      "seconds": 14.8,
+      "hash": "83a44fbfc37f"
+    },
+    "4.6#c1": {
+      "file": "cards/4.6-c1.m4a",
+      "seconds": 14.7,
+      "hash": "cdec8484fe3c"
+    },
+    "4.6#c2": {
+      "file": "cards/4.6-c2.m4a",
+      "seconds": 14.5,
+      "hash": "c0f4d4e7b5b4"
+    },
+    "4.6#c3": {
+      "file": "cards/4.6-c3.m4a",
+      "seconds": 14.5,
+      "hash": "88a274526e2a"
+    },
+    "4.7#c1": {
+      "file": "cards/4.7-c1.m4a",
+      "seconds": 14.5,
+      "hash": "f22f795c2f7f"
+    },
+    "4.7#c2": {
+      "file": "cards/4.7-c2.m4a",
+      "seconds": 14.3,
+      "hash": "4d4452ab7524"
+    },
+    "4.7#c3": {
+      "file": "cards/4.7-c3.m4a",
+      "seconds": 13.4,
+      "hash": "5a02d54236e8"
+    },
+    "4.8#c1": {
+      "file": "cards/4.8-c1.m4a",
+      "seconds": 37,
+      "hash": "c0247f8dc35b"
+    },
+    "4.8#c2": {
+      "file": "cards/4.8-c2.m4a",
+      "seconds": 19.5,
+      "hash": "35f5653e0b79"
+    },
+    "4.8#c3": {
+      "file": "cards/4.8-c3.m4a",
+      "seconds": 16.3,
+      "hash": "f0e791a702d2"
+    },
+    "4.9#c1": {
+      "file": "cards/4.9-c1.m4a",
+      "seconds": 13.5,
+      "hash": "133c3691f7cc"
+    },
+    "4.9#c2": {
+      "file": "cards/4.9-c2.m4a",
+      "seconds": 17.9,
+      "hash": "0fcdbcd64ac3"
+    },
+    "4.10#c1": {
+      "file": "cards/4.10-c1.m4a",
+      "seconds": 14,
+      "hash": "51f8fa1145d2"
+    },
+    "4.10#c2": {
+      "file": "cards/4.10-c2.m4a",
+      "seconds": 19.7,
+      "hash": "db67c4fb87b1"
+    },
+    "4.11#c1": {
+      "file": "cards/4.11-c1.m4a",
+      "seconds": 13.3,
+      "hash": "a241727f0a15"
+    },
+    "4.11#c2": {
+      "file": "cards/4.11-c2.m4a",
+      "seconds": 14.8,
+      "hash": "f70ed408be17"
+    },
+    "4.12#c1": {
+      "file": "cards/4.12-c1.m4a",
+      "seconds": 13.7,
+      "hash": "06d0ce9cb4bb"
+    },
+    "4.12#c2": {
+      "file": "cards/4.12-c2.m4a",
+      "seconds": 13.3,
+      "hash": "feef7d93f66a"
+    },
+    "4.13#c1": {
+      "file": "cards/4.13-c1.m4a",
+      "seconds": 15.9,
+      "hash": "3b2b87ac04db"
+    },
+    "4.13#c2": {
+      "file": "cards/4.13-c2.m4a",
+      "seconds": 15,
+      "hash": "8206bce409f4"
+    },
+    "5.1#c1": {
+      "file": "cards/5.1-c1.m4a",
+      "seconds": 15.3,
+      "hash": "67d10cc9d83b"
+    },
+    "5.1#c2": {
+      "file": "cards/5.1-c2.m4a",
+      "seconds": 18.4,
+      "hash": "dcce3cfa2120"
+    },
+    "5.1#c3": {
+      "file": "cards/5.1-c3.m4a",
+      "seconds": 14.7,
+      "hash": "11b5146bb465"
+    },
+    "5.2#c1": {
+      "file": "cards/5.2-c1.m4a",
+      "seconds": 14.3,
+      "hash": "e768f6ccbcb9"
+    },
+    "5.2#c2": {
+      "file": "cards/5.2-c2.m4a",
+      "seconds": 15,
+      "hash": "8df9c9ef5f5f"
+    },
+    "5.2#c3": {
+      "file": "cards/5.2-c3.m4a",
+      "seconds": 13.8,
+      "hash": "0eee91098190"
+    },
+    "5.3#c1": {
+      "file": "cards/5.3-c1.m4a",
+      "seconds": 16.2,
+      "hash": "7347194f7714"
+    },
+    "5.3#c2": {
+      "file": "cards/5.3-c2.m4a",
+      "seconds": 13.2,
+      "hash": "5a287e40bcfc"
+    },
+    "5.3#c3": {
+      "file": "cards/5.3-c3.m4a",
+      "seconds": 13,
+      "hash": "a5127771aa9f"
+    },
+    "5.4#c1": {
+      "file": "cards/5.4-c1.m4a",
+      "seconds": 14.3,
+      "hash": "e7621efb3108"
+    },
+    "5.4#c2": {
+      "file": "cards/5.4-c2.m4a",
+      "seconds": 12.7,
+      "hash": "8ab0aec39cb9"
+    },
+    "5.4#c3": {
+      "file": "cards/5.4-c3.m4a",
+      "seconds": 12.4,
+      "hash": "9c5aded75c6c"
+    },
+    "5.5#c1": {
+      "file": "cards/5.5-c1.m4a",
+      "seconds": 16,
+      "hash": "83145f1d78e9"
+    },
+    "5.5#c2": {
+      "file": "cards/5.5-c2.m4a",
+      "seconds": 15.4,
+      "hash": "4238b2c71659"
+    },
+    "5.6#c1": {
+      "file": "cards/5.6-c1.m4a",
+      "seconds": 14.9,
+      "hash": "f4e0eb95aacf"
+    },
+    "5.6#c2": {
+      "file": "cards/5.6-c2.m4a",
+      "seconds": 15,
+      "hash": "325a207025b3"
+    },
+    "5.6#c3": {
+      "file": "cards/5.6-c3.m4a",
+      "seconds": 12.9,
+      "hash": "10c526cd6279"
+    },
+    "5.7#c1": {
+      "file": "cards/5.7-c1.m4a",
+      "seconds": 14.6,
+      "hash": "87ad671db5c3"
+    },
+    "5.7#c2": {
+      "file": "cards/5.7-c2.m4a",
+      "seconds": 16.2,
+      "hash": "7d61f5423d23"
+    },
+    "5.8#c1": {
+      "file": "cards/5.8-c1.m4a",
+      "seconds": 14.2,
+      "hash": "04e66bc5d9fa"
+    },
+    "5.8#c2": {
+      "file": "cards/5.8-c2.m4a",
+      "seconds": 16.3,
+      "hash": "c5dc5f64d4b4"
+    },
+    "5.8#c3": {
+      "file": "cards/5.8-c3.m4a",
+      "seconds": 14.9,
+      "hash": "f618de05e4a9"
+    },
+    "5.9#c1": {
+      "file": "cards/5.9-c1.m4a",
+      "seconds": 14.8,
+      "hash": "5b3f6686f362"
+    },
+    "5.9#c2": {
+      "file": "cards/5.9-c2.m4a",
+      "seconds": 16.8,
+      "hash": "84301e9cc6a4"
+    },
+    "5.10#c1": {
+      "file": "cards/5.10-c1.m4a",
+      "seconds": 14.5,
+      "hash": "06d2e71ca999"
+    },
+    "5.10#c2": {
+      "file": "cards/5.10-c2.m4a",
+      "seconds": 15.6,
+      "hash": "1eb446664b47"
+    },
+    "5.11#c1": {
+      "file": "cards/5.11-c1.m4a",
+      "seconds": 14.8,
+      "hash": "f941c8df2ef7"
+    },
+    "5.11#c2": {
+      "file": "cards/5.11-c2.m4a",
+      "seconds": 13.5,
+      "hash": "8f40828a90da"
+    },
+    "5.12#c1": {
+      "file": "cards/5.12-c1.m4a",
+      "seconds": 14.9,
+      "hash": "41baa49b9e0a"
+    },
+    "5.12#c2": {
+      "file": "cards/5.12-c2.m4a",
+      "seconds": 14.9,
+      "hash": "387cea76bf1f"
+    },
+    "5.13#c1": {
+      "file": "cards/5.13-c1.m4a",
+      "seconds": 12.6,
+      "hash": "1c7e8bba8f4d"
+    },
+    "5.13#c2": {
+      "file": "cards/5.13-c2.m4a",
+      "seconds": 14.8,
+      "hash": "c6bb203ae53e"
+    },
+    "6.1#c1": {
+      "file": "cards/6.1-c1.m4a",
+      "seconds": 11.9,
+      "hash": "b3f880f8740b"
+    },
+    "6.1#c2": {
+      "file": "cards/6.1-c2.m4a",
+      "seconds": 15.1,
+      "hash": "97c73c4f5f89"
+    },
+    "6.2#c1": {
+      "file": "cards/6.2-c1.m4a",
+      "seconds": 12.5,
+      "hash": "3ac2abf3ba01"
+    },
+    "6.2#c2": {
+      "file": "cards/6.2-c2.m4a",
+      "seconds": 16.8,
+      "hash": "a6239ab206e6"
+    },
+    "6.3#c1": {
+      "file": "cards/6.3-c1.m4a",
+      "seconds": 14.1,
+      "hash": "aa6204955a2e"
+    },
+    "6.3#c2": {
+      "file": "cards/6.3-c2.m4a",
+      "seconds": 12.7,
+      "hash": "754a089e13ed"
+    },
+    "6.3#c3": {
+      "file": "cards/6.3-c3.m4a",
+      "seconds": 15.2,
+      "hash": "598599b09e6f"
+    },
+    "6.4#c1": {
+      "file": "cards/6.4-c1.m4a",
+      "seconds": 19.7,
+      "hash": "5aac87c98189"
+    },
+    "6.4#c2": {
+      "file": "cards/6.4-c2.m4a",
+      "seconds": 14.9,
+      "hash": "537b25b7e267"
+    },
+    "6.5#c1": {
+      "file": "cards/6.5-c1.m4a",
+      "seconds": 15.6,
+      "hash": "934688569e1c"
+    },
+    "6.5#c2": {
+      "file": "cards/6.5-c2.m4a",
+      "seconds": 13.8,
+      "hash": "75575ac672ba"
+    },
+    "6.6#c1": {
+      "file": "cards/6.6-c1.m4a",
+      "seconds": 17.2,
+      "hash": "617afbc9dd07"
+    },
+    "6.6#c2": {
+      "file": "cards/6.6-c2.m4a",
+      "seconds": 12.1,
+      "hash": "2dbb62e412b7"
+    },
+    "6.6#c3": {
+      "file": "cards/6.6-c3.m4a",
+      "seconds": 13.2,
+      "hash": "f49d0e0f2274"
+    },
+    "6.7#c1": {
+      "file": "cards/6.7-c1.m4a",
+      "seconds": 12.8,
+      "hash": "258391499d18"
+    },
+    "6.7#c2": {
+      "file": "cards/6.7-c2.m4a",
+      "seconds": 12.8,
+      "hash": "9b0bdc48298b"
+    },
+    "6.7#c3": {
+      "file": "cards/6.7-c3.m4a",
+      "seconds": 13.6,
+      "hash": "ac7496f91f26"
+    },
+    "6.8#c1": {
+      "file": "cards/6.8-c1.m4a",
+      "seconds": 11.6,
+      "hash": "6cfa6cae5eca"
+    },
+    "6.8#c2": {
+      "file": "cards/6.8-c2.m4a",
+      "seconds": 12,
+      "hash": "98209f8ec164"
+    },
+    "6.8#c3": {
+      "file": "cards/6.8-c3.m4a",
+      "seconds": 11.5,
+      "hash": "054e90600838"
+    },
+    "6.9#c1": {
+      "file": "cards/6.9-c1.m4a",
+      "seconds": 15.1,
+      "hash": "785c3772ad7a"
+    },
+    "6.9#c2": {
+      "file": "cards/6.9-c2.m4a",
+      "seconds": 13.1,
+      "hash": "f8508a11a58b"
+    },
+    "6.10#c1": {
+      "file": "cards/6.10-c1.m4a",
+      "seconds": 15.6,
+      "hash": "9ae0c1a12f74"
+    },
+    "6.10#c2": {
+      "file": "cards/6.10-c2.m4a",
+      "seconds": 12.5,
+      "hash": "a79c711ab374"
+    },
+    "6.11#c1": {
+      "file": "cards/6.11-c1.m4a",
+      "seconds": 16.8,
+      "hash": "60c3808fe5b5"
+    },
+    "6.12#c1": {
+      "file": "cards/6.12-c1.m4a",
+      "seconds": 16.9,
+      "hash": "c51c8c16749c"
+    },
+    "6.13#c1": {
+      "file": "cards/6.13-c1.m4a",
+      "seconds": 13.8,
+      "hash": "5daff1797011"
+    },
+    "6.13#c2": {
+      "file": "cards/6.13-c2.m4a",
+      "seconds": 15.8,
+      "hash": "ae0c758a252b"
+    },
+    "7.1#c1": {
+      "file": "cards/7.1-c1.m4a",
+      "seconds": 11.8,
+      "hash": "1cc3255d19f7"
+    },
+    "7.1#c2": {
+      "file": "cards/7.1-c2.m4a",
+      "seconds": 13.8,
+      "hash": "3d09a73b16ad"
+    },
+    "7.1#c3": {
+      "file": "cards/7.1-c3.m4a",
+      "seconds": 11.3,
+      "hash": "949af75613fa"
+    },
+    "7.2#c1": {
+      "file": "cards/7.2-c1.m4a",
+      "seconds": 15.7,
+      "hash": "4117f23b0bfa"
+    },
+    "7.2#c2": {
+      "file": "cards/7.2-c2.m4a",
+      "seconds": 15.1,
+      "hash": "cdca8f9a4488"
+    },
+    "7.2#c3": {
+      "file": "cards/7.2-c3.m4a",
+      "seconds": 12,
+      "hash": "9d43f59ca0f9"
+    },
+    "7.3#c1": {
+      "file": "cards/7.3-c1.m4a",
+      "seconds": 11,
+      "hash": "232edcb69042"
+    },
+    "7.3#c2": {
+      "file": "cards/7.3-c2.m4a",
+      "seconds": 15.5,
+      "hash": "9d5af6b8943b"
+    },
+    "7.3#c3": {
+      "file": "cards/7.3-c3.m4a",
+      "seconds": 10.1,
+      "hash": "a660ba6362a5"
+    },
+    "7.4#c1": {
+      "file": "cards/7.4-c1.m4a",
+      "seconds": 11.6,
+      "hash": "62bba8d8c3e0"
+    },
+    "7.4#c2": {
+      "file": "cards/7.4-c2.m4a",
+      "seconds": 11.5,
+      "hash": "8cd1a6e6730d"
+    },
+    "7.4#c3": {
+      "file": "cards/7.4-c3.m4a",
+      "seconds": 11.9,
+      "hash": "607ae8bc6638"
+    },
+    "7.5#c1": {
+      "file": "cards/7.5-c1.m4a",
+      "seconds": 13.1,
+      "hash": "0a7175d5a0ae"
+    },
+    "7.5#c2": {
+      "file": "cards/7.5-c2.m4a",
+      "seconds": 11.9,
+      "hash": "5fabf81630c7"
+    },
+    "7.5#c3": {
+      "file": "cards/7.5-c3.m4a",
+      "seconds": 9.8,
+      "hash": "19595734b44a"
+    },
+    "7.6#c1": {
+      "file": "cards/7.6-c1.m4a",
+      "seconds": 15.5,
+      "hash": "9d42084b63e0"
+    },
+    "7.6#c2": {
+      "file": "cards/7.6-c2.m4a",
+      "seconds": 16,
+      "hash": "7d3f8649ecf8"
+    },
+    "7.6#c3": {
+      "file": "cards/7.6-c3.m4a",
+      "seconds": 12,
+      "hash": "639d1446c8af"
+    },
+    "7.7#c1": {
+      "file": "cards/7.7-c1.m4a",
+      "seconds": 14.2,
+      "hash": "b1323fb0c4db"
+    },
+    "7.7#c2": {
+      "file": "cards/7.7-c2.m4a",
+      "seconds": 15.1,
+      "hash": "a9ea2855c8d8"
+    },
+    "7.7#c3": {
+      "file": "cards/7.7-c3.m4a",
+      "seconds": 13.6,
+      "hash": "648ecae1b3c0"
+    },
+    "7.8#c1": {
+      "file": "cards/7.8-c1.m4a",
+      "seconds": 15.4,
+      "hash": "72ad9c606e08"
+    },
+    "7.8#c2": {
+      "file": "cards/7.8-c2.m4a",
+      "seconds": 10.7,
+      "hash": "d92350e054a2"
+    },
+    "7.9#c1": {
+      "file": "cards/7.9-c1.m4a",
+      "seconds": 13.3,
+      "hash": "075c79a3ad07"
+    },
+    "7.9#c2": {
+      "file": "cards/7.9-c2.m4a",
+      "seconds": 15.2,
+      "hash": "9f049f07d740"
+    },
+    "7.10#c1": {
+      "file": "cards/7.10-c1.m4a",
+      "seconds": 14.5,
+      "hash": "d8ee350cc3f0"
+    },
+    "7.10#c2": {
+      "file": "cards/7.10-c2.m4a",
+      "seconds": 16.5,
+      "hash": "3179bf118735"
+    },
+    "7.11#c1": {
+      "file": "cards/7.11-c1.m4a",
+      "seconds": 13.8,
+      "hash": "56af96e65d67"
+    },
+    "7.11#c2": {
+      "file": "cards/7.11-c2.m4a",
+      "seconds": 13.6,
+      "hash": "6515e55bf16e"
+    },
+    "7.12#c1": {
+      "file": "cards/7.12-c1.m4a",
+      "seconds": 13.3,
+      "hash": "565feb0907a3"
+    },
+    "7.12#c2": {
+      "file": "cards/7.12-c2.m4a",
+      "seconds": 14.1,
+      "hash": "212ec8108c87"
+    },
+    "7.13#c1": {
+      "file": "cards/7.13-c1.m4a",
+      "seconds": 15.9,
+      "hash": "617d3d5f340d"
+    },
+    "8.1#c1": {
+      "file": "cards/8.1-c1.m4a",
+      "seconds": 10.9,
+      "hash": "9ba8886c4c8b"
+    },
+    "8.1#c2": {
+      "file": "cards/8.1-c2.m4a",
+      "seconds": 12.5,
+      "hash": "e8c763b4c0c5"
+    },
+    "8.2#c1": {
+      "file": "cards/8.2-c1.m4a",
+      "seconds": 10.6,
+      "hash": "8f0c1ae71ee7"
+    },
+    "8.2#c2": {
+      "file": "cards/8.2-c2.m4a",
+      "seconds": 17.2,
+      "hash": "282738e98d6a"
+    },
+    "8.2#c3": {
+      "file": "cards/8.2-c3.m4a",
+      "seconds": 12,
+      "hash": "68bc5810e5db"
+    },
+    "8.3#c1": {
+      "file": "cards/8.3-c1.m4a",
+      "seconds": 13,
+      "hash": "a05a7bdfe222"
+    },
+    "8.3#c2": {
+      "file": "cards/8.3-c2.m4a",
+      "seconds": 11.5,
+      "hash": "c551b8d818be"
+    },
+    "8.3#c3": {
+      "file": "cards/8.3-c3.m4a",
+      "seconds": 12.6,
+      "hash": "79cd683dc756"
+    },
+    "8.4#c1": {
+      "file": "cards/8.4-c1.m4a",
+      "seconds": 11.4,
+      "hash": "4fb425af858a"
+    },
+    "8.4#c2": {
+      "file": "cards/8.4-c2.m4a",
+      "seconds": 16.2,
+      "hash": "3c0fcf6d6626"
+    },
+    "8.5#c1": {
+      "file": "cards/8.5-c1.m4a",
+      "seconds": 14.6,
+      "hash": "0a3be92f203d"
+    },
+    "8.5#c2": {
+      "file": "cards/8.5-c2.m4a",
+      "seconds": 15.2,
+      "hash": "51d4b8900ee2"
+    },
+    "8.6#c1": {
+      "file": "cards/8.6-c1.m4a",
+      "seconds": 17.7,
+      "hash": "87b1ab9f27b5"
+    },
+    "8.6#c2": {
+      "file": "cards/8.6-c2.m4a",
+      "seconds": 14.3,
+      "hash": "6deeea2eb565"
+    },
+    "8.7#c1": {
+      "file": "cards/8.7-c1.m4a",
+      "seconds": 11.7,
+      "hash": "847d23643176"
+    },
+    "8.7#c2": {
+      "file": "cards/8.7-c2.m4a",
+      "seconds": 15.9,
+      "hash": "cd8c73b1b857"
+    },
+    "8.8#c1": {
+      "file": "cards/8.8-c1.m4a",
+      "seconds": 19.6,
+      "hash": "0cfdc545c1f2"
+    },
+    "8.8#c2": {
+      "file": "cards/8.8-c2.m4a",
+      "seconds": 19.6,
+      "hash": "f2773031ecc1"
+    },
+    "8.8#c3": {
+      "file": "cards/8.8-c3.m4a",
+      "seconds": 13.7,
+      "hash": "1eb692065641"
+    },
+    "8.9#c1": {
+      "file": "cards/8.9-c1.m4a",
+      "seconds": 14.6,
+      "hash": "edf4db18db22"
+    },
+    "8.9#c2": {
+      "file": "cards/8.9-c2.m4a",
+      "seconds": 13.1,
+      "hash": "7703374f19b1"
+    },
+    "8.10#c1": {
+      "file": "cards/8.10-c1.m4a",
+      "seconds": 12.2,
+      "hash": "5e8ba0318ef6"
+    },
+    "8.10#c2": {
+      "file": "cards/8.10-c2.m4a",
+      "seconds": 13.2,
+      "hash": "08de346f4204"
+    },
+    "8.11#c1": {
+      "file": "cards/8.11-c1.m4a",
+      "seconds": 14.6,
+      "hash": "c99ff5c91bc5"
+    },
+    "8.11#c2": {
+      "file": "cards/8.11-c2.m4a",
+      "seconds": 13.5,
+      "hash": "ac5aeac403d8"
+    },
+    "8.12#c1": {
+      "file": "cards/8.12-c1.m4a",
+      "seconds": 14.6,
+      "hash": "efb80f4b3309"
+    },
+    "8.12#c2": {
+      "file": "cards/8.12-c2.m4a",
+      "seconds": 15.2,
+      "hash": "61e62bdb57cb"
+    },
+    "8.13#c1": {
+      "file": "cards/8.13-c1.m4a",
+      "seconds": 13.6,
+      "hash": "96f909e1d974"
+    },
+    "8.13#c2": {
+      "file": "cards/8.13-c2.m4a",
+      "seconds": 14.6,
+      "hash": "743d05e0b9fa"
+    },
+    "9.1#c1": {
+      "file": "cards/9.1-c1.m4a",
+      "seconds": 15.7,
+      "hash": "cc89a3af266a"
+    },
+    "9.1#c2": {
+      "file": "cards/9.1-c2.m4a",
+      "seconds": 14.6,
+      "hash": "44e93616af41"
+    },
+    "9.2#c1": {
+      "file": "cards/9.2-c1.m4a",
+      "seconds": 12.3,
+      "hash": "8ddff96bf3d6"
+    },
+    "9.2#c2": {
+      "file": "cards/9.2-c2.m4a",
+      "seconds": 12.4,
+      "hash": "536ede718a15"
+    },
+    "9.2#c3": {
+      "file": "cards/9.2-c3.m4a",
+      "seconds": 12.3,
+      "hash": "6b24b15839dd"
+    },
+    "9.3#c1": {
+      "file": "cards/9.3-c1.m4a",
+      "seconds": 12.7,
+      "hash": "fbda778d414b"
+    },
+    "9.3#c2": {
+      "file": "cards/9.3-c2.m4a",
+      "seconds": 14.2,
+      "hash": "d37be05d0212"
+    },
+    "9.3#c3": {
+      "file": "cards/9.3-c3.m4a",
+      "seconds": 11.1,
+      "hash": "522ca097cc0e"
+    },
+    "9.4#c1": {
+      "file": "cards/9.4-c1.m4a",
+      "seconds": 17.1,
+      "hash": "acd4f3703e06"
+    },
+    "9.4#c2": {
+      "file": "cards/9.4-c2.m4a",
+      "seconds": 11.4,
+      "hash": "1196c2e9a1a5"
+    },
+    "9.5#c1": {
+      "file": "cards/9.5-c1.m4a",
+      "seconds": 13.6,
+      "hash": "f9d4a736dcdb"
+    },
+    "9.5#c2": {
+      "file": "cards/9.5-c2.m4a",
+      "seconds": 13.8,
+      "hash": "49594407419b"
+    },
+    "9.6#c1": {
+      "file": "cards/9.6-c1.m4a",
+      "seconds": 12.6,
+      "hash": "7c529181b3e5"
+    },
+    "9.6#c2": {
+      "file": "cards/9.6-c2.m4a",
+      "seconds": 15.3,
+      "hash": "aee4a8726c71"
+    },
+    "9.7#c1": {
+      "file": "cards/9.7-c1.m4a",
+      "seconds": 22.9,
+      "hash": "0dc657ddb29d"
+    },
+    "9.7#c2": {
+      "file": "cards/9.7-c2.m4a",
+      "seconds": 17.2,
+      "hash": "82271296c069"
+    },
+    "9.8#c1": {
+      "file": "cards/9.8-c1.m4a",
+      "seconds": 17.5,
+      "hash": "1fa3ec9354db"
+    },
+    "9.8#c2": {
+      "file": "cards/9.8-c2.m4a",
+      "seconds": 10.1,
+      "hash": "3bbdf787e875"
+    },
+    "9.8#c3": {
+      "file": "cards/9.8-c3.m4a",
+      "seconds": 13.7,
+      "hash": "f1a1f5742551"
+    },
+    "9.9#c1": {
+      "file": "cards/9.9-c1.m4a",
+      "seconds": 15.3,
+      "hash": "ae042e5fe552"
+    },
+    "9.9#c2": {
+      "file": "cards/9.9-c2.m4a",
+      "seconds": 14.2,
+      "hash": "0b80329b40d4"
+    },
+    "9.10#c1": {
+      "file": "cards/9.10-c1.m4a",
+      "seconds": 16.2,
+      "hash": "375cfb9ca721"
+    },
+    "9.10#c2": {
+      "file": "cards/9.10-c2.m4a",
+      "seconds": 12.8,
+      "hash": "1a8c06b9ddc5"
+    },
+    "9.11#c1": {
+      "file": "cards/9.11-c1.m4a",
+      "seconds": 13.3,
+      "hash": "c0326b34af23"
+    },
+    "9.11#c2": {
+      "file": "cards/9.11-c2.m4a",
+      "seconds": 15.2,
+      "hash": "63f34198871c"
+    },
+    "9.12#c1": {
+      "file": "cards/9.12-c1.m4a",
+      "seconds": 12.3,
+      "hash": "c22b1b06711d"
+    },
+    "9.12#c2": {
+      "file": "cards/9.12-c2.m4a",
+      "seconds": 17.4,
+      "hash": "b4a8d7be122e"
+    },
+    "9.13#c1": {
+      "file": "cards/9.13-c1.m4a",
+      "seconds": 13.8,
+      "hash": "49bcf3615baa"
+    },
+    "9.13#c2": {
+      "file": "cards/9.13-c2.m4a",
+      "seconds": 13.8,
+      "hash": "7bff84ec7929"
+    },
+    "10.1#c1": {
+      "file": "cards/10.1-c1.m4a",
+      "seconds": 17.6,
+      "hash": "46e8c8edbf58"
+    },
+    "10.1#c2": {
+      "file": "cards/10.1-c2.m4a",
+      "seconds": 19.1,
+      "hash": "7644e73e6ddf"
+    },
+    "10.2#c1": {
+      "file": "cards/10.2-c1.m4a",
+      "seconds": 15.1,
+      "hash": "f7748cd08460"
+    },
+    "10.2#c2": {
+      "file": "cards/10.2-c2.m4a",
+      "seconds": 14,
+      "hash": "22daf337316e"
+    },
+    "10.3#c1": {
+      "file": "cards/10.3-c1.m4a",
+      "seconds": 15.7,
+      "hash": "594e51d368ea"
+    },
+    "10.3#c2": {
+      "file": "cards/10.3-c2.m4a",
+      "seconds": 15.5,
+      "hash": "a5aa92b65415"
+    },
+    "10.4#c1": {
+      "file": "cards/10.4-c1.m4a",
+      "seconds": 15,
+      "hash": "0f432a9c2c06"
+    },
+    "10.4#c2": {
+      "file": "cards/10.4-c2.m4a",
+      "seconds": 14.3,
+      "hash": "e062616d48df"
+    },
+    "10.5#c1": {
+      "file": "cards/10.5-c1.m4a",
+      "seconds": 13.1,
+      "hash": "eab43ffb3355"
+    },
+    "10.5#c2": {
+      "file": "cards/10.5-c2.m4a",
+      "seconds": 16.7,
+      "hash": "aa2960a896b8"
+    },
+    "10.6#c1": {
+      "file": "cards/10.6-c1.m4a",
+      "seconds": 17,
+      "hash": "81ac5b94788c"
+    },
+    "10.6#c2": {
+      "file": "cards/10.6-c2.m4a",
+      "seconds": 13.1,
+      "hash": "8139715ccd71"
+    },
+    "10.6#c3": {
+      "file": "cards/10.6-c3.m4a",
+      "seconds": 18.1,
+      "hash": "6dbe4992800d"
+    },
+    "10.7#c1": {
+      "file": "cards/10.7-c1.m4a",
+      "seconds": 14.4,
+      "hash": "a8db36ef6447"
+    },
+    "10.7#c2": {
+      "file": "cards/10.7-c2.m4a",
+      "seconds": 12.5,
+      "hash": "19168f02863f"
+    },
+    "10.8#c1": {
+      "file": "cards/10.8-c1.m4a",
+      "seconds": 15.1,
+      "hash": "f3ee28360752"
+    },
+    "10.8#c2": {
+      "file": "cards/10.8-c2.m4a",
+      "seconds": 14.4,
+      "hash": "75353348f496"
+    },
+    "10.9#c1": {
+      "file": "cards/10.9-c1.m4a",
+      "seconds": 14.5,
+      "hash": "ed7bd16a6aa5"
+    },
+    "10.10#c1": {
+      "file": "cards/10.10-c1.m4a",
+      "seconds": 15.4,
+      "hash": "0be2eaf85ea2"
+    },
+    "10.10#c2": {
+      "file": "cards/10.10-c2.m4a",
+      "seconds": 14.5,
+      "hash": "a92ac45f68e7"
+    },
+    "10.11#c1": {
+      "file": "cards/10.11-c1.m4a",
+      "seconds": 18.3,
+      "hash": "1a608193d277"
+    },
+    "10.12#c1": {
+      "file": "cards/10.12-c1.m4a",
+      "seconds": 16,
+      "hash": "044dd5c875ff"
+    },
+    "10.13#c1": {
+      "file": "cards/10.13-c1.m4a",
+      "seconds": 18.3,
+      "hash": "05a51dfd8632"
+    },
+    "10.13#c2": {
+      "file": "cards/10.13-c2.m4a",
+      "seconds": 14.7,
+      "hash": "d0cf2cd436bd"
+    },
+    "11.1#c1": {
+      "file": "cards/11.1-c1.m4a",
+      "seconds": 15.5,
+      "hash": "ed838b1f2d2b"
+    },
+    "11.1#c2": {
+      "file": "cards/11.1-c2.m4a",
+      "seconds": 14.1,
+      "hash": "518315534617"
+    },
+    "11.1#c3": {
+      "file": "cards/11.1-c3.m4a",
+      "seconds": 17,
+      "hash": "3200a8005fb5"
+    },
+    "11.2#c1": {
+      "file": "cards/11.2-c1.m4a",
+      "seconds": 13.2,
+      "hash": "ce721777a0e3"
+    },
+    "11.2#c2": {
+      "file": "cards/11.2-c2.m4a",
+      "seconds": 15.1,
+      "hash": "1aeac60c6531"
+    },
+    "11.3#c1": {
+      "file": "cards/11.3-c1.m4a",
+      "seconds": 12.8,
+      "hash": "b11df1594955"
+    },
+    "11.3#c2": {
+      "file": "cards/11.3-c2.m4a",
+      "seconds": 13.5,
+      "hash": "44cda4f3fc65"
+    },
+    "11.3#c3": {
+      "file": "cards/11.3-c3.m4a",
+      "seconds": 13.4,
+      "hash": "214d569af268"
+    },
+    "11.4#c1": {
+      "file": "cards/11.4-c1.m4a",
+      "seconds": 14,
+      "hash": "9f15376d1e36"
+    },
+    "11.4#c2": {
+      "file": "cards/11.4-c2.m4a",
+      "seconds": 13.3,
+      "hash": "33e9e2bab2dd"
+    },
+    "11.5#c1": {
+      "file": "cards/11.5-c1.m4a",
+      "seconds": 12,
+      "hash": "0f4cba401757"
+    },
+    "11.5#c2": {
+      "file": "cards/11.5-c2.m4a",
+      "seconds": 15.6,
+      "hash": "d0d3fa87f3e3"
+    },
+    "11.6#c1": {
+      "file": "cards/11.6-c1.m4a",
+      "seconds": 12.8,
+      "hash": "5e73fceab148"
+    },
+    "11.6#c2": {
+      "file": "cards/11.6-c2.m4a",
+      "seconds": 12.5,
+      "hash": "1fbab856b7fd"
+    },
+    "11.6#c3": {
+      "file": "cards/11.6-c3.m4a",
+      "seconds": 9.2,
+      "hash": "5674be64596f"
+    },
+    "11.7#c1": {
+      "file": "cards/11.7-c1.m4a",
+      "seconds": 14.6,
+      "hash": "665a7d6b1ca3"
+    },
+    "11.7#c2": {
+      "file": "cards/11.7-c2.m4a",
+      "seconds": 17.5,
+      "hash": "8054de335cf4"
+    },
+    "11.8#c1": {
+      "file": "cards/11.8-c1.m4a",
+      "seconds": 13.4,
+      "hash": "f8768b90259d"
+    },
+    "11.8#c2": {
+      "file": "cards/11.8-c2.m4a",
+      "seconds": 13.8,
+      "hash": "7ad8dbb83db9"
+    },
+    "11.9#c1": {
+      "file": "cards/11.9-c1.m4a",
+      "seconds": 14.9,
+      "hash": "99d9c8ce3c8c"
+    },
+    "11.9#c2": {
+      "file": "cards/11.9-c2.m4a",
+      "seconds": 16.6,
+      "hash": "a89dc8f91598"
+    },
+    "11.10#c1": {
+      "file": "cards/11.10-c1.m4a",
+      "seconds": 14.8,
+      "hash": "2592fad6e42b"
+    },
+    "11.10#c2": {
+      "file": "cards/11.10-c2.m4a",
+      "seconds": 16.4,
+      "hash": "d73e90c82216"
+    },
+    "11.11#c1": {
+      "file": "cards/11.11-c1.m4a",
+      "seconds": 15.7,
+      "hash": "4fe4859ee4e0"
+    },
+    "11.11#c2": {
+      "file": "cards/11.11-c2.m4a",
+      "seconds": 16.5,
+      "hash": "a56fd629ef0d"
+    },
+    "11.12#c1": {
+      "file": "cards/11.12-c1.m4a",
+      "seconds": 13.4,
+      "hash": "48028aaaad4c"
+    },
+    "11.12#c2": {
+      "file": "cards/11.12-c2.m4a",
+      "seconds": 19,
+      "hash": "ff9e991f2d86"
+    },
+    "11.13#c1": {
+      "file": "cards/11.13-c1.m4a",
+      "seconds": 13.5,
+      "hash": "5ed0aecf5e0f"
+    },
+    "11.13#c2": {
+      "file": "cards/11.13-c2.m4a",
+      "seconds": 17.1,
+      "hash": "ab98cbde0b8b"
+    },
+    "12.1#c1": {
+      "file": "cards/12.1-c1.m4a",
+      "seconds": 13.5,
+      "hash": "a322dba078ff"
+    },
+    "12.1#c2": {
+      "file": "cards/12.1-c2.m4a",
+      "seconds": 9.9,
+      "hash": "b42b3a16a828"
+    },
+    "12.1#c3": {
+      "file": "cards/12.1-c3.m4a",
+      "seconds": 12.7,
+      "hash": "db3d0113e451"
+    },
+    "12.2#c1": {
+      "file": "cards/12.2-c1.m4a",
+      "seconds": 13.5,
+      "hash": "2913357ffbfc"
+    },
+    "12.2#c2": {
+      "file": "cards/12.2-c2.m4a",
+      "seconds": 13.2,
+      "hash": "d71e17b8e288"
+    },
+    "12.2#c3": {
+      "file": "cards/12.2-c3.m4a",
+      "seconds": 12.1,
+      "hash": "f928c93e323f"
+    },
+    "12.3#c1": {
+      "file": "cards/12.3-c1.m4a",
+      "seconds": 14.3,
+      "hash": "0fe433b98adf"
+    },
+    "12.3#c2": {
+      "file": "cards/12.3-c2.m4a",
+      "seconds": 12.2,
+      "hash": "a368e5980b6b"
+    },
+    "12.3#c3": {
+      "file": "cards/12.3-c3.m4a",
+      "seconds": 12.1,
+      "hash": "9e2b958b295e"
+    },
+    "12.4#c1": {
+      "file": "cards/12.4-c1.m4a",
+      "seconds": 13.4,
+      "hash": "4c0ae544a7f4"
+    },
+    "12.4#c2": {
+      "file": "cards/12.4-c2.m4a",
+      "seconds": 10.8,
+      "hash": "2a4595d73576"
+    },
+    "12.5#c1": {
+      "file": "cards/12.5-c1.m4a",
+      "seconds": 12.9,
+      "hash": "b48cb9bc221f"
+    },
+    "12.5#c2": {
+      "file": "cards/12.5-c2.m4a",
+      "seconds": 13.9,
+      "hash": "8ce36c5a4b60"
+    },
+    "12.5#c3": {
+      "file": "cards/12.5-c3.m4a",
+      "seconds": 12.7,
+      "hash": "a5cb56d859b4"
+    },
+    "12.6#c1": {
+      "file": "cards/12.6-c1.m4a",
+      "seconds": 14.1,
+      "hash": "01458f617818"
+    },
+    "12.6#c2": {
+      "file": "cards/12.6-c2.m4a",
+      "seconds": 13.2,
+      "hash": "a2aa779b7642"
+    },
+    "12.7#c1": {
+      "file": "cards/12.7-c1.m4a",
+      "seconds": 14.1,
+      "hash": "dcddb7c38f20"
+    },
+    "12.7#c2": {
+      "file": "cards/12.7-c2.m4a",
+      "seconds": 14.8,
+      "hash": "5a952c4848e7"
+    },
+    "12.7#c3": {
+      "file": "cards/12.7-c3.m4a",
+      "seconds": 14.9,
+      "hash": "901c400f16df"
+    },
+    "12.8#c1": {
+      "file": "cards/12.8-c1.m4a",
+      "seconds": 11.9,
+      "hash": "8551693650dc"
+    },
+    "12.8#c2": {
+      "file": "cards/12.8-c2.m4a",
+      "seconds": 16.7,
+      "hash": "a1c7da60ef93"
+    },
+    "12.8#c3": {
+      "file": "cards/12.8-c3.m4a",
+      "seconds": 13.3,
+      "hash": "770567c9c65d"
+    },
+    "12.9#c1": {
+      "file": "cards/12.9-c1.m4a",
+      "seconds": 12.6,
+      "hash": "fd9273ceea86"
+    },
+    "12.9#c2": {
+      "file": "cards/12.9-c2.m4a",
+      "seconds": 13.5,
+      "hash": "746b82a820af"
+    },
+    "12.10#c1": {
+      "file": "cards/12.10-c1.m4a",
+      "seconds": 14.9,
+      "hash": "1658f855461d"
+    },
+    "12.10#c2": {
+      "file": "cards/12.10-c2.m4a",
+      "seconds": 12.6,
+      "hash": "74f84fc59ae4"
+    },
+    "12.11#c1": {
+      "file": "cards/12.11-c1.m4a",
+      "seconds": 16.7,
+      "hash": "f7adc8967302"
+    },
+    "12.11#c2": {
+      "file": "cards/12.11-c2.m4a",
+      "seconds": 13.8,
+      "hash": "ec60931718b8"
+    },
+    "12.12#c1": {
+      "file": "cards/12.12-c1.m4a",
+      "seconds": 12.3,
+      "hash": "07e0567e2006"
+    },
+    "12.12#c2": {
+      "file": "cards/12.12-c2.m4a",
+      "seconds": 14.6,
+      "hash": "c3cacc613d87"
+    },
+    "12.13#c1": {
+      "file": "cards/12.13-c1.m4a",
+      "seconds": 12.6,
+      "hash": "960554d4521f"
+    },
+    "12.13#c2": {
+      "file": "cards/12.13-c2.m4a",
+      "seconds": 15.2,
+      "hash": "6f662bbbe008"
+    },
+    "13.1#c1": {
+      "file": "cards/13.1-c1.m4a",
+      "seconds": 14.5,
+      "hash": "2e118dd78018"
+    },
+    "13.1#c2": {
+      "file": "cards/13.1-c2.m4a",
+      "seconds": 17.1,
+      "hash": "5b53e1a45771"
+    },
+    "13.1#c3": {
+      "file": "cards/13.1-c3.m4a",
+      "seconds": 9.3,
+      "hash": "79de5f482835"
+    },
+    "13.2#c1": {
+      "file": "cards/13.2-c1.m4a",
+      "seconds": 10.1,
+      "hash": "f0fe25cdeb9f"
+    },
+    "13.2#c2": {
+      "file": "cards/13.2-c2.m4a",
+      "seconds": 13.5,
+      "hash": "6a8bbcb3f933"
+    },
+    "13.2#c3": {
+      "file": "cards/13.2-c3.m4a",
+      "seconds": 11.8,
+      "hash": "eb59717e1b6d"
+    },
+    "13.3#c1": {
+      "file": "cards/13.3-c1.m4a",
+      "seconds": 11.6,
+      "hash": "0dc4d5a10c3b"
+    },
+    "13.3#c2": {
+      "file": "cards/13.3-c2.m4a",
+      "seconds": 12.8,
+      "hash": "d2dd51d21bce"
+    },
+    "13.3#c3": {
+      "file": "cards/13.3-c3.m4a",
+      "seconds": 11.4,
+      "hash": "508a8cdf27f9"
+    },
+    "13.4#c1": {
+      "file": "cards/13.4-c1.m4a",
+      "seconds": 13.5,
+      "hash": "ac97d5575c51"
+    },
+    "13.4#c2": {
+      "file": "cards/13.4-c2.m4a",
+      "seconds": 12,
+      "hash": "4bdbe777a497"
+    },
+    "13.4#c3": {
+      "file": "cards/13.4-c3.m4a",
+      "seconds": 12.2,
+      "hash": "0beb0544936d"
+    },
+    "13.5#c1": {
+      "file": "cards/13.5-c1.m4a",
+      "seconds": 11.8,
+      "hash": "7d4221cea71e"
+    },
+    "13.5#c2": {
+      "file": "cards/13.5-c2.m4a",
+      "seconds": 12.7,
+      "hash": "43cd93b6ae7d"
+    },
+    "13.5#c3": {
+      "file": "cards/13.5-c3.m4a",
+      "seconds": 11.8,
+      "hash": "5c14e15d414e"
+    },
+    "13.6#c1": {
+      "file": "cards/13.6-c1.m4a",
+      "seconds": 11.8,
+      "hash": "46986262a8de"
+    },
+    "13.6#c2": {
+      "file": "cards/13.6-c2.m4a",
+      "seconds": 16,
+      "hash": "d7369c4a207b"
+    },
+    "13.6#c3": {
+      "file": "cards/13.6-c3.m4a",
+      "seconds": 16.1,
+      "hash": "c00ae11e3336"
+    },
+    "13.7#c1": {
+      "file": "cards/13.7-c1.m4a",
+      "seconds": 12.1,
+      "hash": "90e4498537ff"
+    },
+    "13.7#c2": {
+      "file": "cards/13.7-c2.m4a",
+      "seconds": 12.8,
+      "hash": "875257b00a5b"
+    },
+    "13.7#c3": {
+      "file": "cards/13.7-c3.m4a",
+      "seconds": 12.5,
+      "hash": "1ec66ab85d43"
+    },
+    "13.8#c1": {
+      "file": "cards/13.8-c1.m4a",
+      "seconds": 14,
+      "hash": "1174b7e02ddc"
+    },
+    "13.8#c2": {
+      "file": "cards/13.8-c2.m4a",
+      "seconds": 11,
+      "hash": "412bf9cafb1b"
+    },
+    "13.8#c3": {
+      "file": "cards/13.8-c3.m4a",
+      "seconds": 11.5,
+      "hash": "2c7162b41509"
+    },
+    "13.9#c1": {
+      "file": "cards/13.9-c1.m4a",
+      "seconds": 11,
+      "hash": "b26f5557c50f"
+    },
+    "13.9#c2": {
+      "file": "cards/13.9-c2.m4a",
+      "seconds": 16.3,
+      "hash": "5c83ec8be005"
+    },
+    "13.10#c1": {
+      "file": "cards/13.10-c1.m4a",
+      "seconds": 14.9,
+      "hash": "b905b69f19df"
+    },
+    "13.10#c2": {
+      "file": "cards/13.10-c2.m4a",
+      "seconds": 14.1,
+      "hash": "ee477891e5c6"
+    },
+    "13.11#c1": {
+      "file": "cards/13.11-c1.m4a",
+      "seconds": 15.3,
+      "hash": "a0616d21855d"
+    },
+    "13.11#c2": {
+      "file": "cards/13.11-c2.m4a",
+      "seconds": 13.1,
+      "hash": "4b99a73dd9d1"
+    },
+    "13.12#c1": {
+      "file": "cards/13.12-c1.m4a",
+      "seconds": 12.5,
+      "hash": "ab0d8812fc3b"
+    },
+    "13.12#c2": {
+      "file": "cards/13.12-c2.m4a",
+      "seconds": 12.3,
+      "hash": "4dd5c043d433"
+    },
+    "13.13#c1": {
+      "file": "cards/13.13-c1.m4a",
+      "seconds": 15.5,
+      "hash": "069499573470"
+    },
+    "13.13#c2": {
+      "file": "cards/13.13-c2.m4a",
+      "seconds": 15.6,
+      "hash": "361dde68ec29"
+    },
+    "14.1#c1": {
+      "file": "cards/14.1-c1.m4a",
+      "seconds": 13.8,
+      "hash": "8dbbc7952872"
+    },
+    "14.1#c2": {
+      "file": "cards/14.1-c2.m4a",
+      "seconds": 12.1,
+      "hash": "7e9521ff5a6d"
+    },
+    "14.2#c1": {
+      "file": "cards/14.2-c1.m4a",
+      "seconds": 12.2,
+      "hash": "9d2efa7cf9a1"
+    },
+    "14.2#c2": {
+      "file": "cards/14.2-c2.m4a",
+      "seconds": 13.1,
+      "hash": "85df4e51caff"
+    },
+    "14.2#c3": {
+      "file": "cards/14.2-c3.m4a",
+      "seconds": 11.4,
+      "hash": "ce3baf91a8ca"
+    },
+    "14.3#c1": {
+      "file": "cards/14.3-c1.m4a",
+      "seconds": 11.4,
+      "hash": "0bc000767712"
+    },
+    "14.3#c2": {
+      "file": "cards/14.3-c2.m4a",
+      "seconds": 11.8,
+      "hash": "dfa7cc0d0bf1"
+    },
+    "14.3#c3": {
+      "file": "cards/14.3-c3.m4a",
+      "seconds": 11.7,
+      "hash": "6f853ecc0128"
+    },
+    "14.4#c1": {
+      "file": "cards/14.4-c1.m4a",
+      "seconds": 9.1,
+      "hash": "c3317721d528"
+    },
+    "14.4#c2": {
+      "file": "cards/14.4-c2.m4a",
+      "seconds": 12.9,
+      "hash": "a60854327da8"
+    },
+    "14.4#c3": {
+      "file": "cards/14.4-c3.m4a",
+      "seconds": 14.5,
+      "hash": "a44192e43ff7"
+    },
+    "14.5#c1": {
+      "file": "cards/14.5-c1.m4a",
+      "seconds": 12.4,
+      "hash": "9bcc926796e1"
+    },
+    "14.5#c2": {
+      "file": "cards/14.5-c2.m4a",
+      "seconds": 12.6,
+      "hash": "6e52372df1e2"
+    },
+    "14.5#c3": {
+      "file": "cards/14.5-c3.m4a",
+      "seconds": 12.6,
+      "hash": "12efd7ec7b34"
+    },
+    "14.6#c1": {
+      "file": "cards/14.6-c1.m4a",
+      "seconds": 14.3,
+      "hash": "9e5cecc430e4"
+    },
+    "14.6#c2": {
+      "file": "cards/14.6-c2.m4a",
+      "seconds": 10.9,
+      "hash": "2cb2b782dcd4"
+    },
+    "14.6#c3": {
+      "file": "cards/14.6-c3.m4a",
+      "seconds": 10,
+      "hash": "8b6da2dad1e7"
+    },
+    "14.7#c1": {
+      "file": "cards/14.7-c1.m4a",
+      "seconds": 13.7,
+      "hash": "dc85976e7d7d"
+    },
+    "14.7#c2": {
+      "file": "cards/14.7-c2.m4a",
+      "seconds": 12.2,
+      "hash": "45c2ede5f791"
+    },
+    "14.8#c1": {
+      "file": "cards/14.8-c1.m4a",
+      "seconds": 15.2,
+      "hash": "f5201bf836c5"
+    },
+    "14.8#c2": {
+      "file": "cards/14.8-c2.m4a",
+      "seconds": 13.3,
+      "hash": "5ddc963d4e3f"
+    },
+    "14.8#c3": {
+      "file": "cards/14.8-c3.m4a",
+      "seconds": 14.8,
+      "hash": "73faed816854"
+    },
+    "14.9#c1": {
+      "file": "cards/14.9-c1.m4a",
+      "seconds": 17.6,
+      "hash": "c7c608c4809f"
+    },
+    "14.9#c2": {
+      "file": "cards/14.9-c2.m4a",
+      "seconds": 13.1,
+      "hash": "5dd39aa5700f"
+    },
+    "14.10#c1": {
+      "file": "cards/14.10-c1.m4a",
+      "seconds": 11.5,
+      "hash": "2cc011233635"
+    },
+    "14.10#c2": {
+      "file": "cards/14.10-c2.m4a",
+      "seconds": 14.2,
+      "hash": "206a87886b93"
+    },
+    "14.11#c1": {
+      "file": "cards/14.11-c1.m4a",
+      "seconds": 12.1,
+      "hash": "7c5af9167438"
+    },
+    "14.11#c2": {
+      "file": "cards/14.11-c2.m4a",
+      "seconds": 11.7,
+      "hash": "e9dd548dc04f"
+    },
+    "14.12#c1": {
+      "file": "cards/14.12-c1.m4a",
+      "seconds": 18.7,
+      "hash": "bf45a2b0542d"
+    },
+    "14.12#c2": {
+      "file": "cards/14.12-c2.m4a",
+      "seconds": 13.3,
+      "hash": "196d4c9c13db"
+    },
+    "14.13#c1": {
+      "file": "cards/14.13-c1.m4a",
+      "seconds": 11.2,
+      "hash": "5b86c7816016"
+    },
+    "14.13#c2": {
+      "file": "cards/14.13-c2.m4a",
+      "seconds": 9.5,
+      "hash": "dc2de317cb09"
+    },
+    "15.1#c1": {
+      "file": "cards/15.1-c1.m4a",
+      "seconds": 11.6,
+      "hash": "ac15df8d6fdf"
+    },
+    "15.1#c2": {
+      "file": "cards/15.1-c2.m4a",
+      "seconds": 10.8,
+      "hash": "f7d8dd24ce7d"
+    },
+    "15.1#c3": {
+      "file": "cards/15.1-c3.m4a",
+      "seconds": 8.2,
+      "hash": "932f1f87de47"
+    },
+    "15.2#c1": {
+      "file": "cards/15.2-c1.m4a",
+      "seconds": 13.5,
+      "hash": "38c99d70e7a9"
+    },
+    "15.2#c2": {
+      "file": "cards/15.2-c2.m4a",
+      "seconds": 11.6,
+      "hash": "dfc8af1b0c97"
+    },
+    "15.2#c3": {
+      "file": "cards/15.2-c3.m4a",
+      "seconds": 13.1,
+      "hash": "4b78a074631e"
+    },
+    "15.3#c1": {
+      "file": "cards/15.3-c1.m4a",
+      "seconds": 12.3,
+      "hash": "04919622627c"
+    },
+    "15.3#c2": {
+      "file": "cards/15.3-c2.m4a",
+      "seconds": 11.1,
+      "hash": "d73ca56f03c3"
+    },
+    "15.4#c1": {
+      "file": "cards/15.4-c1.m4a",
+      "seconds": 14.3,
+      "hash": "23bb063367a0"
+    },
+    "15.4#c2": {
+      "file": "cards/15.4-c2.m4a",
+      "seconds": 14.1,
+      "hash": "adc8aecae618"
+    },
+    "15.4#c3": {
+      "file": "cards/15.4-c3.m4a",
+      "seconds": 15.6,
+      "hash": "4fcd64b1bbe5"
+    },
+    "15.5#c1": {
+      "file": "cards/15.5-c1.m4a",
+      "seconds": 12.9,
+      "hash": "f1d23b3804d3"
+    },
+    "15.5#c2": {
+      "file": "cards/15.5-c2.m4a",
+      "seconds": 12.9,
+      "hash": "efc8efc5d61b"
+    },
+    "15.5#c3": {
+      "file": "cards/15.5-c3.m4a",
+      "seconds": 13.5,
+      "hash": "dbf46415915f"
+    },
+    "15.6#c1": {
+      "file": "cards/15.6-c1.m4a",
+      "seconds": 14.3,
+      "hash": "7374b2918968"
+    },
+    "15.6#c2": {
+      "file": "cards/15.6-c2.m4a",
+      "seconds": 12.4,
+      "hash": "6285cdee660d"
+    },
+    "15.7#c1": {
+      "file": "cards/15.7-c1.m4a",
+      "seconds": 12.9,
+      "hash": "4cc48af26887"
+    },
+    "15.7#c2": {
+      "file": "cards/15.7-c2.m4a",
+      "seconds": 14,
+      "hash": "f0e753a55e70"
+    },
+    "15.7#c3": {
+      "file": "cards/15.7-c3.m4a",
+      "seconds": 11.8,
+      "hash": "c89c483f65b4"
+    },
+    "15.8#c1": {
+      "file": "cards/15.8-c1.m4a",
+      "seconds": 13.8,
+      "hash": "49b86226e396"
+    },
+    "15.8#c2": {
+      "file": "cards/15.8-c2.m4a",
+      "seconds": 13.7,
+      "hash": "08cf4d298a78"
+    },
+    "15.9#c1": {
+      "file": "cards/15.9-c1.m4a",
+      "seconds": 10.6,
+      "hash": "c52fe2c174a1"
+    },
+    "15.9#c2": {
+      "file": "cards/15.9-c2.m4a",
+      "seconds": 12.4,
+      "hash": "ae36dee0be2c"
+    },
+    "15.10#c1": {
+      "file": "cards/15.10-c1.m4a",
+      "seconds": 12.9,
+      "hash": "f86d8c6f012e"
+    },
+    "15.10#c2": {
+      "file": "cards/15.10-c2.m4a",
+      "seconds": 13.3,
+      "hash": "36df5e3c2d94"
+    },
+    "15.11#c1": {
+      "file": "cards/15.11-c1.m4a",
+      "seconds": 17,
+      "hash": "47bb6b45a10c"
+    },
+    "15.11#c2": {
+      "file": "cards/15.11-c2.m4a",
+      "seconds": 13.4,
+      "hash": "14b00c22e772"
+    },
+    "15.12#c1": {
+      "file": "cards/15.12-c1.m4a",
+      "seconds": 16.1,
+      "hash": "8e00c32fc77c"
+    },
+    "15.12#c2": {
+      "file": "cards/15.12-c2.m4a",
+      "seconds": 14.2,
+      "hash": "652bd0dd9ffa"
+    },
+    "15.13#c1": {
+      "file": "cards/15.13-c1.m4a",
+      "seconds": 15.2,
+      "hash": "b68c7ab104d7"
+    },
+    "15.13#c2": {
+      "file": "cards/15.13-c2.m4a",
+      "seconds": 14.9,
+      "hash": "faea5482fabb"
+    },
+    "16.1#c1": {
+      "file": "cards/16.1-c1.m4a",
+      "seconds": 12,
+      "hash": "f604daf483f7"
+    },
+    "16.1#c2": {
+      "file": "cards/16.1-c2.m4a",
+      "seconds": 12.6,
+      "hash": "4105210f1ffb"
+    },
+    "16.1#c3": {
+      "file": "cards/16.1-c3.m4a",
+      "seconds": 12.8,
+      "hash": "7fe7464326a8"
+    },
+    "16.2#c1": {
+      "file": "cards/16.2-c1.m4a",
+      "seconds": 15,
+      "hash": "9e8cd6c4186b"
+    },
+    "16.2#c2": {
+      "file": "cards/16.2-c2.m4a",
+      "seconds": 12.1,
+      "hash": "3cd2b19370d7"
+    },
+    "16.2#c3": {
+      "file": "cards/16.2-c3.m4a",
+      "seconds": 14.5,
+      "hash": "b148eff438bb"
+    },
+    "16.3#c1": {
+      "file": "cards/16.3-c1.m4a",
+      "seconds": 18.3,
+      "hash": "0c17e03d5268"
+    },
+    "16.3#c2": {
+      "file": "cards/16.3-c2.m4a",
+      "seconds": 11.9,
+      "hash": "27eed5869ded"
+    },
+    "16.3#c3": {
+      "file": "cards/16.3-c3.m4a",
+      "seconds": 14.1,
+      "hash": "6456696a344d"
+    },
+    "16.4#c1": {
+      "file": "cards/16.4-c1.m4a",
+      "seconds": 18.9,
+      "hash": "0784af66d884"
+    },
+    "16.4#c2": {
+      "file": "cards/16.4-c2.m4a",
+      "seconds": 13.5,
+      "hash": "4abe411fd2ff"
+    },
+    "16.5#c1": {
+      "file": "cards/16.5-c1.m4a",
+      "seconds": 15.5,
+      "hash": "a7cc47b88972"
+    },
+    "16.5#c2": {
+      "file": "cards/16.5-c2.m4a",
+      "seconds": 13.6,
+      "hash": "fe5139e5d02a"
+    },
+    "16.5#c3": {
+      "file": "cards/16.5-c3.m4a",
+      "seconds": 15.6,
+      "hash": "c9164a7e3ae4"
+    },
+    "16.6#c1": {
+      "file": "cards/16.6-c1.m4a",
+      "seconds": 12.7,
+      "hash": "94e797b8eeac"
+    },
+    "16.6#c2": {
+      "file": "cards/16.6-c2.m4a",
+      "seconds": 11.2,
+      "hash": "a5cd2804645b"
+    },
+    "16.6#c3": {
+      "file": "cards/16.6-c3.m4a",
+      "seconds": 11.4,
+      "hash": "c26976871aed"
+    },
+    "16.7#c1": {
+      "file": "cards/16.7-c1.m4a",
+      "seconds": 15.5,
+      "hash": "acf723f883a1"
+    },
+    "16.7#c2": {
+      "file": "cards/16.7-c2.m4a",
+      "seconds": 11.3,
+      "hash": "9cdd8b6f7a6b"
+    },
+    "16.7#c3": {
+      "file": "cards/16.7-c3.m4a",
+      "seconds": 11.8,
+      "hash": "55446baf2cd5"
+    },
+    "16.8#c1": {
+      "file": "cards/16.8-c1.m4a",
+      "seconds": 13.6,
+      "hash": "60ce3099f499"
+    },
+    "16.8#c2": {
+      "file": "cards/16.8-c2.m4a",
+      "seconds": 13.6,
+      "hash": "bb2ca73f0289"
+    },
+    "16.8#c3": {
+      "file": "cards/16.8-c3.m4a",
+      "seconds": 13.8,
+      "hash": "6a795a518625"
+    },
+    "16.9#c1": {
+      "file": "cards/16.9-c1.m4a",
+      "seconds": 15,
+      "hash": "036cab35b1cb"
+    },
+    "16.9#c2": {
+      "file": "cards/16.9-c2.m4a",
+      "seconds": 13.4,
+      "hash": "1fffa431a70b"
+    },
+    "16.10#c1": {
+      "file": "cards/16.10-c1.m4a",
+      "seconds": 14.5,
+      "hash": "be813efbb774"
+    },
+    "16.10#c2": {
+      "file": "cards/16.10-c2.m4a",
+      "seconds": 11.8,
+      "hash": "cd281bea0dd9"
+    },
+    "16.11#c1": {
+      "file": "cards/16.11-c1.m4a",
+      "seconds": 18.3,
+      "hash": "2a372b8cbc93"
+    },
+    "16.11#c2": {
+      "file": "cards/16.11-c2.m4a",
+      "seconds": 13.3,
+      "hash": "04e94573519a"
+    },
+    "16.12#c1": {
+      "file": "cards/16.12-c1.m4a",
+      "seconds": 17.4,
+      "hash": "08550d7700ec"
+    },
+    "16.12#c2": {
+      "file": "cards/16.12-c2.m4a",
+      "seconds": 11.3,
+      "hash": "591044b98477"
+    },
+    "16.13#c1": {
+      "file": "cards/16.13-c1.m4a",
+      "seconds": 13,
+      "hash": "185e7c2a7a7f"
+    },
+    "16.13#c2": {
+      "file": "cards/16.13-c2.m4a",
+      "seconds": 13.1,
+      "hash": "74af481efd5f"
+    },
+    "17.1#c1": {
+      "file": "cards/17.1-c1.m4a",
+      "seconds": 13.1,
+      "hash": "58c1cbe8778f"
+    },
+    "17.1#c2": {
+      "file": "cards/17.1-c2.m4a",
+      "seconds": 13.9,
+      "hash": "e71fa3cd47ae"
+    },
+    "17.1#c3": {
+      "file": "cards/17.1-c3.m4a",
+      "seconds": 11.2,
+      "hash": "dbb120986c5a"
+    },
+    "17.2#c1": {
+      "file": "cards/17.2-c1.m4a",
+      "seconds": 14,
+      "hash": "7c7a093dcb6d"
+    },
+    "17.2#c2": {
+      "file": "cards/17.2-c2.m4a",
+      "seconds": 13.5,
+      "hash": "0b3620937075"
+    },
+    "17.2#c3": {
+      "file": "cards/17.2-c3.m4a",
+      "seconds": 13.5,
+      "hash": "51f8364fce17"
+    },
+    "17.3#c1": {
+      "file": "cards/17.3-c1.m4a",
+      "seconds": 13,
+      "hash": "ad6c1bb603c9"
+    },
+    "17.3#c2": {
+      "file": "cards/17.3-c2.m4a",
+      "seconds": 13.3,
+      "hash": "300416fa55f8"
+    },
+    "17.3#c3": {
+      "file": "cards/17.3-c3.m4a",
+      "seconds": 13.6,
+      "hash": "61a4475acf48"
+    },
+    "17.4#c1": {
+      "file": "cards/17.4-c1.m4a",
+      "seconds": 13.5,
+      "hash": "cf8172ff3ec0"
+    },
+    "17.4#c2": {
+      "file": "cards/17.4-c2.m4a",
+      "seconds": 15.4,
+      "hash": "cd5e9ea19f19"
+    },
+    "17.4#c3": {
+      "file": "cards/17.4-c3.m4a",
+      "seconds": 13.3,
+      "hash": "5e4381c9d582"
+    },
+    "17.5#c1": {
+      "file": "cards/17.5-c1.m4a",
+      "seconds": 14,
+      "hash": "64143874d21a"
+    },
+    "17.5#c2": {
+      "file": "cards/17.5-c2.m4a",
+      "seconds": 14.6,
+      "hash": "43ab64d1c94d"
+    },
+    "17.5#c3": {
+      "file": "cards/17.5-c3.m4a",
+      "seconds": 15.2,
+      "hash": "78e813fc6b4e"
+    },
+    "17.6#c1": {
+      "file": "cards/17.6-c1.m4a",
+      "seconds": 16.1,
+      "hash": "630bf8496649"
+    },
+    "17.6#c2": {
+      "file": "cards/17.6-c2.m4a",
+      "seconds": 13.4,
+      "hash": "009c5d792266"
+    },
+    "17.6#c3": {
+      "file": "cards/17.6-c3.m4a",
+      "seconds": 11,
+      "hash": "860dff47c700"
+    },
+    "17.7#c1": {
+      "file": "cards/17.7-c1.m4a",
+      "seconds": 19.3,
+      "hash": "fbeb1dcfe01e"
+    },
+    "17.7#c2": {
+      "file": "cards/17.7-c2.m4a",
+      "seconds": 15,
+      "hash": "d57ff1561b66"
+    },
+    "17.7#c3": {
+      "file": "cards/17.7-c3.m4a",
+      "seconds": 17.6,
+      "hash": "81be459be81a"
+    },
+    "17.8#c1": {
+      "file": "cards/17.8-c1.m4a",
+      "seconds": 14.2,
+      "hash": "6e292a467a79"
+    },
+    "17.8#c2": {
+      "file": "cards/17.8-c2.m4a",
+      "seconds": 14.7,
+      "hash": "b98b8d4ccfcd"
+    },
+    "17.8#c3": {
+      "file": "cards/17.8-c3.m4a",
+      "seconds": 12.2,
+      "hash": "b29cea97ba5b"
+    },
+    "17.9#c1": {
+      "file": "cards/17.9-c1.m4a",
+      "seconds": 12.9,
+      "hash": "61dfaf54661d"
+    },
+    "17.9#c2": {
+      "file": "cards/17.9-c2.m4a",
+      "seconds": 14.9,
+      "hash": "e320dc9beaa9"
+    },
+    "17.10#c1": {
+      "file": "cards/17.10-c1.m4a",
+      "seconds": 14.1,
+      "hash": "9353ae79a25a"
+    },
+    "17.10#c2": {
+      "file": "cards/17.10-c2.m4a",
+      "seconds": 14,
+      "hash": "f894a459d505"
+    },
+    "17.11#c1": {
+      "file": "cards/17.11-c1.m4a",
+      "seconds": 13.5,
+      "hash": "2034a4e586d1"
+    },
+    "17.11#c2": {
+      "file": "cards/17.11-c2.m4a",
+      "seconds": 15.5,
+      "hash": "13c47d9a006c"
+    },
+    "17.12#c1": {
+      "file": "cards/17.12-c1.m4a",
+      "seconds": 14.3,
+      "hash": "4cfc4da38006"
+    },
+    "17.12#c2": {
+      "file": "cards/17.12-c2.m4a",
+      "seconds": 11.7,
+      "hash": "c71544684265"
+    },
+    "17.13#c1": {
+      "file": "cards/17.13-c1.m4a",
+      "seconds": 10.7,
+      "hash": "9b28800a5025"
+    },
+    "17.13#c2": {
+      "file": "cards/17.13-c2.m4a",
+      "seconds": 13.5,
+      "hash": "4e6fd3d12470"
+    },
+    "18.1#c1": {
+      "file": "cards/18.1-c1.m4a",
+      "seconds": 16.6,
+      "hash": "9bb572ad8798"
+    },
+    "18.1#c2": {
+      "file": "cards/18.1-c2.m4a",
+      "seconds": 14.9,
+      "hash": "8680cc2cb2a6"
+    },
+    "18.2#c1": {
+      "file": "cards/18.2-c1.m4a",
+      "seconds": 14.4,
+      "hash": "0f649f2693cb"
+    },
+    "18.2#c2": {
+      "file": "cards/18.2-c2.m4a",
+      "seconds": 10.7,
+      "hash": "001e26ed93f4"
+    },
+    "18.2#c3": {
+      "file": "cards/18.2-c3.m4a",
+      "seconds": 10.4,
+      "hash": "c3f6f5c8573c"
+    },
+    "18.3#c1": {
+      "file": "cards/18.3-c1.m4a",
+      "seconds": 15.7,
+      "hash": "580c4aab3b3b"
+    },
+    "18.3#c2": {
+      "file": "cards/18.3-c2.m4a",
+      "seconds": 13.3,
+      "hash": "3be200d50872"
+    },
+    "18.4#c1": {
+      "file": "cards/18.4-c1.m4a",
+      "seconds": 14.8,
+      "hash": "3a595b0ad349"
+    },
+    "18.4#c2": {
+      "file": "cards/18.4-c2.m4a",
+      "seconds": 10.1,
+      "hash": "ca94e69bdc92"
+    },
+    "18.4#c3": {
+      "file": "cards/18.4-c3.m4a",
+      "seconds": 10.5,
+      "hash": "1aa3b9bf5982"
+    },
+    "18.5#c1": {
+      "file": "cards/18.5-c1.m4a",
+      "seconds": 14.6,
+      "hash": "413a4a106859"
+    },
+    "18.5#c2": {
+      "file": "cards/18.5-c2.m4a",
+      "seconds": 12.8,
+      "hash": "116a5aa5bf2c"
+    },
+    "18.5#c3": {
+      "file": "cards/18.5-c3.m4a",
+      "seconds": 13.5,
+      "hash": "60a5866ca4e7"
+    },
+    "18.6#c1": {
+      "file": "cards/18.6-c1.m4a",
+      "seconds": 15.8,
+      "hash": "342ce5e92d82"
+    },
+    "18.6#c2": {
+      "file": "cards/18.6-c2.m4a",
+      "seconds": 13.1,
+      "hash": "c7297a110916"
+    },
+    "18.6#c3": {
+      "file": "cards/18.6-c3.m4a",
+      "seconds": 12.5,
+      "hash": "cdc042c9df25"
+    },
+    "18.7#c1": {
+      "file": "cards/18.7-c1.m4a",
+      "seconds": 13.7,
+      "hash": "b8286cba926f"
+    },
+    "18.7#c2": {
+      "file": "cards/18.7-c2.m4a",
+      "seconds": 13.5,
+      "hash": "9a8617958279"
+    },
+    "18.8#c1": {
+      "file": "cards/18.8-c1.m4a",
+      "seconds": 14.9,
+      "hash": "6cb1b67a6005"
+    },
+    "18.8#c2": {
+      "file": "cards/18.8-c2.m4a",
+      "seconds": 12.6,
+      "hash": "7dda26fa46fa"
+    },
+    "18.8#c3": {
+      "file": "cards/18.8-c3.m4a",
+      "seconds": 17,
+      "hash": "0ba97812a493"
+    },
+    "18.9#c1": {
+      "file": "cards/18.9-c1.m4a",
+      "seconds": 20.2,
+      "hash": "aa65f29f44af"
+    },
+    "18.10#c1": {
+      "file": "cards/18.10-c1.m4a",
+      "seconds": 14,
+      "hash": "d76e3c3d747f"
+    },
+    "18.10#c2": {
+      "file": "cards/18.10-c2.m4a",
+      "seconds": 13.5,
+      "hash": "cb1c55653509"
+    },
+    "18.11#c1": {
+      "file": "cards/18.11-c1.m4a",
+      "seconds": 15.2,
+      "hash": "e11f2ed244dc"
+    },
+    "18.12#c1": {
+      "file": "cards/18.12-c1.m4a",
+      "seconds": 11.7,
+      "hash": "42519d9cea12"
+    },
+    "18.13#c1": {
+      "file": "cards/18.13-c1.m4a",
+      "seconds": 15.6,
+      "hash": "c161c9ed37a7"
+    },
+    "19.1#c1": {
+      "file": "cards/19.1-c1.m4a",
+      "seconds": 20.5,
+      "hash": "2ae7699f7f00"
+    },
+    "19.1#c2": {
+      "file": "cards/19.1-c2.m4a",
+      "seconds": 15.2,
+      "hash": "9be94ea4dd0d"
+    },
+    "19.2#c1": {
+      "file": "cards/19.2-c1.m4a",
+      "seconds": 13.9,
+      "hash": "d59ae323a03a"
+    },
+    "19.2#c2": {
+      "file": "cards/19.2-c2.m4a",
+      "seconds": 13.1,
+      "hash": "668763b47958"
+    },
+    "19.2#c3": {
+      "file": "cards/19.2-c3.m4a",
+      "seconds": 12.4,
+      "hash": "e3cf7ad026ef"
+    },
+    "19.3#c1": {
+      "file": "cards/19.3-c1.m4a",
+      "seconds": 13.2,
+      "hash": "ebfe6e29dc94"
+    },
+    "19.3#c2": {
+      "file": "cards/19.3-c2.m4a",
+      "seconds": 13.7,
+      "hash": "e142d905e087"
+    },
+    "19.3#c3": {
+      "file": "cards/19.3-c3.m4a",
+      "seconds": 15,
+      "hash": "8374d0e4a4e6"
+    },
+    "19.4#c1": {
+      "file": "cards/19.4-c1.m4a",
+      "seconds": 16,
+      "hash": "594fe371496f"
+    },
+    "19.4#c2": {
+      "file": "cards/19.4-c2.m4a",
+      "seconds": 13.4,
+      "hash": "db20ed3da638"
+    },
+    "19.4#c3": {
+      "file": "cards/19.4-c3.m4a",
+      "seconds": 13,
+      "hash": "5da7eb66f0da"
+    },
+    "19.5#c1": {
+      "file": "cards/19.5-c1.m4a",
+      "seconds": 13.7,
+      "hash": "0d737deafe6f"
+    },
+    "19.5#c2": {
+      "file": "cards/19.5-c2.m4a",
+      "seconds": 13.1,
+      "hash": "5ba0aa2539db"
+    },
+    "19.5#c3": {
+      "file": "cards/19.5-c3.m4a",
+      "seconds": 13.9,
+      "hash": "bbd795bb9a7b"
+    },
+    "19.6#c1": {
+      "file": "cards/19.6-c1.m4a",
+      "seconds": 12,
+      "hash": "3cd7a8b8b0eb"
+    },
+    "19.6#c2": {
+      "file": "cards/19.6-c2.m4a",
+      "seconds": 13.2,
+      "hash": "7b7101f56122"
+    },
+    "19.6#c3": {
+      "file": "cards/19.6-c3.m4a",
+      "seconds": 12,
+      "hash": "33b52103956d"
+    },
+    "19.7#c1": {
+      "file": "cards/19.7-c1.m4a",
+      "seconds": 16.7,
+      "hash": "f32ba0078444"
+    },
+    "19.7#c2": {
+      "file": "cards/19.7-c2.m4a",
+      "seconds": 13.3,
+      "hash": "23a94028681e"
+    },
+    "19.8#c1": {
+      "file": "cards/19.8-c1.m4a",
+      "seconds": 12.6,
+      "hash": "e38e9633d3af"
+    },
+    "19.8#c2": {
+      "file": "cards/19.8-c2.m4a",
+      "seconds": 18,
+      "hash": "23ba3da90ef0"
+    },
+    "19.9#c1": {
+      "file": "cards/19.9-c1.m4a",
+      "seconds": 14.5,
+      "hash": "3fa47603f04f"
+    },
+    "19.10#c1": {
+      "file": "cards/19.10-c1.m4a",
+      "seconds": 11.7,
+      "hash": "8ffa75c5b2fa"
+    },
+    "19.10#c2": {
+      "file": "cards/19.10-c2.m4a",
+      "seconds": 12.4,
+      "hash": "4fa990620dca"
+    },
+    "19.11#c1": {
+      "file": "cards/19.11-c1.m4a",
+      "seconds": 12.2,
+      "hash": "7c9b7c5e93ed"
+    },
+    "19.12#c1": {
+      "file": "cards/19.12-c1.m4a",
+      "seconds": 14.1,
+      "hash": "c0195b00482d"
+    },
+    "19.12#c2": {
+      "file": "cards/19.12-c2.m4a",
+      "seconds": 11,
+      "hash": "036c9769cb75"
+    },
+    "19.13#c1": {
+      "file": "cards/19.13-c1.m4a",
+      "seconds": 17,
+      "hash": "5d5612038a6a"
+    },
+    "20.1#c1": {
+      "file": "cards/20.1-c1.m4a",
+      "seconds": 13.5,
+      "hash": "7661db963e45"
+    },
+    "20.1#c2": {
+      "file": "cards/20.1-c2.m4a",
+      "seconds": 13.4,
+      "hash": "a2b8ad85cf4f"
+    },
+    "20.1#c3": {
+      "file": "cards/20.1-c3.m4a",
+      "seconds": 13.5,
+      "hash": "09c5cbbcf273"
+    },
+    "20.2#c1": {
+      "file": "cards/20.2-c1.m4a",
+      "seconds": 11.8,
+      "hash": "348e63969fee"
+    },
+    "20.2#c2": {
+      "file": "cards/20.2-c2.m4a",
+      "seconds": 14.2,
+      "hash": "4b8643b8dda5"
+    },
+    "20.2#c3": {
+      "file": "cards/20.2-c3.m4a",
+      "seconds": 15.1,
+      "hash": "fd5efd671498"
+    },
+    "20.3#c1": {
+      "file": "cards/20.3-c1.m4a",
+      "seconds": 11.6,
+      "hash": "2453cf70ba61"
+    },
+    "20.3#c2": {
+      "file": "cards/20.3-c2.m4a",
+      "seconds": 14.7,
+      "hash": "762779286e5c"
+    },
+    "20.3#c3": {
+      "file": "cards/20.3-c3.m4a",
+      "seconds": 13,
+      "hash": "6ffacdddadfd"
+    },
+    "20.4#c1": {
+      "file": "cards/20.4-c1.m4a",
+      "seconds": 12,
+      "hash": "93ff4420d89c"
+    },
+    "20.4#c2": {
+      "file": "cards/20.4-c2.m4a",
+      "seconds": 13.7,
+      "hash": "f96de7c65e56"
+    },
+    "20.4#c3": {
+      "file": "cards/20.4-c3.m4a",
+      "seconds": 11,
+      "hash": "38ad9709c9e1"
+    },
+    "20.5#c1": {
+      "file": "cards/20.5-c1.m4a",
+      "seconds": 14.5,
+      "hash": "f54179bf8d08"
+    },
+    "20.5#c2": {
+      "file": "cards/20.5-c2.m4a",
+      "seconds": 15.1,
+      "hash": "08c2a3026fff"
+    },
+    "20.5#c3": {
+      "file": "cards/20.5-c3.m4a",
+      "seconds": 13.8,
+      "hash": "7d159de90962"
+    },
+    "20.6#c1": {
+      "file": "cards/20.6-c1.m4a",
+      "seconds": 13.4,
+      "hash": "49cebcfb344f"
+    },
+    "20.6#c2": {
+      "file": "cards/20.6-c2.m4a",
+      "seconds": 13.3,
+      "hash": "a79d3cc96aa5"
+    },
+    "20.6#c3": {
+      "file": "cards/20.6-c3.m4a",
+      "seconds": 11.9,
+      "hash": "9794318230c1"
+    },
+    "20.7#c1": {
+      "file": "cards/20.7-c1.m4a",
+      "seconds": 14.3,
+      "hash": "92b6917d411d"
+    },
+    "20.7#c2": {
+      "file": "cards/20.7-c2.m4a",
+      "seconds": 14.5,
+      "hash": "18beed09677e"
+    },
+    "20.8#c1": {
+      "file": "cards/20.8-c1.m4a",
+      "seconds": 14,
+      "hash": "98a03e265137"
+    },
+    "20.8#c2": {
+      "file": "cards/20.8-c2.m4a",
+      "seconds": 12.7,
+      "hash": "78d8b55ba6aa"
+    },
+    "20.8#c3": {
+      "file": "cards/20.8-c3.m4a",
+      "seconds": 12.7,
+      "hash": "11ef9f888241"
+    },
+    "20.9#c1": {
+      "file": "cards/20.9-c1.m4a",
+      "seconds": 15.4,
+      "hash": "987af7ed1c32"
+    },
+    "20.9#c2": {
+      "file": "cards/20.9-c2.m4a",
+      "seconds": 12.7,
+      "hash": "0d3fd810970a"
+    },
+    "20.10#c1": {
+      "file": "cards/20.10-c1.m4a",
+      "seconds": 14.8,
+      "hash": "a300b40ea8cf"
+    },
+    "20.10#c2": {
+      "file": "cards/20.10-c2.m4a",
+      "seconds": 13.8,
+      "hash": "37e9731e82c5"
+    },
+    "20.11#c1": {
+      "file": "cards/20.11-c1.m4a",
+      "seconds": 12.5,
+      "hash": "ba0214f80835"
+    },
+    "20.11#c2": {
+      "file": "cards/20.11-c2.m4a",
+      "seconds": 13.8,
+      "hash": "cea26d35a1fa"
+    },
+    "20.12#c1": {
+      "file": "cards/20.12-c1.m4a",
+      "seconds": 14.7,
+      "hash": "3037986d539e"
+    },
+    "20.13#c1": {
+      "file": "cards/20.13-c1.m4a",
+      "seconds": 13.1,
+      "hash": "1c443eba08f4"
+    },
+    "20.13#c2": {
+      "file": "cards/20.13-c2.m4a",
+      "seconds": 13.5,
+      "hash": "8aef6cf11fbc"
+    },
+    "21.1#c1": {
+      "file": "cards/21.1-c1.m4a",
+      "seconds": 13.4,
+      "hash": "60d9c2b70f5f"
+    },
+    "21.1#c2": {
+      "file": "cards/21.1-c2.m4a",
+      "seconds": 15.7,
+      "hash": "3bf33435967c"
+    },
+    "21.2#c1": {
+      "file": "cards/21.2-c1.m4a",
+      "seconds": 17,
+      "hash": "a1f5dbab650e"
+    },
+    "21.2#c2": {
+      "file": "cards/21.2-c2.m4a",
+      "seconds": 15.9,
+      "hash": "31e01d94a6e6"
+    },
+    "21.3#c1": {
+      "file": "cards/21.3-c1.m4a",
+      "seconds": 18.9,
+      "hash": "6d644dbecc97"
+    },
+    "21.3#c2": {
+      "file": "cards/21.3-c2.m4a",
+      "seconds": 15,
+      "hash": "e4ff7c10080b"
+    },
+    "21.4#c1": {
+      "file": "cards/21.4-c1.m4a",
+      "seconds": 19.9,
+      "hash": "20e3e1b59882"
+    },
+    "21.4#c2": {
+      "file": "cards/21.4-c2.m4a",
+      "seconds": 15.4,
+      "hash": "8a449be422f2"
+    },
+    "21.5#c1": {
+      "file": "cards/21.5-c1.m4a",
+      "seconds": 19.2,
+      "hash": "aff929cce592"
+    },
+    "21.5#c2": {
+      "file": "cards/21.5-c2.m4a",
+      "seconds": 14.1,
+      "hash": "5598c814c44d"
+    },
+    "21.6#c1": {
+      "file": "cards/21.6-c1.m4a",
+      "seconds": 15.1,
+      "hash": "a0220e88bde7"
+    },
+    "21.6#c2": {
+      "file": "cards/21.6-c2.m4a",
+      "seconds": 14.1,
+      "hash": "63a236577c0b"
+    },
+    "21.7#c1": {
+      "file": "cards/21.7-c1.m4a",
+      "seconds": 16.1,
+      "hash": "21517933dbaf"
+    },
+    "21.7#c2": {
+      "file": "cards/21.7-c2.m4a",
+      "seconds": 14.7,
+      "hash": "0d6ba7b59842"
+    },
+    "21.8#c1": {
+      "file": "cards/21.8-c1.m4a",
+      "seconds": 20.9,
+      "hash": "97098a079e23"
+    },
+    "21.8#c2": {
+      "file": "cards/21.8-c2.m4a",
+      "seconds": 14.8,
+      "hash": "bbe23ac81bb1"
+    },
+    "21.9#c1": {
+      "file": "cards/21.9-c1.m4a",
+      "seconds": 19.8,
+      "hash": "a99a247fcd40"
+    },
+    "21.10#c1": {
+      "file": "cards/21.10-c1.m4a",
+      "seconds": 14.8,
+      "hash": "a5ebc3cbd6c7"
+    },
+    "21.11#c1": {
+      "file": "cards/21.11-c1.m4a",
+      "seconds": 17.9,
+      "hash": "08ff964a248c"
+    },
+    "21.12#c1": {
+      "file": "cards/21.12-c1.m4a",
+      "seconds": 16.8,
+      "hash": "31b7630dc452"
+    },
+    "21.12#c2": {
+      "file": "cards/21.12-c2.m4a",
+      "seconds": 17.6,
+      "hash": "70563784c905"
+    },
+    "21.13#c1": {
+      "file": "cards/21.13-c1.m4a",
+      "seconds": 13.7,
+      "hash": "8240634b2f3d"
+    },
+    "21.13#c2": {
+      "file": "cards/21.13-c2.m4a",
+      "seconds": 14.9,
+      "hash": "b74e8cc99fe5"
     }
   }
 }

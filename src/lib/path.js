@@ -4,7 +4,7 @@
 // lesson … and at the end of a unit, its quiz (also skippable for now).
 import { progress, save, markLesson } from './progress.svelte.js';
 import { readyUnits, lessonById, cardById, unitById } from './content.js';
-import { bestPage } from './parse.js';
+import { bestPage } from './words.js';
 import { ensureScheduled } from './cards.js';
 import { noteAnswer } from './missed.js';
 

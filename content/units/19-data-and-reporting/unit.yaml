@@ -1,0 +1,278 @@
+id: 19
+title: Data and reporting
+summary: Data pipelines, warehouses, how reports and dashboards are built
+intro: >-
+  Every report you read was built from data copied out of the systems people
+  work in. This unit follows that data: how it's moved and cleaned, where it's
+  stored, how it's shaped so totals can be drilled into, how dashboards and KPIs
+  are defined, and what to do when two systems disagree. Eight core lessons,
+  five optional side trips, and a 13-question quiz.
+
+# Key terms. Each is linked (tappable) on pages in LATER lessons, pointing
+# back to the lesson that teaches it. `match` lists the exact words to link
+# when the plain term would catch the wrong meaning; `exact: true` matches case.
+terms:
+  - term: OLTP
+    lesson: "19.1"
+    exact: true
+    def: "Online transaction processing: everyday systems recording what happens, many small reads and writes, one record at a time."
+  - term: OLAP
+    lesson: "19.1"
+    exact: true
+    def: "Online analytical processing: answering questions across lots of data at once, with big reads that summarize."
+  - term: analytics
+    lesson: "19.1"
+    def: "Turning recorded data into answers about the business: totals, trends, comparisons."
+  - term: ETL
+    lesson: "19.2"
+    exact: true
+    def: "Extract, transform, load: copy data out of the source, clean and translate it, and write it where reports read it."
+  - term: source system
+    lesson: "19.2"
+    match: ["source system", "source systems"]
+    def: "The system where data is first recorded and owned, such as timekeeping or accounting. Reports read copies of it."
+  - term: data pipeline
+    lesson: "19.2"
+    match: ["data pipeline", "data pipelines"]
+    def: "A program that moves data from where it lives to where it's used, step by step, on a schedule."
+  - term: staging table
+    lesson: "19.2"
+    match: ["staging table", "staging tables"]
+    def: "A holding table where raw data lands exactly as the source sent it, before being transformed."
+  - term: data warehouse
+    lesson: "19.3"
+    match: ["data warehouse", "data warehouses", "warehouse"]
+    def: "A database built for analytics: cleaned copies from many systems, with history, organized for questions."
+  - term: data lake
+    lesson: "19.3"
+    match: ["data lake", "data lakes"]
+    def: "A large, cheap store of raw data in its original form, kept for later. Needs shaping before it answers questions."
+  - term: star schema
+    lesson: "19.4"
+    def: "A warehouse design with one big fact table in the middle and small dimension tables around it."
+  - term: fact table
+    lesson: "19.4"
+    match: ["fact table", "fact tables"]
+    def: "The table of measurements: one row per event, mostly numbers you add up, such as hours per employee per day."
+  - term: dimension table
+    lesson: "19.4"
+    match: ["dimension table", "dimension tables"]
+    def: "A table describing what facts are grouped by: buildings, departments, job codes, employees, dates."
+  - term: grain
+    lesson: "19.4"
+    def: "Exactly what one row of a fact table represents. You can roll up from it, never split below it."
+  - term: aggregation
+    lesson: "19.5"
+    match: ["aggregation", "aggregate", "aggregates"]
+    def: "Combining many rows into one number per group: sum, count, average, minimum or maximum."
+  - term: drill-down
+    lesson: "19.5"
+    match: ["drill-down", "drill down", "drilling down"]
+    def: "Opening a total to see the parts that make it up, such as a region into its buildings."
+  - term: roll-up
+    lesson: "19.5"
+    match: ["roll-up", "roll up", "rolls up"]
+    def: "Combining parts into a total, the reverse of a drill-down."
+  - term: pivot
+    lesson: "19.5"
+    match: ["pivot", "pivots"]
+    def: "A table that groups along two dimensions at once, such as buildings down the side and months across the top."
+  - term: dashboard
+    lesson: "19.6"
+    match: ["dashboard", "dashboards"]
+    def: "One screen of the few numbers that matter, kept up to date, with targets or trends for context."
+  - term: KPI
+    lesson: "19.6"
+    match: ["KPI", "KPIs"]
+    exact: true
+    def: "Key performance indicator: a metric chosen as a sign of how well something is going, with a target and an owner."
+  - term: metric definition
+    lesson: "19.6"
+    match: ["metric definition", "metric definitions"]
+    def: "The single written formula for a number (what's counted, over what period) that every report must use."
+  - term: data quality
+    lesson: "19.7"
+    def: "How far data can be trusted: complete, valid, consistent, timely and not duplicated."
+  - term: reconciliation
+    lesson: "19.8"
+    match: ["reconciliation", "reconcile", "reconciling"]
+    def: "Explaining the difference between two numbers that should agree, until the gap is zero or fully understood."
+  - term: control total
+    lesson: "19.8"
+    match: ["control total", "control totals"]
+    def: "A total from the source system that a pipeline checks its own result against on every run."
+  - term: date dimension
+    lesson: "19.9"
+    def: "A calendar table, one row per day, already labeled with year, quarter, month and business periods."
+  - term: Simpson's paradox
+    lesson: "19.10"
+    def: "A pattern that holds in every group reversing when the groups are combined, because the groups differ in size."
+  - term: Goodhart's law
+    lesson: "19.11"
+    def: "'When a measure becomes a target, it ceases to be a good measure.' People move the number without improving the thing."
+  - term: backfill
+    lesson: "19.12"
+    match: ["backfill", "backfills", "backfilled"]
+    def: "A one-off pull of older history, to fill a new table, apply a corrected rule to the past, or recover missing data."
+  - term: slowly changing dimension
+    lesson: "19.13"
+    match: ["slowly changing dimension", "slowly changing dimensions"]
+    def: "A dimension whose descriptions change over time, like an employee's building, forcing a choice about history."
+
+# Every link checked to exist (YouTube oEmbed) on 2026-12-15, with its real length.
+# audio: good  = works with the screen off, for Driving
+# audio: watch = leans on what's on screen; listed on the unit page, kept out of Driving
+videos:
+  - id: iw-5kFzIdgY
+    title: "OLAP vs OLTP"
+    channel: IBM Technology
+    minutes: 5
+    audio: good
+    order: 1
+    covers: ["19.1"]
+  - id: OW5OgsLpDCQ
+    title: "What is ETL (Extract, Transform, Load)?"
+    channel: IBM Technology
+    minutes: 5
+    audio: good
+    order: 2
+    covers: ["19.2"]
+  - id: k4tK2ttdSDg
+    title: "What is a Data Warehouse?"
+    channel: IBM Technology
+    minutes: 8
+    audio: good
+    order: 3
+    covers: ["19.3"]
+  - id: PQFWQmL3fLY
+    title: "Data Lake vs. Data Warehouse vs. Data Lakehouse: Which One to Choose?"
+    channel: IBM Technology
+    minutes: 8
+    audio: good
+    order: 4
+    covers: ["19.3"]
+  - id: ItZlTixh6Bs
+    title: "What are KPIs and Metrics?"
+    channel: Alex The Analyst
+    minutes: 6
+    audio: good
+    order: 5
+    covers: ["19.6"]
+  - id: 5HcDJ8e9NwY
+    title: "Data Quality Explained"
+    channel: IBM Technology
+    minutes: 4
+    audio: good
+    order: 6
+    covers: ["19.7"]
+  - id: sxYrzzy3cq8
+    title: "How statistics can be misleading"
+    channel: TED-Ed
+    minutes: 4
+    audio: good
+    order: 7
+    covers: ["19.10"]
+  - id: kGT4PcTEPP8
+    title: "What is Data Pipeline? Why Is It So Popular?"
+    channel: ByteByteGo
+    minutes: 5
+    audio: watch
+    order: 8
+    covers: ["19.2", "19.12"]
+  - id: hQvCOBv_-LE
+    title: "What is STAR schema | Star vs Snowflake Schema | Fact vs Dimension Table"
+    channel: codebasics
+    minutes: 7
+    audio: watch
+    order: 9
+    covers: ["19.4"]
+  - id: GmQmuphvKus
+    title: "OLAP Cube Operations Explained: Slice, Dice, Roll-up, Drill-down & Pivot"
+    channel: SmartSlides
+    minutes: 8
+    audio: watch
+    order: 10
+    covers: ["19.5"]
+  - id: lylI1Z1AHmg
+    title: "The Unintended Consequences of Measuring Things"
+    channel: iluli by Mike Lamb
+    minutes: 5
+    audio: watch
+    order: 11
+    covers: ["19.11"]
+  - id: LFoNaUVby9Q
+    title: "How to Track History in a Data Warehouse (Slowly Changing Dimensions)"
+    channel: Kahan Data Solutions
+    minutes: 14
+    audio: watch
+    order: 12
+    covers: ["19.13"]
+
+# The unit quiz: core lessons only. `bite` says which lesson a question tests, so a
+# miss brings that lesson's flashcards forward.
+quiz:
+  - q: "Why do most organizations copy data into a separate place for reporting?"
+    options: ["Heavy questions would slow everyday work, data is spread across systems, and everyday systems aren't shaped for summarizing", "Copies are more accurate", "It's required by law", "Everyday systems delete data nightly"]
+    answer: 0
+    bite: "19.1"
+    why: "Competition, scattered data and the wrong shape: the three reasons reporting gets its own copy."
+  - q: "A pay code mapping rule is wrong in a pipeline. What happens to the reports?"
+    options: ["Nothing, reports check the source", "Every report built from that data is wrong in the same way until the rule is fixed and the data reloaded", "Only the next report is affected", "The pipeline fixes it automatically"]
+    answer: 1
+    bite: "19.2"
+    why: "Transform rules decide what the numbers mean. A wrong rule flows into everything downstream."
+  - q: "Why keep an untouched copy of raw source data in staging?"
+    options: ["For decoration", "Because reports read it directly", "To save space", "So a corrected transform can be rerun without asking the source again, and results can be checked against what the source sent"]
+    answer: 3
+    bite: "19.2"
+    why: "The raw copy is ground truth: you can fix a rule and replay from it."
+  - q: "Why would a warehouse re-pull last month every night?"
+    options: ["Because the source may still change it, through late entries or corrections, until it's final", "To use up spare time", "Because the data expires", "To make backups"]
+    answer: 0
+    bite: "19.3"
+    why: "Recent periods aren't settled yet. Re-pulling catches the changes; a 'preliminary' label warns readers."
+  - q: "A fact table stores hours per building per week. Someone asks for one employee's hours on a Tuesday. What happens?"
+    options: ["The report shows it", "The report estimates it", "It can't be answered: the grain is coarser than the question", "It shows the building's weekly total"]
+    answer: 2
+    bite: "19.4"
+    why: "You can always roll up from the grain, never split below it."
+  - q: "In a star schema, where does a building's name live?"
+    options: ["Once, in the facility dimension table, which every fact row points to", "On every fact row", "In the report", "Nowhere"]
+    answer: 0
+    bite: "19.4"
+    why: "Dimensions store descriptions once. Facts just point to them, staying small and fast."
+  - q: "A drill-down's department rows add up to 1,240 hours, but the building total says 1,310. What does that tell you?"
+    options: ["Nothing; that's normal", "The building had overtime", "Rounding", "Something's wrong: for additive measures, the parts must add up exactly to the total"]
+    answer: 3
+    bite: "19.5"
+    why: "Sums must reconcile at every level. A 70-hour gap means rows are missing or counted under the wrong parent."
+  - q: "How should a report calculate a region's overtime percentage from its buildings?"
+    options: ["Average the buildings' percentages", "Add all overtime hours, add all hours, then divide", "Take the highest building", "Add the percentages"]
+    answer: 1
+    bite: "19.5"
+    why: "Ratios are recomputed from their summed parts, so bigger buildings weigh more."
+  - q: "What's the most common reason two dashboards show different values for the 'same' KPI?"
+    options: ["Different definitions under the same name", "A math error", "Slow internet", "Different colors"]
+    answer: 0
+    bite: "19.6"
+    why: "Define each metric once, in writing, and have every report use that definition."
+  - q: "A chart shows zero hours for months before the system went live. What's wrong?"
+    options: ["Nothing", "The chart should show averages", "Missing data is shown as zero, which claims nobody worked", "The months should be deleted from the calendar"]
+    answer: 2
+    bite: "19.7"
+    why: "'No data' and 'zero' are different statements. Showing a gap as zero invents a fact."
+  - q: "Why should a pipeline exclude an unrecognized code rather than guess?"
+    options: ["Guessing is slower", "A wrong guess silently corrupts totals; an exclusion plus a flag gets a person to decide", "Codes are never important", "The source will fix it"]
+    answer: 1
+    bite: "19.7"
+    why: "Quiet errors get acted on. Loud ones get fixed."
+  - q: "Your report and UKG's report disagree on hours. Which is the best first step?"
+    options: ["Assume the report is wrong", "Assume UKG is wrong", "Average them", "Check both cover the same period, buildings and definition of hours"]
+    answer: 3
+    bite: "19.8"
+    why: "Most gaps come from definitions, timing, mapping or scope, not errors. Line up the question first."
+  - q: "After lining up period and scope, a gap remains. How do you find it fastest?"
+    options: ["Recount everything by hand", "Ask for a new system", "Drill down level by level to where the numbers part, then compare one record", "Ignore small gaps"]
+    answer: 2
+    bite: "19.8"
+    why: "Each level narrows the search. One concrete record usually explains the whole pattern."

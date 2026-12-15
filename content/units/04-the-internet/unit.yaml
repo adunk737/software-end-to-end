@@ -1,0 +1,284 @@
+id: 4
+title: The internet
+summary: IP, DNS, TCP, HTTP and HTTPS, what a URL really does
+intro: >-
+  What actually happens between pressing Enter and seeing a page: addresses,
+  packets, routers, names, connections and the request-and-response conversation
+  underneath every app you use. Knowing the steps turns "the site is down" into
+  a question you can narrow down.
+
+# Key terms. Each is linked (tappable) on pages in LATER lessons, pointing
+# back to the lesson that teaches it. `match` lists the exact words to link
+# when the plain term would catch the wrong meaning; `exact: true` matches case.
+terms:
+  - term: network
+    lesson: "4.1"
+    match: ["network", "networks"]
+    def: "A group of computers connected so they can send each other messages, like a home's Wi-Fi or an office."
+  - term: internet
+    lesson: "4.1"
+    match: ["internet"]
+    def: "Tens of thousands of separately owned networks that have agreed to connect and carry each other's traffic."
+  - term: router
+    lesson: "4.1"
+    match: ["router", "routers"]
+    def: "A device that joins networks and forwards each message one step closer to where it's going. Your Wi-Fi box contains one."
+  - term: ISP
+    lesson: "4.1"
+    match: ["ISP", "ISPs"]
+    exact: true
+    def: "Internet service provider: the company that connects a home or building to the rest of the internet."
+  - term: IP address
+    lesson: "4.2"
+    match: ["IP address", "IP addresses"]
+    def: "The number that identifies a device on a network so messages can be delivered to it, like 203.0.113.7."
+  - term: IPv6
+    lesson: "4.2"
+    match: ["IPv6", "IPv4"]
+    exact: true
+    def: "IPv4 addresses are 32 bits (about 4.3 billion, and they ran short). IPv6 addresses are 128 bits, a practically unlimited supply, written in hex."
+  - term: NAT
+    lesson: "4.2"
+    match: ["NAT"]
+    exact: true
+    def: "Network address translation: a router lets many devices with private addresses share one public address."
+  - term: packet
+    lesson: "4.3"
+    match: ["packet", "packets"]
+    def: "A small chunk of data, usually up to about 1,500 bytes, labeled with where it's from and where it's going."
+  - term: latency
+    lesson: "4.3"
+    def: "How long one trip across the network takes, in milliseconds. What makes clicking around feel slow."
+  - term: bandwidth
+    lesson: "4.3"
+    def: "How much data a connection can carry per second, in megabits per second. What makes big downloads slow."
+  - term: TCP
+    lesson: "4.4"
+    exact: true
+    def: "Transmission Control Protocol: turns unreliable packets into a reliable, in-order connection by numbering, acknowledging and resending."
+  - term: UDP
+    lesson: "4.4"
+    exact: true
+    def: "User Datagram Protocol: sends packets with no connection and no resends. Faster; used for calls, games and DNS."
+  - term: port
+    lesson: "4.4"
+    match: ["port", "ports"]
+    def: "A number from 0 to 65,535 that picks which program on a computer a message is for. HTTPS uses 443."
+  - term: localhost
+    lesson: "4.4"
+    def: "The name for 'this same computer' (address 127.0.0.1). Developers run servers on it while they work."
+  - term: DNS
+    lesson: "4.5"
+    exact: true
+    def: "Domain Name System: turns names like example.com into the IP addresses packets need."
+  - term: domain name
+    lesson: "4.5"
+    match: ["domain name", "domain names", "subdomain", "subdomains"]
+    def: "A name registered for use on the internet, like example.com. Read right to left; the owner can create subdomains like hr. under it."
+  - term: resolver
+    lesson: "4.5"
+    match: ["resolver", "resolvers"]
+    def: "The DNS server that looks names up for your computer, usually run by your ISP, your company or a public service."
+  - term: HTTP
+    lesson: "4.6"
+    exact: true
+    def: "Hypertext Transfer Protocol: the request-and-response conversation between browsers (or apps) and web servers."
+  - term: HTTP request
+    lesson: "4.6"
+    match: ["HTTP request", "HTTP requests"]
+    def: "What a browser or app sends a web server: a method (GET, POST…), a path, headers and sometimes a body."
+  - term: HTTP response
+    lesson: "4.6"
+    match: ["HTTP response", "HTTP responses"]
+    def: "What a web server sends back: a status like 200 OK or 404 Not Found, headers, and a body."
+  - term: HTTP header
+    lesson: "4.6"
+    match: ["HTTP header", "HTTP headers", "request headers", "response headers"]
+    def: "A 'Name: value' line at the top of a request or response, like Content-Type: application/json. Notes on the envelope."
+  - term: HTTPS
+    lesson: "4.7"
+    exact: true
+    def: "HTTP inside a TLS connection: private, tamper-evident, and proven to be talking to the real site. The padlock."
+  - term: TLS
+    lesson: "4.7"
+    exact: true
+    def: "Transport Layer Security: the protection HTTPS uses, set up by a handshake in which the server shows its certificate."
+  - term: certificate
+    lesson: "4.7"
+    match: ["certificate", "certificates"]
+    def: "A server's digital ID: its domain name, public key and expiry dates, signed by a certificate authority the browser trusts."
+  - term: certificate authority
+    lesson: "4.7"
+    match: ["certificate authority", "certificate authorities"]
+    def: "An organization that checks who controls a domain and signs certificates. Browsers ship with a list of ones they trust."
+  - term: URL
+    lesson: "4.8"
+    match: ["URL", "URLs"]
+    exact: true
+    def: "A web address: scheme (https), host, optional port, path, and maybe a query string and fragment."
+  - term: query string
+    lesson: "4.8"
+    match: ["query string", "query strings"]
+    def: "The part of a URL after the ?, holding name=value details for the page, like ?period=month:2026-09."
+  - term: BGP
+    lesson: "4.10"
+    exact: true
+    def: "Border Gateway Protocol: how the internet's big networks tell each other which addresses they can reach."
+
+# Every link checked to exist (YouTube oEmbed) on 2026-12-15, with its real length.
+# audio: good  = works with the screen off, for Listen
+# audio: watch = leans on what's on screen; listed on the unit page only
+videos:
+  - id: ZhEf7e4kopM
+    title: "The Internet: Wires, Cables & Wifi"
+    channel: CodeAI (Code.org)
+    minutes: 7
+    audio: good
+    order: 1
+    covers: ["4.1", "4.9"]
+  - id: 5o8CwafCxnU
+    title: "The Internet: IP Addresses & DNS"
+    channel: CodeAI (Code.org)
+    minutes: 7
+    audio: good
+    order: 2
+    covers: ["4.2", "4.5"]
+  - id: AYdF7b3nMto
+    title: "The Internet: Packets, Routing & Reliability"
+    channel: CodeAI (Code.org)
+    minutes: 6
+    audio: good
+    order: 3
+    covers: ["4.3", "4.4"]
+  - id: kBXQZMmiA4s
+    title: "The Internet: HTTP & HTML"
+    channel: CodeAI (Code.org)
+    minutes: 7
+    audio: good
+    order: 4
+    covers: ["4.6"]
+  - id: 3QhU9jd03a0
+    title: "Computer Networks"
+    channel: "Crash Course Computer Science, episode 28"
+    minutes: 12
+    audio: good
+    order: 5
+    covers: ["4.1"]
+  - id: AEaKrq3SpW8
+    title: "The Internet"
+    channel: "Crash Course Computer Science, episode 29"
+    minutes: 12
+    audio: good
+    order: 6
+    covers: ["4.3", "4.4", "4.5"]
+  - id: uOfonONtIuk
+    title: "How DNS Works"
+    channel: Computerphile
+    minutes: 8
+    audio: good
+    order: 7
+    covers: ["4.5", "4.12"]
+  - id: Bie32IZlMtY
+    title: "Why Did Facebook Go Down?"
+    channel: Computerphile
+    minutes: 15
+    audio: good
+    order: 8
+    covers: ["4.10"]
+  - id: uwoD5YsGACg
+    title: "TCP vs UDP Comparison"
+    channel: PowerCert Animated Videos
+    minutes: 5
+    audio: watch
+    order: 9
+    covers: ["4.4"]
+  - id: j9QmMEWmcfo
+    title: "SSL, TLS, HTTPS Explained"
+    channel: ByteByteGo
+    minutes: 6
+    audio: watch
+    order: 10
+    covers: ["4.7"]
+  - id: AlkDbnbv7dk
+    title: "What happens when you type a URL into your browser?"
+    channel: ByteByteGo
+    minutes: 5
+    audio: watch
+    order: 11
+    covers: ["4.8"]
+  - id: Ve810FHZ1CQ
+    title: "Thin underwater cables hold the internet. See a map of them all."
+    channel: Vox
+    minutes: 3
+    audio: watch
+    order: 12
+    covers: ["4.9"]
+
+# The unit quiz: core lessons only. `bite` says which lesson a question tests, so
+# a miss brings that lesson's flashcards forward.
+quiz:
+  - q: "A company says its new website is 'on the internet but not on the web'. What could that mean?"
+    options: ["Nothing; they're the same thing", "It's offline", "It's only on Wi-Fi", "It's reachable over the internet by something other than web pages, such as an app or file transfer"]
+    answer: 3
+    bite: "4.1"
+    why: "The internet is the network of networks. The web is one service on it, alongside email, file transfers and apps."
+  - q: "Why can millions of homes all use addresses starting 192.168 without clashing?"
+    options: ["They take turns", "Those are private addresses, only meaningful inside each home; the router shares one public address with the outside (NAT)", "Each home has a different internet", "They do clash, constantly"]
+    answer: 1
+    bite: "4.2"
+    why: "Private ranges are reused everywhere. Only the router's public address has to be unique on the internet."
+  - q: "A company moves its app to new servers, and a partner that only accepts one approved IP address starts refusing it. What's the most likely cause?"
+    options: ["The partner's site is down", "The domain name changed", "The new server is sending from a different address than the one the partner approved", "The files are too big"]
+    answer: 2
+    bite: "4.2"
+    why: "An allowlist checks where each connection comes from. A new server means a new outgoing address unless it's deliberately pinned to the approved one."
+  - q: "What would happen if routers had to know the entire route to every computer?"
+    options: ["It couldn't work at internet scale; instead each router only knows the next hop toward a destination", "Nothing different", "Packets would be smaller", "DNS would be faster"]
+    answer: 0
+    bite: "4.3"
+    why: "Routing is hop by hop. Each router makes one local decision, which is what lets the system grow to billions of devices."
+  - q: "A site loads a big report quickly, but every click on its menus feels sluggish. Which is the better guess?"
+    options: ["Not enough bandwidth", "High latency: many small round trips, each waiting", "The report is too small", "The IP address is wrong"]
+    answer: 1
+    bite: "4.3"
+    why: "Big transfers depend on bandwidth; lots of small back-and-forth depends on latency."
+  - q: "Why does a file download use TCP rather than UDP?"
+    options: ["TCP is faster", "UDP can't carry files", "TCP doesn't need IP addresses", "Every byte must arrive, in order; TCP resends anything lost"]
+    answer: 3
+    bite: "4.4"
+    why: "A file with a missing piece is broken. TCP's numbering and resending guarantee it arrives whole."
+  - q: "A developer says the server is 'listening on 8080'. What does that mean?"
+    options: ["It's waiting for connections on port 8080", "It's recording audio", "It has 8,080 users", "It restarts every 8,080 seconds"]
+    answer: 0
+    bite: "4.4"
+    why: "The port picks which program on a computer receives a connection. That server is the one answering on 8080."
+  - q: "You change a website's DNS record. Why do some people keep reaching the old server for a while?"
+    options: ["DNS is broken", "Their browser is too old", "They're using an answer cached before the change, until its time-to-live runs out", "The old server copies itself"]
+    answer: 2
+    bite: "4.5"
+    why: "DNS answers are cached for speed. Each copy is reused until it expires, so a change reaches people gradually."
+  - q: "Why does an HTTP request include a Host header?"
+    options: ["To prove who you are", "To compress the data", "To pick the port", "Many sites can share one IP address, so the server needs to know which one you want"]
+    answer: 3
+    bite: "4.6"
+    why: "The IP address only gets you to the machine. Host names the site on it."
+  - q: "HTTP 'doesn't remember'. What does that mean in practice?"
+    options: ["Servers lose their data", "Each request stands alone, so anything that should carry over, like who you are, has to be sent again each time", "Pages can't be cached", "You must retype URLs"]
+    answer: 1
+    bite: "4.6"
+    why: "The server treats each request as new. Browsers resend identifying information with every request."
+  - q: "A coworker says a site must be safe because it has a padlock. What's the right reply?"
+    options: ["Correct, padlocks are only given to safe sites", "The padlock means the connection is private and really to that domain; a scam domain can have one too", "Padlocks mean the site has no viruses", "Padlocks only appear on government sites"]
+    answer: 1
+    bite: "4.7"
+    why: "A certificate proves identity, not honesty. Check the domain name, not just the padlock."
+  - q: "On public Wi-Fi, over HTTPS, you open a PayrollHub report. What can the Wi-Fi's owner see?"
+    options: ["The report", "Your password", "That you connected to that site name, and roughly how much data moved", "Nothing at all"]
+    answer: 2
+    bite: "4.7"
+    why: "TLS hides the contents, path and headers. The name still shows in the DNS lookup and the start of the connection."
+  - q: "Your browser shows '404 Not Found'. What does that tell you about DNS, TCP and TLS?"
+    options: ["All three worked; the server answered and said that page doesn't exist", "All three failed", "Only DNS failed", "The certificate expired"]
+    answer: 0
+    bite: "4.8"
+    why: "A 404 is an HTTP answer. To get one, the name resolved, the connection opened and TLS succeeded."
