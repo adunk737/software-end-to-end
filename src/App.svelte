@@ -15,7 +15,7 @@
   const tabs = [
     { name: '', label: 'Home', icon: '⌂' },
     { name: 'course', label: 'Course', icon: '☰' },
-    { name: 'cards', label: 'Cards', icon: '▢' },
+    { name: 'cards', label: 'Review', icon: '▢' },
     { name: 'progress', label: 'Progress', icon: '◔' },
   ];
   const tabOf = { '': '', course: 'course', unit: 'course', cards: 'cards', progress: 'progress' };

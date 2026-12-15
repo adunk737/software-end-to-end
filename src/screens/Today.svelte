@@ -2,6 +2,7 @@
   import { progress } from '../lib/progress.svelte.js';
   import { currentPos, describePos, unitProgress } from '../lib/path.js';
   import { dueCards } from '../lib/cards.js';
+  import { dueQuestions } from '../lib/missed.js';
   import { unitById, readyUnits } from '../lib/content.js';
   import { go } from '../lib/router.svelte.js';
 
@@ -12,7 +13,9 @@
   let d = $derived(describePos(pos));
   let unit = $derived(d.unit ? unitById.get(d.unit) : null);
   let up = $derived(unit ? unitProgress(unit) : null);
-  let due = $derived(dueCards().length);
+  let dueC = $derived(dueCards().length);
+  let dueQ = $derived(dueQuestions().length);
+  let due = $derived(dueC + dueQ);
   let pending = $derived(progress.pendingChecks.length);
   // Unit quizzes you skipped or haven't passed.
   let quizzes = $derived(readyUnits.filter((u) => u.quiz.length && unitProgress(u).done === unitProgress(u).total && !progress.quizzes[u.id]?.passed && !(pos.kind === 'quiz' && pos.unit === u.id)));
@@ -36,7 +39,7 @@
 
   <div class="btn-row" style="margin-top:12px">
     <button class="tile" disabled={!due} onclick={() => go('cards/review')}>
-      <b>Review</b><span>{due ? `${due} card${due === 1 ? '' : 's'} due` : 'Nothing due'}</span>
+      <b>Review</b><span>{due ? [dueC && `${dueC} card${dueC === 1 ? '' : 's'}`, dueQ && `${dueQ} question${dueQ === 1 ? '' : 's'}`].filter(Boolean).join(' + ') + ' due' : 'Nothing due'}</span>
     </button>
     <button class="tile" onclick={() => go('listen')}>
       <b>🎧 Listen</b><span>For the car</span>

@@ -9,6 +9,7 @@ function blank() {
     pages: {}, // page id -> time read
     pos: null, // where Continue goes: { kind: 'page'|'check'|'offer'|'quiz'|'done', lesson?, page?, unit? }
     checks: {}, // question id -> true/false (last answer)
+    missed: {}, // question id -> { due, streak, misses } — missed questions coming back (missed.js)
     quizzes: {}, // unit id -> { best, last, passed, at, missed: [question ids] }
     cards: {}, // card id -> { due: 'YYYY-MM-DD', interval, reps, lapses }
     videos: {}, // youtube id -> { at }

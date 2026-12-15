@@ -12,7 +12,7 @@ intro: >-
 terms:
   - term: server
     lesson: "1.1"
-    def: "An ordinary computer whose job is answering requests from other computers. Usually no screen, often in a data centre."
+    def: "An ordinary computer whose job is answering requests from other computers. Usually no screen, often in a data center."
   - term: embedded computer
     lesson: "1.1"
     match: ["embedded"]
@@ -80,7 +80,7 @@ terms:
   - term: the cloud
     lesson: "1.7"
     match: ["the cloud", "cloud"]
-    def: "Someone else's computers: servers in big data centres, rented over the internet."
+    def: "Someone else's computers: servers in big data centers, rented over the internet."
   - term: virtual machine
     lesson: "1.7"
     match: ["virtual machine", "virtual machines"]
@@ -196,7 +196,7 @@ quiz:
     bite: "1.1"
     why: "Take something in, work on it, keep it, give something back. Everything else is detail."
   - q: "You're told a company 'moved its servers to the cloud'. What changed?"
-    options: ["Its data is now stored wirelessly", "Its software now runs on computers it rents from another company's data centre", "It no longer needs servers", "Its website became faster automatically"]
+    options: ["Its data is now stored wirelessly", "Its software now runs on computers it rents from another company's data center", "It no longer needs servers", "Its website became faster automatically"]
     answer: 1
     bite: "1.7"
     why: "The cloud is someone else's computers. The servers still exist; the company rents them instead of owning them."

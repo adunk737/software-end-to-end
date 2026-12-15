@@ -205,7 +205,7 @@ quiz:
     answer: 1
     bite: "2.3"
     why: "The bytes are fine; they were read with the wrong agreement. Read them with the right one."
-  - q: "How many bytes does one uncompressed full-colour pixel usually take?"
+  - q: "How many bytes does one uncompressed full-color pixel usually take?"
     options: ["1", "3", "8", "1,000"]
     answer: 1
     bite: "2.4"
