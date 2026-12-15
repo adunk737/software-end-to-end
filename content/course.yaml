@@ -1,0 +1,84 @@
+# The whole course. A unit appears as "Soon" until its folder exists under
+# content/units/. Exams sit after the unit named in `after`.
+parts:
+  - title: Foundations
+    units:
+      - id: 1
+        title: How a computer works
+        summary: CPU, memory, storage, and what happens when you press power
+      - id: 2
+        title: How data is stored
+        summary: Binary, text and emoji, images, file formats, compression
+      - id: 3
+        title: Operating systems and the terminal
+        summary: Processes, files and folders, permissions, the command line
+  - title: Networks
+    units:
+      - id: 4
+        title: The internet
+        summary: IP, DNS, TCP, HTTP and HTTPS, what a URL really does
+      - id: 5
+        title: The web
+        summary: Browsers, HTML, CSS, JavaScript, cookies
+  - title: Code
+    units:
+      - id: 6
+        title: What code is
+        summary: Source code, compiling vs interpreting, runtimes
+      - id: 7
+        title: Reading code
+        summary: Variables, conditions, loops, functions, errors
+      - id: 8
+        title: Data structures and algorithms
+        summary: Lists, maps, trees, searching and sorting, why some code is slow
+      - id: 9
+        title: Styles of programming
+        summary: Types, objects, functional style, how memory is managed
+      - id: 10
+        title: Tour of languages
+        summary: Python, JavaScript/TypeScript, Go, Java/C#, C/C++, Rust, SQL, Swift/Kotlin, shell
+  - title: Building software
+    units:
+      - id: 11
+        title: Databases
+        summary: Tables, SQL, keys, indexes, transactions, migrations, non-SQL databases
+      - id: 12
+        title: Web apps end to end
+        summary: Frontend vs backend, APIs, JSON, logins and sessions
+      - id: 13
+        title: How systems are designed
+        summary: One app vs many services, caching, background jobs, connecting to other systems
+      - id: 14
+        title: Developer tools
+        summary: Git, branches, GitHub, pull requests, code review, dependencies
+      - id: 15
+        title: Testing and quality
+        summary: Kinds of tests, automated checks, why a green pull request matters
+      - id: 16
+        title: Shipping and running software
+        summary: Builds, containers, the cloud, deploys, logs, monitoring, outages
+  - title: The wider picture
+    units:
+      - id: 17
+        title: Security
+        summary: Passwords, encryption, common attacks, secrets, least access, health-data rules
+      - id: 18
+        title: How software teams work
+        summary: Idea to mockup to tickets to release, estimating, technical debt
+      - id: 19
+        title: Data and reporting
+        summary: Data pipelines, warehouses, how reports and dashboards are built
+      - id: 20
+        title: AI and coding assistants
+        summary: How LLMs work, prompts and context, tools and MCP, agents, checking AI work
+      - id: 21
+        title: Capstone
+        summary: Trace one PayrollHub feature from click to database and back
+
+exams:
+  - after: 10
+    title: Midterm
+    summary: Units 1–10, cumulative · about 40 minutes
+  - after: 21
+    title: Final exam
+    summary: The whole course · about 60 minutes

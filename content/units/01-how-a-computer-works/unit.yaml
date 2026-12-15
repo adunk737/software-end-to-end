@@ -1,0 +1,160 @@
+id: 1
+title: How a computer works
+summary: CPU, memory, storage, and what happens when you press power
+intro: >-
+  Everything later in the course — networks, databases, deploys, AI — runs on the
+  machine in this unit. Eight short core bites, five optional deeper ones, and a
+  12-question quiz.
+
+# Every link checked to exist (YouTube oEmbed) on 2026-12-15, with its real length.
+# audio: good  = works with the screen off, for Driving
+# audio: watch = leans on what's on screen; listed on the unit page, kept out of Driving
+videos:
+  - id: mCq8-xTH7jA
+    title: "How Computers Work: What Makes a Computer, a Computer?"
+    channel: CodeAI (Code.org)
+    minutes: 5
+    audio: good
+    order: 1
+    covers: ["1.1"]
+  - id: AkFi90lZmXA
+    title: "Inside your computer"
+    channel: TED-Ed
+    minutes: 4
+    audio: good
+    order: 2
+    covers: ["1.3", "1.4"]
+  - id: xnyFYiK2rSY
+    title: "How Computers Work: Hardware and Software"
+    channel: CodeAI (Code.org)
+    minutes: 5
+    audio: good
+    order: 3
+    covers: ["1.7"]
+  - id: 1GSjbWt0c9M
+    title: "Representing Numbers and Letters with Binary"
+    channel: Crash Course Computer Science #4
+    minutes: 11
+    audio: good
+    order: 4
+    covers: ["1.2"]
+  - id: TQCr9RV7twk
+    title: "Memory & Storage"
+    channel: Crash Course Computer Science #19
+    minutes: 12
+    audio: good
+    order: 5
+    covers: ["1.4", "1.11"]
+  - id: 26QPDBe-NB8
+    title: "Operating Systems"
+    channel: Crash Course Computer Science #18
+    minutes: 14
+    audio: good
+    order: 6
+    covers: ["1.6"]
+  - id: O5nskjZ_GoI
+    title: "Early Computing"
+    channel: Crash Course Computer Science #1
+    minutes: 12
+    audio: good
+    order: 7
+    covers: ["1.1"]
+  - id: FZGugFqdr60
+    title: "The Central Processing Unit (CPU)"
+    channel: Crash Course Computer Science #7
+    minutes: 12
+    audio: watch
+    order: 8
+    covers: ["1.3"]
+  - id: gI-qXk7XojA
+    title: "Boolean Logic & Logic Gates"
+    channel: Crash Course Computer Science #3
+    minutes: 10
+    audio: watch
+    order: 9
+    covers: ["1.10"]
+  - id: vqs_0W-MSB0
+    title: "How a CPU Works in 100 Seconds"
+    channel: Fireship
+    minutes: 13
+    audio: watch
+    order: 10
+    covers: ["1.3", "1.12"]
+  - id: d86ws7mQYIg
+    title: "How does Computer Hardware Work? (3D teardown)"
+    channel: Branch Education
+    minutes: 17
+    audio: watch
+    order: 11
+    covers: ["1.7"]
+  - id: h9Z4oGN89MU
+    title: "How do Graphics Cards Work?"
+    channel: Branch Education
+    minutes: 29
+    audio: watch
+    order: 12
+    covers: ["1.13"]
+
+# The unit quiz: core bites only. `bite` says which bite a question tests, so a
+# miss brings that bite's flashcards forward.
+quiz:
+  - q: "Which list is the four jobs every computer does?"
+    options: ["Input, processing, storage, output", "Typing, clicking, saving, printing", "Download, install, run, delete", "Power, boot, login, shut down"]
+    answer: 0
+    bite: "1.1"
+    why: "Take something in, work on it, keep it, give something back. Everything else is detail."
+  - q: "You're told a company 'moved its servers to the cloud'. What changed?"
+    options: ["Its data is now stored wirelessly", "Its software now runs on computers it rents from another company's data centre", "It no longer needs servers", "Its website became faster automatically"]
+    answer: 1
+    bite: "1.7"
+    why: "The cloud is someone else's computers. The servers still exist; the company rents them instead of owning them."
+  - q: "How many different patterns can one byte hold?"
+    options: ["8", "16", "100", "256"]
+    answer: 3
+    bite: "1.2"
+    why: "8 bits, each on or off: 2×2×2×2×2×2×2×2 = 256."
+  - q: "A spreadsheet file and a photo are both stored as…"
+    options: ["Different kinds of electricity", "Bytes — numbers — read with different agreements about what they mean", "Pictures of the content", "Text"]
+    answer: 1
+    bite: "1.2"
+    why: "Everything is bytes. The file format is the agreement that says how to read them."
+  - q: "What does the CPU do over and over?"
+    options: ["Save, load, save, load", "Fetch an instruction, decode it, execute it", "Draw, erase, draw", "Download, unpack, install"]
+    answer: 1
+    bite: "1.3"
+    why: "Fetch–decode–execute is the loop at the heart of every processor."
+  - q: "A server has 64 cores. What does that buy it?"
+    options: ["It can work on many things at the same time", "Every single task runs 64× faster", "It has 64× more storage", "It never crashes"]
+    answer: 0
+    bite: "1.3"
+    why: "Each core follows its own instructions, so many requests can be handled at once. One task that can't be split doesn't speed up."
+  - q: "You open a large report. Where are its rows while you're working on them?"
+    options: ["Only on the disk", "Copied into memory, where the CPU can get at them quickly", "In the CPU permanently", "On the internet"]
+    answer: 1
+    bite: "1.4"
+    why: "Storage keeps them; memory is where they're worked on. Opening = copying from storage to memory."
+  - q: "Which is true about memory (RAM)?"
+    options: ["It keeps everything when the power is off", "It's much bigger than storage", "It's fast but forgets everything when the power goes", "It's the same thing as an SSD"]
+    answer: 2
+    bite: "1.4"
+    why: "Fast and forgetful is memory's whole character — which is why we save to storage."
+  - q: "What's the difference between a program and a process?"
+    options: ["None, they're the same", "A program is the instructions on disk; a process is a running copy of them", "A process is a smaller program", "A program runs on servers; a process runs on phones"]
+    answer: 1
+    bite: "1.5"
+    why: "The file vs the running thing. One program can be running as several processes."
+  - q: "After a deploy, a server's program restarts. What is lost?"
+    options: ["The database", "Everything on its disk", "Whatever the old process was holding only in memory", "The operating system"]
+    answer: 2
+    bite: "1.5"
+    why: "Stopping a process frees its memory. Storage — including the database — is untouched."
+  - q: "What is the operating system's main job?"
+    options: ["To be the screen you look at", "To share the hardware between programs and give them one standard way to ask for things", "To protect against viruses", "To connect to the internet"]
+    answer: 1
+    bite: "1.6"
+    why: "The OS is the manager: CPU time, memory, files and devices, shared out fairly and safely."
+  - q: "Why does restarting so often fix a misbehaving computer?"
+    options: ["It installs updates", "It wipes memory, so stuck processes start again fresh from storage", "It defragments the disk", "It resets the internet"]
+    answer: 1
+    bite: "1.8"
+    why: "Whatever went wrong lived in memory. Power off empties memory; everything reloads clean."
