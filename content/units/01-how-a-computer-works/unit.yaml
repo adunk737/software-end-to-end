@@ -8,7 +8,7 @@ intro: >-
 
 # Key terms. Each is linked (tappable) on pages in LATER lessons, pointing
 # back to the lesson that teaches it. `match` lists the exact words to link
-# when the plain term would catch the wrong meaning.
+# when the plain term would catch the wrong meaning; `exact: true` matches case.
 terms:
   - term: server
     lesson: "1.1"

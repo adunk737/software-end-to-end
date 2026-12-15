@@ -1,0 +1,268 @@
+id: 3
+title: Operating systems and the terminal
+summary: Processes, files and folders, permissions, the command line
+intro: >-
+  A look inside the operating system from Unit 1, and the typed commands developers
+  use to drive it. You won't need to use a terminal yourself — but nearly every
+  developer instruction you'll ever see is one of these commands, and after this
+  unit you'll be able to read them.
+
+# Key terms. Each is linked (tappable) on pages in LATER lessons, pointing
+# back to the lesson that teaches it. `match` lists the exact words to link
+# when the plain term would catch the wrong meaning; `exact: true` matches case.
+terms:
+  - term: path
+    lesson: "3.1"
+    match: ["path", "paths"]
+    def: "A file's address in the folder tree, e.g. /Users/ana/Documents/report.pdf."
+  - term: root folder
+    lesson: "3.1"
+    match: ["the root"]
+    def: "The top of the folder tree, written / on Mac and Linux. Everything else is inside it."
+  - term: home folder
+    lesson: "3.1"
+    match: ["home folder", "home directory"]
+    def: "Your own folder (/Users/you on a Mac), written ~ for short."
+  - term: directory
+    lesson: "3.1"
+    match: ["directory", "directories"]
+    def: "Another word for a folder."
+  - term: terminal
+    lesson: "3.2"
+    def: "The window where you type commands and read their output."
+  - term: shell
+    lesson: "3.2"
+    def: "The program inside the terminal that reads each command and runs it — zsh on a Mac, often bash on Linux."
+  - term: command line
+    lesson: "3.2"
+    match: ["command line", "command-line", "CLI"]
+    def: "Driving a computer by typing commands instead of clicking — a command-line interface (CLI)."
+  - term: GUI
+    lesson: "3.2"
+    def: "Graphical user interface — windows, icons, buttons and a pointer."
+  - term: option
+    lesson: "3.2"
+    match: ["flag", "flags"]
+    def: "A switch on a command, usually starting with a dash, that changes what it does — like -l in ls -l."
+  - term: curl
+    lesson: "3.3"
+    def: "A command that fetches a web address and prints what comes back — a browser without the window."
+  - term: PID
+    lesson: "3.4"
+    def: "Process ID — the number the operating system gives each running process."
+  - term: thread
+    lesson: "3.4"
+    match: ["thread", "threads"]
+    def: "One line of work inside a process. Threads run side by side and share the process's memory."
+  - term: background process
+    lesson: "3.4"
+    match: ["background process", "background processes"]
+    def: "A process with no window, often running all the time — a sync, a server, an updater."
+  - term: goroutine
+    lesson: "3.4"
+    match: ["goroutine", "goroutines"]
+    def: "Go's very lightweight thread. A Go server can run thousands at once — one per request."
+  - term: permissions
+    lesson: "3.5"
+    match: ["permission", "permissions"]
+    def: "Rules about who may read, write or run each file — for its owner, a group, and everyone else."
+  - term: root user
+    lesson: "3.5"
+    match: ["root user", "administrator", "administrators", "sudo"]
+    def: "The all-powerful account (root on Mac/Linux, Administrator on Windows). sudo runs one command as root."
+  - term: least privilege
+    lesson: "3.5"
+    def: "Giving each person and program only the access its job needs, so mistakes and break-ins do limited damage."
+  - term: environment variable
+    lesson: "3.6"
+    match: ["environment variable", "environment variables"]
+    def: "A named setting (NAME=value) handed to a program when it starts, like DATABASE_URL."
+  - term: PATH variable
+    lesson: "3.6"
+    match: ["PATH"]
+    exact: true
+    def: "The environment variable listing which folders the shell searches when you type a command."
+  - term: secret
+    lesson: "3.6"
+    match: ["secrets"]
+    def: "A password, key or token. Kept out of code and given to programs through settings on the machine."
+  - term: dependency
+    lesson: "3.7"
+    match: ["dependency", "dependencies"]
+    def: "Someone else's code that a program relies on."
+  - term: package manager
+    lesson: "3.7"
+    match: ["package manager", "package managers"]
+    def: "A tool that installs software and its dependencies with one command — Homebrew, apt, npm, pnpm."
+  - term: lock file
+    lesson: "3.7"
+    match: ["lock file", "lock files"]
+    def: "A record of the exact version of every dependency, so every machine installs the same ones."
+  - term: script
+    lesson: "3.8"
+    match: ["script", "scripts"]
+    def: "A file of commands run in one go."
+  - term: cron
+    lesson: "3.8"
+    def: "The classic scheduler. A schedule is five fields: minute, hour, day of month, month, day of week."
+  - term: log
+    lesson: "3.8"
+    match: ["logs"]
+    def: "A program's running diary of what it did and when — the first place to look when something breaks."
+  - term: race condition
+    lesson: "3.11"
+    match: ["race condition", "race conditions"]
+    def: "A bug where the result depends on the exact timing of two things running at once."
+  - term: signal
+    lesson: "3.12"
+    match: ["signal", "signals"]
+    def: "A tiny message to a process, like 'please stop' (Ctrl-C, SIGTERM) or 'stop now' (SIGKILL)."
+
+# Every link checked to exist (YouTube oEmbed) on 2026-12-15, with its real length.
+# audio: good  = works with the screen off, for Listen
+# audio: watch = leans on what's on screen; listed on the unit page only
+videos:
+  - id: Yt57-gg9jVg
+    title: "The Terminal vs The Shell"
+    channel: Udacity
+    minutes: 1
+    audio: good
+    order: 1
+    covers: ["3.2"]
+  - id: hMSByvFHOro
+    title: "Terminal vs. Bash vs. Command line vs. Prompt"
+    channel: Luke Smith
+    minutes: 11
+    audio: good
+    order: 2
+    covers: ["3.2"]
+  - id: 1myWEH8IGt4
+    title: "Process vs Thread | Simply Explained"
+    channel: TechPrep
+    minutes: 3
+    audio: good
+    order: 3
+    covers: ["3.4"]
+  - id: v5n96CX339g
+    title: "What are Environment Variables? Simply Explained"
+    channel: MyaPya
+    minutes: 3
+    audio: good
+    order: 4
+    covers: ["3.6"]
+  - id: XKQSJpffy1o
+    title: "What is a Package Manager?"
+    channel: KodeKloud
+    minutes: 6
+    audio: good
+    order: 5
+    covers: ["3.7"]
+  - id: rrB13utjYV4
+    title: "Linux in 100 Seconds"
+    channel: Fireship
+    minutes: 3
+    audio: watch
+    order: 6
+    covers: ["3.2"]
+  - id: 42iQKuQodW4
+    title: "Linux Directories Explained in 100 Seconds"
+    channel: Fireship
+    minutes: 3
+    audio: watch
+    order: 7
+    covers: ["3.1", "3.13"]
+  - id: bxr4p5Ik4js
+    title: "What is the difference between absolute and relative paths?"
+    channel: freeCodeCamp
+    minutes: 4
+    audio: watch
+    order: 8
+    covers: ["3.1"]
+  - id: I4EWvMFj37g
+    title: "Bash in 100 Seconds"
+    channel: Fireship
+    minutes: 3
+    audio: watch
+    order: 9
+    covers: ["3.3", "3.10"]
+  - id: LnKoncbQBsM
+    title: "Linux File Permissions in 5 Minutes"
+    channel: Travis Media
+    minutes: 6
+    audio: watch
+    order: 10
+    covers: ["3.5"]
+  - id: tIhTVUFOz5k
+    title: "Cron Jobs Explained In 3 Minutes"
+    channel: CodeHead
+    minutes: 4
+    audio: watch
+    order: 11
+    covers: ["3.8"]
+
+quiz:
+  - q: "Which of these is an absolute path?"
+    options: ["Documents/report.pdf", "../report.pdf", "/Users/ana/Documents/report.pdf", "report.pdf"]
+    answer: 2
+    bite: "3.1"
+    why: "It starts at the root (/), so it means the same file wherever you are."
+  - q: "A program works on one computer but says 'file not found' on another. A likely cause?"
+    options: ["The CPU is different", "The file's path exists on one machine and not the other", "The screen is smaller", "The program is lossy"]
+    answer: 1
+    bite: "3.1"
+    why: "Programs find files by path. Different folders, names or current folder — and the path points at nothing."
+  - q: "Which is the shell?"
+    options: ["The Terminal app's window", "zsh — the program reading and running your commands", "The keyboard", "The desktop"]
+    answer: 1
+    bite: "3.2"
+    why: "Terminal is the window; zsh (or bash) is the shell inside it."
+  - q: "Why are servers usually managed with typed commands?"
+    options: ["Admins prefer it", "Servers usually have no screen, and commands are exact, repeatable and work over the network", "It's cheaper", "Buttons are insecure"]
+    answer: 1
+    bite: "3.2"
+    why: "No desktop to click on — and a command can be saved, reviewed and repeated."
+  - q: "What does `mv draft.txt final.txt` do?"
+    options: ["Copies the file", "Renames draft.txt to final.txt", "Deletes both", "Shows both files"]
+    answer: 1
+    bite: "3.3"
+    why: "mv moves a file — and moving it to a new name in the same folder is a rename."
+  - q: "You run `rm report.pdf` by mistake. What now?"
+    options: ["Check the Trash", "It's gone unless there's a backup — rm doesn't use the Trash", "Press Undo", "Run rm again"]
+    answer: 1
+    bite: "3.3"
+    why: "Command-line deletion is immediate and permanent."
+  - q: "How does one CPU core seem to run hundreds of processes at once?"
+    options: ["It doesn't — most are paused", "The OS switches between them many times a second", "Each process gets a core", "They take turns every minute"]
+    answer: 1
+    bite: "3.4"
+    why: "Time-slicing: a few milliseconds each, round and round."
+  - q: "A web server answers many users at once. What does it typically use?"
+    options: ["One process per user's computer", "Many threads (in Go, goroutines) inside one process", "A separate server per user", "A queue that handles one user a day"]
+    answer: 1
+    bite: "3.4"
+    why: "Each request gets its own lightweight thread, sharing the server process's memory."
+  - q: "Least privilege means…"
+    options: ["Everyone is an administrator", "Each person and program gets only the access its job needs", "Nobody can change anything", "Passwords are short"]
+    answer: 1
+    bite: "3.5"
+    why: "It limits the damage from mistakes and break-ins to what that account could do."
+  - q: "Why do programs read the database password from an environment variable?"
+    options: ["It's faster", "So the secret stays on the machines that need it instead of in shared code", "Environment variables can't be read", "Databases require it"]
+    answer: 1
+    bite: "3.6"
+    why: "Code is shared and kept forever; secrets must not be in it."
+  - q: "What does a lock file guarantee?"
+    options: ["Nobody can edit the code", "Every machine installs exactly the same versions of every dependency", "The database is locked", "The app is secure"]
+    answer: 1
+    bite: "3.7"
+    why: "It pins exact versions, so a build on the server matches a build on a laptop."
+  - q: "What does the cron schedule `0 9 * * 1` mean?"
+    options: ["9 minutes past every hour", "9:00 a.m. every Monday", "The 9th of January", "Every 9 days"]
+    answer: 1
+    bite: "3.8"
+    why: "Minute 0, hour 9, any day of month, any month, day of week 1 (Monday)."
+  - q: "A nightly job failed. Where do you look first?"
+    options: ["The code", "Its logs", "The lock file", "The PATH"]
+    answer: 1
+    bite: "3.8"
+    why: "The log is the job's own record of what it tried and what went wrong."

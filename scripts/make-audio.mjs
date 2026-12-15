@@ -94,7 +94,8 @@ function blockText(t) {
     case 'blockquote':
       return t.tokens.map(blockText).join(' ');
     case 'code':
-      return 'Here is an example. ' + t.text.replace(/\n/g, '. ');
+      // Code read aloud symbol by symbol is noise; point at the screen instead.
+      return 'There is an example of this on the screen.';
     case 'space':
     case 'hr':
       return '';
@@ -105,6 +106,7 @@ function blockText(t) {
 
 const SAY_AS = [
   [/10¹²/g, '10 to the power of 12'],
+  [/(^|\s)\*(?=\s|$|[.,;])/g, '$1star'],
   [/~\s?/g, 'about '],
   [/(\d)\s?ns\b/g, '$1 nanoseconds'],
   [/(\d)\s?GHz\b/g, '$1 gigahertz'],
@@ -213,7 +215,7 @@ function lessonScript(lesson) {
     let t = speakable(p.md);
     // A section page opens with its heading, read as a short sentence.
     if (p.kind === 'app') t = 'In your app. ' + t;
-    if (i === 0) t = `Lesson ${lesson.id}. ${speakable(lesson.title.replace(/'/g, ''))} ` + t;
+    if (i === 0) t = `Lesson ${lesson.id}. ${sentence(speakable(lesson.title.replace(/'/g, '')))} ` + t;
     return t;
   });
 }

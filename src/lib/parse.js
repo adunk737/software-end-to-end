@@ -89,7 +89,7 @@ function linkTerms(html, terms) {
       const hits = [];
       for (const t of terms) {
         if (done.has(t.key)) continue;
-        const re = new RegExp(`\\b(${t.match.map(escapeRe).join('|')})\\b`, 'i');
+        const re = new RegExp(`\\b(${t.match.map(escapeRe).join('|')})\\b`, t.exact ? '' : 'i');
         const m = part.match(re);
         if (m) hits.push({ t, start: m.index, end: m.index + m[0].length });
       }

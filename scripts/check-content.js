@@ -22,6 +22,7 @@ const course = YAML.parse(fs.readFileSync(path.join(root, 'course.yaml'), 'utf8'
 const outlineIds = new Set(course.parts.flatMap((p) => p.units.map((u) => Number(u.id))));
 
 const seenBites = new Set();
+const allTerms = new Set();
 const seenVideos = new Set();
 let bites = 0, cards = 0, questions = 0;
 
@@ -51,7 +52,7 @@ for (const dir of fs.readdirSync(path.join(root, 'units')).sort()) {
     seenBites.add(id);
     if (!d.title) err(f, 'no title');
     if (!d.recap) err(f, 'needs a one- or two-sentence recap (used in "Previously" and "Where you were")');
-    if (!d.minutes?.short || !d.minutes?.full) err(f, 'minutes.short and minutes.full are required');
+    if (!d.minutes?.full) err(f, 'minutes.full (the lesson length) is required');
     if (d.level !== 'deeper') {
       if (!(d.check?.length >= 2)) err(f, 'core bites need at least 2 check questions');
       if (!/<!--\s*app\s*-->/.test(src)) err(f, 'core bites need an "In your app" part');
@@ -66,9 +67,10 @@ for (const dir of fs.readdirSync(path.join(root, 'units')).sort()) {
   for (const t of unit.terms ?? []) {
     if (!t.term || !t.def) err(`${dir} terms`, 'a term needs term and def');
     if (!seenBites.has(String(t.lesson))) err(`${dir} terms`, `"${t.term}" points at lesson ${t.lesson}, which doesn't exist`);
-    if (seenTerms.has(t.term?.toLowerCase())) err(`${dir} terms`, `"${t.term}" listed twice`);
+    if (seenTerms.has(t.term?.toLowerCase()) || allTerms.has(t.term?.toLowerCase())) err(`${dir} terms`, `"${t.term}" is already a term (here or in an earlier unit)`);
     seenTerms.add(t.term?.toLowerCase());
   }
+  for (const t of seenTerms) allTerms.add(t);
 }
 
 if (errors.length) {

@@ -1,0 +1,247 @@
+id: 2
+title: How data is stored
+summary: Binary, text and emoji, images, file formats, compression
+intro: >-
+  Everything a computer holds is numbers. This unit is about the agreements that
+  turn those numbers into text, pictures, sound, files and the data apps send each
+  other — and what goes wrong when two programs disagree.
+
+# Key terms. Each is linked (tappable) on pages in LATER lessons, pointing
+# back to the lesson that teaches it. `match` lists the exact words to link
+# when the plain term would catch the wrong meaning; `exact: true` matches case.
+terms:
+  - term: binary numbers
+    lesson: "2.1"
+    match: ["in binary"]
+    def: "Counting with two digits, 0 and 1, where each place is worth double the one to its right. How computers store every number."
+  - term: 64-bit
+    lesson: "2.1"
+    match: ["64-bit", "32-bit"]
+    def: "How many bits a number gets. 32 bits count to about 4 billion; 64 bits to about 18 quintillion."
+  - term: hexadecimal
+    lesson: "2.2"
+    match: ["hexadecimal", "hex"]
+    def: "Counting with sixteen digits (0–9, A–F). One hex digit is four bits, so two make a byte — shorthand for binary."
+  - term: encoding
+    lesson: "2.3"
+    match: ["encoding", "encodings"]
+    def: "The agreement for turning characters into numbers and bytes. Read text with the wrong one and you get gibberish."
+  - term: ASCII
+    lesson: "2.3"
+    def: "The 1960s encoding of 128 English characters. Still the first 128 characters of Unicode."
+  - term: Unicode
+    lesson: "2.3"
+    def: "One master list giving a number to every character in every language, plus emoji — about 150,000."
+  - term: UTF-8
+    lesson: "2.3"
+    def: "The usual way to store Unicode as bytes: 1 byte for English letters, 2–4 for everything else."
+  - term: pixel
+    lesson: "2.4"
+    match: ["pixel", "pixels"]
+    def: "One dot in an image's grid, stored as red, green and blue values from 0 to 255."
+  - term: resolution
+    lesson: "2.4"
+    def: "How many pixels an image has, e.g. 4000 × 3000 (12 megapixels)."
+  - term: OCR
+    lesson: "2.4"
+    def: "Optical character recognition — software that looks at a picture of text and works out the letters."
+  - term: sample
+    lesson: "2.5"
+    match: ["samples", "sampling", "sample rate"]
+    def: "One measurement of a sound wave. CD audio takes 44,100 a second."
+  - term: frame
+    lesson: "2.5"
+    match: ["frames"]
+    def: "One still image in a video. Video shows 24–60 a second."
+  - term: codec
+    lesson: "2.5"
+    match: ["codec", "codecs"]
+    def: "The recipe for compressing and decompressing audio or video (H.264, AAC…)."
+  - term: file format
+    lesson: "2.6"
+    match: ["file format", "file formats"]
+    def: "The agreement for how a file's bytes are arranged and what they mean — PDF, JPEG, CSV…"
+  - term: extension
+    lesson: "2.6"
+    match: ["extension", "extensions"]
+    def: "The .pdf or .csv at the end of a file name — only a label saying which app to try."
+  - term: magic number
+    lesson: "2.6"
+    match: ["magic number", "magic numbers"]
+    def: "A fixed signature in a file's first bytes, like %PDF, that says what the file really is."
+  - term: text file
+    lesson: "2.6"
+    match: ["text file", "text files"]
+    def: "A file whose bytes are all readable characters — .txt, .csv, .json, source code."
+  - term: compression
+    lesson: "2.7"
+    match: ["compression", "compressed", "compresses"]
+    def: "Storing the same information in fewer bytes, by finding repetition and (if lossy) dropping detail."
+  - term: lossless
+    lesson: "2.7"
+    def: "Compression that gives back every byte exactly — ZIP, PNG, gzip."
+  - term: lossy
+    lesson: "2.7"
+    def: "Compression that throws away detail you probably won't notice — JPEG, MP3, video."
+  - term: gzip
+    lesson: "2.7"
+    def: "A common lossless compression, used to shrink web pages and data before they're sent."
+  - term: CSV
+    lesson: "2.8"
+    def: "Comma-separated values: a table as plain text, one row per line."
+  - term: JSON
+    lesson: "2.8"
+    def: "A text format for structured data — objects with named fields, lists, numbers, text. How apps exchange data."
+  - term: floating point
+    lesson: "2.9"
+    match: ["floating point", "floating-point"]
+    def: "The usual way to store numbers with fractions — fast, but most decimals are stored very slightly wrong."
+  - term: overflow
+    lesson: "2.10"
+    def: "A number growing past the biggest value its bits can hold and wrapping around."
+  - term: hash
+    lesson: "2.13"
+    match: ["hash", "hashes"]
+    def: "A short fixed-length fingerprint of some data. Change one byte and the hash changes completely."
+
+# Every link checked to exist (YouTube oEmbed) on 2026-12-15, with its real length.
+# audio: good  = works with the screen off, for Listen
+# audio: watch = leans on what's on screen; listed on the unit page only
+videos:
+  - id: USCBCmwMCDA
+    title: "How Computers Work: Binary & Data"
+    channel: CodeAI (Code.org)
+    minutes: 6
+    audio: good
+    order: 1
+    covers: ["2.1"]
+  - id: wgbV6DLVezo
+    title: "How exactly does binary code work?"
+    channel: TED-Ed
+    minutes: 5
+    audio: good
+    order: 2
+    covers: ["2.1"]
+  - id: MijmeoH9LT4
+    title: "Characters, Symbols and the Unicode Miracle"
+    channel: Computerphile (Tom Scott)
+    minutes: 10
+    audio: good
+    order: 3
+    covers: ["2.3"]
+  - id: sTzp76JXsoY
+    title: "Why Do Flag Emoji Count As Two Characters?"
+    channel: Tom Scott
+    minutes: 3
+    audio: good
+    order: 4
+    covers: ["2.11"]
+  - id: 1RIA9U5oXro
+    title: "How Digital Audio Works"
+    channel: Computerphile
+    minutes: 12
+    audio: good
+    order: 5
+    covers: ["2.5"]
+  - id: KN8YgJnShPM
+    title: "Files & File Systems"
+    channel: "Crash Course Computer Science, episode 20"
+    minutes: 12
+    audio: good
+    order: 6
+    covers: ["2.6"]
+  - id: OtDxDvCpPL4
+    title: "Compression"
+    channel: "Crash Course Computer Science, episode 21"
+    minutes: 13
+    audio: good
+    order: 7
+    covers: ["2.7", "2.12"]
+  - id: U6E3X0aOTAs
+    title: "How Hexadecimal Works in 9 Minutes"
+    channel: CodeSlate
+    minutes: 9
+    audio: watch
+    order: 8
+    covers: ["2.2"]
+  - id: 15aqFQQVBWU
+    title: "Images, Pixels and RGB"
+    channel: CodeAI (Code.org)
+    minutes: 6
+    audio: watch
+    order: 9
+    covers: ["2.4"]
+  - id: cj3h3Fb10QY
+    title: "What is JSON? (Explained in 5 minutes)"
+    channel: Hostinger Academy
+    minutes: 6
+    audio: watch
+    order: 10
+    covers: ["2.8"]
+
+quiz:
+  - q: "What is 1100 in binary, as an ordinary number?"
+    options: ["4", "12", "110", "1,100"]
+    answer: 1
+    bite: "2.1"
+    why: "The places are 8, 4, 2, 1. 1100 = 8 + 4 = 12."
+  - q: "A database ID is a 64-bit number rather than a 32-bit one. What does that buy?"
+    options: ["Faster searches", "It will never realistically run out", "It uses less space", "It can store text"]
+    answer: 1
+    bite: "2.1"
+    why: "32 bits run out at about 2–4 billion. 64 bits go past 9 quintillion."
+  - q: "Which of these is written in hexadecimal?"
+    options: ["11010010", "3a909151", "José", "4.5E+12"]
+    answer: 1
+    bite: "2.2"
+    why: "Digits 0–9 mixed with letters a–f: hex. That one is the start of a git commit ID."
+  - q: "Why is 'é' two bytes in UTF-8 when 'e' is one?"
+    options: ["It's a capital letter", "Only the 128 basic ASCII characters fit in one byte; everything else takes 2–4", "Accents are stored as pictures", "It isn't — they're the same"]
+    answer: 1
+    bite: "2.3"
+    why: "UTF-8 keeps English letters at one byte for compatibility with ASCII, and uses more bytes for the rest of Unicode."
+  - q: "'JosÃ©' appears where 'José' should be. What's the right fix?"
+    options: ["Retype the name", "Read the data with the encoding it was saved in (UTF-8)", "Delete the accent", "Compress the file"]
+    answer: 1
+    bite: "2.3"
+    why: "The bytes are fine; they were read with the wrong agreement. Read them with the right one."
+  - q: "How many bytes does one uncompressed full-colour pixel usually take?"
+    options: ["1", "3", "8", "1,000"]
+    answer: 1
+    bite: "2.4"
+    why: "One byte each for red, green and blue."
+  - q: "Why can PayrollHub read an exported pre-check PDF but not a scanned one?"
+    options: ["Scans are bigger", "An exported PDF contains real text; a scan is only pixels", "Scans are encrypted", "PDFs can't be scanned"]
+    answer: 1
+    bite: "2.4"
+    why: "A scan is a picture of text. Without OCR, there are no characters to read."
+  - q: "What is a video, as data?"
+    options: ["One big image", "A fast sequence of still frames, plus sound, compressed with a codec", "A text file", "A program"]
+    answer: 1
+    bite: "2.5"
+    why: "24–60 frames a second, heavily compressed — uncompressed HD would be about 11 GB a minute."
+  - q: "What really decides what kind of file something is?"
+    options: ["Its name", "Its extension", "The bytes inside — often a signature in the first few", "Its size"]
+    answer: 2
+    bite: "2.6"
+    why: "The extension is only a label. The bytes, and magic numbers like %PDF, are the truth."
+  - q: "Which compression would you use for a file of pay figures?"
+    options: ["Lossy, to make it as small as possible", "Lossless, so every value comes back exactly", "JPEG", "None — it can't be compressed"]
+    answer: 1
+    bite: "2.7"
+    why: "Lossy compression changes values. Numbers must come back exactly."
+  - q: "Why does zipping a folder of photos save almost no space?"
+    options: ["ZIP doesn't work on photos", "The photos are already compressed, so there's little repetition left to find", "Photos are text", "ZIP is lossy"]
+    answer: 1
+    bite: "2.7"
+    why: "Compression feeds on patterns. JPEGs have already squeezed most of theirs out."
+  - q: "Which format would a web app most likely use to send a list of employees, each with several facilities, to your browser?"
+    options: ["CSV", "JSON", "JPEG", "PDF"]
+    answer: 1
+    bite: "2.8"
+    why: "JSON handles nested data — a list inside each record — and is the standard language between browsers and servers."
+  - q: "Excel turns employee ID 00451 into 451. What's going on?"
+    options: ["The ID was wrong", "CSV has no types, so Excel guessed it was a number and dropped the zeros", "IDs can't start with 0", "The file is corrupt"]
+    answer: 1
+    bite: "2.8"
+    why: "Everything in a CSV is text. Excel's guess about what each column means is where things go wrong."

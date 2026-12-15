@@ -21,6 +21,10 @@
   let lessonId = $state(start?.lesson ?? null);
   let lesson = $derived(lessonId ? lessonById.get(lessonId) : null);
   let track = $derived(lessonId ? audio.lessons[lessonId] : null);
+  // Where this lesson sits in its unit, and how long the unit's audio is.
+  let unitCore = $derived(lesson ? unitById.get(lesson.unit).lessons.filter((l) => l.level === 'core') : []);
+  let lessonNo = $derived(unitCore.findIndex((l) => l.id === lessonId) + 1);
+  let unitMinutes = $derived(Math.round(unitCore.reduce((a, l) => a + (audio.lessons[l.id]?.seconds ?? 0), 0) / 60));
   let pageIdx = $derived(track ? Math.max(0, track.pages.findLastIndex((t) => t <= time + 0.25)) : 0);
   let finishedAll = $state(false);
   let loaded = null;
@@ -195,11 +199,11 @@
       <div class="note">Audio for {lesson.id} {lesson.title} hasn't been recorded yet.</div>
     {:else}
       <div class="drivehead">
-        <div class="small">Unit {lesson.unit} · page {pageIdx + 1} of {lesson.pages.length}</div>
+        <div class="small">Unit {lesson.unit} · lesson {lessonNo} of {unitCore.length} · about {unitMinutes} min for the unit</div>
         <div class="now">{lesson.id} {lesson.title}</div>
-        <div class="small">{lesson.pages[pageIdx]?.title ?? (pageIdx === 0 ? 'Introduction' : '')}</div>
+        <div class="small">Page {pageIdx + 1} of {lesson.pages.length}{lesson.pages[pageIdx]?.title ? ' · ' + lesson.pages[pageIdx].title : ''}</div>
         <div class="bar"><i style="width:{(time / Math.max(1, track.seconds)) * 100}%"></i></div>
-        <div class="row small"><span>{fmt(time)}</span><span>{fmt(track.seconds)}</span></div>
+        <div class="row small"><span>{fmt(time)}</span><span>{fmt(track.seconds)} this lesson</span></div>
         <div class="ctr">
           <button onclick={() => toPage(Math.max(0, pageIdx - 1))} aria-label="Previous page">⏮</button>
           <button onclick={() => seek(-15)} aria-label="Back 15 seconds">↺15</button>
@@ -211,6 +215,7 @@
       <div class="rates">
         {#each [1, 1.25, 1.5, 1.75] as r}<button class:on={rate === r} onclick={() => setRate(r)}>{r}×</button>{/each}
       </div>
+      {#if unitCore[lessonNo]}<div class="small" style="margin-top:12px">Up next: {unitCore[lessonNo].id} {unitCore[lessonNo].title}</div>{/if}
       <div class="note" style="margin-top:12px">Plays on from lesson to lesson, moving your place as it goes — the screen picks up where the audio stopped. Check-yourself questions wait on the home screen for later.</div>
     {/if}
   {:else if mode === 'cards'}
