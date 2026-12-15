@@ -5,6 +5,7 @@
   import { dueQuestions } from '../lib/missed.js';
   import { unitById, readyUnits } from '../lib/content.js';
   import { go } from '../lib/router.svelte.js';
+  import { examList, examDue } from '../lib/exams.js';
 
   const hour = new Date().getHours();
   const greeting = hour < 12 ? 'Good morning' : hour < 17 ? 'Good afternoon' : 'Good evening';
@@ -19,6 +20,7 @@
   let pending = $derived(progress.pendingChecks.length);
   // Unit quizzes you skipped or haven't passed.
   let quizzes = $derived(readyUnits.filter((u) => u.quiz.length && unitProgress(u).done === unitProgress(u).total && !progress.quizzes[u.id]?.passed && !(pos.kind === 'quiz' && pos.unit === u.id)));
+  let examsDue = $derived(examList().filter(examDue));
 </script>
 
 <div class="screen with-nav">
@@ -52,6 +54,12 @@
       <div class="grow"><b>Check yourself on what you heard</b><span>{pending} lesson{pending === 1 ? '' : 's'} · optional</span></div>
     </button>
   {/if}
+  {#each examsDue as e}
+    <button class="pi" style="margin-top:12px;border-style:dashed" onclick={() => go('exam/' + e.n)}>
+      <div class="n">★</div>
+      <div class="grow"><b>{e.title}</b><span>{e.questions} questions on Units 1–{e.after} · optional</span></div>
+    </button>
+  {/each}
   {#each quizzes as u}
     <button class="pi" style="margin-top:12px" onclick={() => go('quiz/' + u.id)}>
       <div class="n">★</div>

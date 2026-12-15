@@ -78,7 +78,9 @@ parts:
 exams:
   - after: 10
     title: Midterm
-    summary: Units 1–10, cumulative · about 40 minutes
+    summary: Units 1–10, cumulative · 40 questions, about 30 minutes
+    questions: 40
   - after: 21
     title: Final exam
-    summary: The whole course · about 60 minutes
+    summary: The whole course · 60 questions, about 45 minutes
+    questions: 60

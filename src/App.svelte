@@ -11,6 +11,7 @@
   import Listen from './screens/Listen.svelte';
   import Quiz from './screens/Quiz.svelte';
   import Checks from './screens/Checks.svelte';
+  import Exam from './screens/Exam.svelte';
 
   const tabs = [
     { name: '', label: 'Home', icon: '⌂' },
@@ -38,6 +39,8 @@
       <Unit id={Number(route.args[0])} />
     {:else if route.name === 'quiz'}
       <Quiz unit={Number(route.args[0])} />
+    {:else if route.name === 'exam'}
+      <Exam n={Number(route.args[0])} />
     {:else if route.name === 'checks'}
       <Checks />
     {:else if route.name === 'cards'}

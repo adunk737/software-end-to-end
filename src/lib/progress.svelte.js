@@ -11,6 +11,7 @@ function blank() {
     checks: {}, // question id -> true/false (last answer)
     missed: {}, // question id -> { due, streak, misses } — missed questions coming back (missed.js)
     quizzes: {}, // unit id -> { best, last, passed, at, missed: [question ids] }
+    exams: {}, // exam index -> { best, last, passed, at }
     cards: {}, // card id -> { due: 'YYYY-MM-DD', interval, reps, lapses }
     videos: {}, // youtube id -> { at }
     pendingChecks: [], // lessons finished by listening, whose questions are waiting

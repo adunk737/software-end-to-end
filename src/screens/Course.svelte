@@ -1,10 +1,12 @@
 <script>
-  import { parts, exams } from '../lib/content.js';
+  import { parts } from '../lib/content.js';
+  import { examList } from '../lib/exams.js';
+  import { progress } from '../lib/progress.svelte.js';
   import { currentPos, unitProgress } from '../lib/path.js';
   import { go } from '../lib/router.svelte.js';
 
   let curUnit = $derived.by(() => { const p = currentPos(); return p.unit ?? (p.lesson ? Number(p.lesson.split('.')[0]) : null); });
-  const examAfter = new Map(exams.map((e) => [Number(e.after), e]));
+  const examAfter = new Map(examList().map((e) => [Number(e.after), e]));
 </script>
 
 <div class="screen with-nav">
@@ -25,11 +27,12 @@
         </button>
         {#if examAfter.has(u.id)}
           {@const e = examAfter.get(u.id)}
-          <div class="pi" style="border-style:dashed">
-            <div class="n dim">★</div>
+          {@const best = progress.exams?.[e.n]}
+          <button class="pi" style="border-style:dashed" class:soon={!e.ready} onclick={() => go('exam/' + e.n)}>
+            <div class="n" class:ok={best?.passed} class:dim={!e.ready}>{best?.passed ? '✓' : '★'}</div>
             <div class="grow"><b>{e.title}</b><span>{e.summary}</span></div>
-            <span class="pill">Soon</span>
-          </div>
+            {#if !e.ready}<span class="pill">Soon</span>{:else if best}<span class="pill" class:ok={best.passed}>{Math.round(best.best * 100)}%</span>{/if}
+          </button>
         {/if}
       {/each}
     </div>
