@@ -1,261 +1,261 @@
 {
-  "voice": "Samantha",
+  "voice": "Ava (Premium)",
   "lessons": {
     "1.1": {
       "file": "lessons/1.1.m4a",
-      "seconds": 128.1,
-      "pages": [
-        0,
-        48.9,
-        86.8,
-        103.9
-      ],
-      "hash": "19359a3ac7a4"
-    },
-    "1.2": {
-      "file": "lessons/1.2.m4a",
-      "seconds": 139.5,
-      "pages": [
-        0,
-        63.1,
-        83.4,
-        117.7
-      ],
-      "hash": "5dfe63955c84"
-    },
-    "1.3": {
-      "file": "lessons/1.3.m4a",
-      "seconds": 142.7,
+      "seconds": 138,
       "pages": [
         0,
         52,
-        84.6,
-        101.3,
-        124.8
+        93.6,
+        111.7
       ],
-      "hash": "caf139c37e00"
+      "hash": "9f394a696e8a"
+    },
+    "1.2": {
+      "file": "lessons/1.2.m4a",
+      "seconds": 150,
+      "pages": [
+        0,
+        67.6,
+        89.4,
+        126.1
+      ],
+      "hash": "175ffa70fffb"
+    },
+    "1.3": {
+      "file": "lessons/1.3.m4a",
+      "seconds": 154.8,
+      "pages": [
+        0,
+        55.6,
+        91,
+        108.8,
+        134.3
+      ],
+      "hash": "59037e6bbbc4"
     },
     "1.4": {
       "file": "lessons/1.4.m4a",
-      "seconds": 125.3,
+      "seconds": 135.5,
       "pages": [
         0,
-        45,
-        66.6,
-        86,
-        103.7
+        48.2,
+        71.8,
+        92.9,
+        112.4
       ],
-      "hash": "3e8eaf38ee21"
+      "hash": "a16dfb1b23e1"
     },
     "1.5": {
       "file": "lessons/1.5.m4a",
-      "seconds": 121.2,
+      "seconds": 129.3,
       "pages": [
         0,
-        40,
-        64.5,
-        84.4,
-        101.7
+        41.5,
+        68.4,
+        89.8,
+        108.5
       ],
-      "hash": "ce66a7d5f93e"
+      "hash": "d28478bb8128"
     },
     "1.6": {
       "file": "lessons/1.6.m4a",
-      "seconds": 126.5,
-      "pages": [
-        0,
-        44.6,
-        76.1,
-        94,
-        109.5
-      ],
-      "hash": "fe5a2ac7fe85"
-    },
-    "1.7": {
-      "file": "lessons/1.7.m4a",
-      "seconds": 122.2,
-      "pages": [
-        0,
-        46.3,
-        64.8,
-        86.6,
-        101.5
-      ],
-      "hash": "5e6b866a4ce5"
-    },
-    "1.8": {
-      "file": "lessons/1.8.m4a",
-      "seconds": 123.8,
+      "seconds": 135.1,
       "pages": [
         0,
         47.7,
-        68.6,
-        89,
-        105.4
+        81.3,
+        99.9,
+        116.8
       ],
-      "hash": "569ce16364c5"
+      "hash": "1018c635d181"
+    },
+    "1.7": {
+      "file": "lessons/1.7.m4a",
+      "seconds": 131.9,
+      "pages": [
+        0,
+        49.2,
+        69.9,
+        92.9,
+        109.1
+      ],
+      "hash": "47b5e3e0af2f"
+    },
+    "1.8": {
+      "file": "lessons/1.8.m4a",
+      "seconds": 136.4,
+      "pages": [
+        0,
+        52.6,
+        74.9,
+        97,
+        115.6
+      ],
+      "hash": "1e9a0c93fad5"
     }
   },
   "cards": {
     "1.1#c1": {
       "file": "cards/1.1-c1.m4a",
       "seconds": 12.9,
-      "hash": "61198fd6f184"
+      "hash": "9acd8ae5e3c8"
     },
     "1.1#c2": {
       "file": "cards/1.1-c2.m4a",
-      "seconds": 11.5,
-      "hash": "e6b55355eb2c"
+      "seconds": 12.3,
+      "hash": "29205321bf1b"
     },
     "1.1#c3": {
       "file": "cards/1.1-c3.m4a",
-      "seconds": 10.9,
-      "hash": "b42d424dea45"
+      "seconds": 11.5,
+      "hash": "44665029716c"
     },
     "1.2#c1": {
       "file": "cards/1.2-c1.m4a",
-      "seconds": 9.7,
-      "hash": "7ea2ffda1112"
+      "seconds": 9.8,
+      "hash": "494afa3a75e9"
     },
     "1.2#c2": {
       "file": "cards/1.2-c2.m4a",
-      "seconds": 11.5,
-      "hash": "53036ab21734"
+      "seconds": 12.1,
+      "hash": "46f03f0b0b4c"
     },
     "1.2#c3": {
       "file": "cards/1.2-c3.m4a",
-      "seconds": 14.7,
-      "hash": "82deed491828"
+      "seconds": 16.4,
+      "hash": "298a4aecd429"
     },
     "1.3#c1": {
       "file": "cards/1.3-c1.m4a",
-      "seconds": 14.1,
-      "hash": "73c984bf3ae9"
+      "seconds": 14.5,
+      "hash": "31583ed1ba42"
     },
     "1.3#c2": {
       "file": "cards/1.3-c2.m4a",
-      "seconds": 13.2,
-      "hash": "f055ce61b3c2"
+      "seconds": 13.6,
+      "hash": "f9cb3260427f"
     },
     "1.3#c3": {
       "file": "cards/1.3-c3.m4a",
-      "seconds": 11.3,
-      "hash": "1b0cd57e5c23"
+      "seconds": 12,
+      "hash": "c387b511a1c1"
     },
     "1.4#c1": {
       "file": "cards/1.4-c1.m4a",
-      "seconds": 15.4,
-      "hash": "d16f5f93844a"
+      "seconds": 16.1,
+      "hash": "5229375282c7"
     },
     "1.4#c2": {
       "file": "cards/1.4-c2.m4a",
-      "seconds": 9.8,
-      "hash": "e43ecff04d96"
+      "seconds": 10.1,
+      "hash": "5adc6813010f"
     },
     "1.4#c3": {
       "file": "cards/1.4-c3.m4a",
-      "seconds": 13.3,
-      "hash": "100a6b21dfba"
+      "seconds": 13.9,
+      "hash": "f9fb62350d91"
     },
     "1.5#c1": {
       "file": "cards/1.5-c1.m4a",
-      "seconds": 11.3,
-      "hash": "5577a8991a2e"
+      "seconds": 11.9,
+      "hash": "d4b5fed7c95c"
     },
     "1.5#c2": {
       "file": "cards/1.5-c2.m4a",
-      "seconds": 12.2,
-      "hash": "318be9bf7d05"
+      "seconds": 12.5,
+      "hash": "fce2f2db1fd8"
     },
     "1.5#c3": {
       "file": "cards/1.5-c3.m4a",
-      "seconds": 12.6,
-      "hash": "23037c4ec266"
+      "seconds": 13.5,
+      "hash": "25d420465072"
     },
     "1.6#c1": {
       "file": "cards/1.6-c1.m4a",
-      "seconds": 15.2,
-      "hash": "54987e42d167"
+      "seconds": 16,
+      "hash": "dba89770ed5c"
     },
     "1.6#c2": {
       "file": "cards/1.6-c2.m4a",
-      "seconds": 13.2,
-      "hash": "9ec02f88ec3d"
+      "seconds": 13.5,
+      "hash": "c130387ec1f2"
     },
     "1.6#c3": {
       "file": "cards/1.6-c3.m4a",
-      "seconds": 10.3,
-      "hash": "b008448f44a9"
+      "seconds": 10.6,
+      "hash": "dff1a17b5317"
     },
     "1.7#c1": {
       "file": "cards/1.7-c1.m4a",
-      "seconds": 11.1,
-      "hash": "e35d9bffdf95"
+      "seconds": 11.7,
+      "hash": "05ce97f15ebf"
     },
     "1.7#c2": {
       "file": "cards/1.7-c2.m4a",
-      "seconds": 12.3,
-      "hash": "b1081f3a0e63"
+      "seconds": 13.3,
+      "hash": "df346950bade"
     },
     "1.7#c3": {
       "file": "cards/1.7-c3.m4a",
-      "seconds": 11.8,
-      "hash": "047b824b0961"
+      "seconds": 12.5,
+      "hash": "e87f31ef5f42"
     },
     "1.8#c1": {
       "file": "cards/1.8-c1.m4a",
-      "seconds": 13.3,
-      "hash": "7173e9b09ca5"
+      "seconds": 14.2,
+      "hash": "18147480b197"
     },
     "1.8#c2": {
       "file": "cards/1.8-c2.m4a",
-      "seconds": 12,
-      "hash": "42c47c5c1aec"
+      "seconds": 12.6,
+      "hash": "771d8a3e9bb0"
     },
     "1.9#c1": {
       "file": "cards/1.9-c1.m4a",
-      "seconds": 18.4,
-      "hash": "f5b895af619c"
+      "seconds": 19.1,
+      "hash": "f1b45bb3d05a"
     },
     "1.10#c1": {
       "file": "cards/1.10-c1.m4a",
-      "seconds": 10.8,
-      "hash": "bbf958cc9fd6"
+      "seconds": 11.1,
+      "hash": "5363efdd7200"
     },
     "1.10#c2": {
       "file": "cards/1.10-c2.m4a",
-      "seconds": 13.7,
-      "hash": "5f076e5492db"
+      "seconds": 15,
+      "hash": "961b34a7946d"
     },
     "1.11#c1": {
       "file": "cards/1.11-c1.m4a",
-      "seconds": 11.2,
-      "hash": "48fe263c6d4a"
+      "seconds": 11.6,
+      "hash": "fcf27f34bf1b"
     },
     "1.11#c2": {
       "file": "cards/1.11-c2.m4a",
-      "seconds": 14.2,
-      "hash": "bfbfbcdab111"
+      "seconds": 15.6,
+      "hash": "35adb16c7a64"
     },
     "1.12#c1": {
       "file": "cards/1.12-c1.m4a",
-      "seconds": 14.2,
-      "hash": "70af0e49a9a6"
+      "seconds": 15.3,
+      "hash": "2453c796d11c"
     },
     "1.12#c2": {
       "file": "cards/1.12-c2.m4a",
-      "seconds": 13.9,
-      "hash": "e629277853df"
+      "seconds": 14.7,
+      "hash": "d29813e49fd0"
     },
     "1.13#c1": {
       "file": "cards/1.13-c1.m4a",
-      "seconds": 14.6,
-      "hash": "0ad426f0ea1f"
+      "seconds": 15.6,
+      "hash": "988b8b46fedb"
     },
     "1.13#c2": {
       "file": "cards/1.13-c2.m4a",
-      "seconds": 14.6,
-      "hash": "783dbbd011b2"
+      "seconds": 15.5,
+      "hash": "24fdcb60b21b"
     }
   }
 }
